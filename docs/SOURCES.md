@@ -24,4 +24,23 @@ Source of all digital texts: the open dataset behind ashtadhyayi.com, <https://g
 | pe, pui, vei, mci, inm, pgn, ieg, acc, snp | Purāṇic encyclopaedia and indexes, Vedic index, Mahābhārata indexes, epigraphy, Aufrecht | English | phase 5 | to file |
 | ae, mwe, bor | English–Sanskrit (Apte, Monier-Williams, Borooah) | — | phase 5 reverse lookup | to file |
 
-**Not in hand:** modern printed Sanskrit–Malayalam dictionaries, Śabdatārāvalī, Gundert and Olam are not in the dataset. If the licences cover any of them, their digital text needs to be supplied before it can be used.
+## Malayalam dictionaries (supplied by the project owner, 2026-12-25)
+
+The original archives are kept in `sources/malayalam/`; `tools/malayalam.py` reads them.
+
+| Folder | Work | Direction | Size | Licence |
+|---|---|---|---|---|
+| stv | Śabdatārāvalī (Sreekanteswaram Padmanabha Pillai, 1917), Sayahna Foundation XML | Malayalam → Malayalam | 56,433 headword forms | CC BY-SA 4.0 (stated in the files) |
+| datuk | Datuk corpus (Olam) | Malayalam → Malayalam | 79,645 headwords | Olam open data; confirm terms |
+| gundert | Gundert, Malayalam–English (1872), Wikisource text | Malayalam → English | 24,413 headwords | public domain work; Wikisource transcription |
+| enml | Olam English → Malayalam | English → Malayalam | 192,310 rows | Olam open data; confirm terms |
+| ekkurup | E. K. Kurup corpus, English–Malayalam thesaurus and synsets | English ↔ Malayalam | 17,143 heads, 900,000+ synonyms | CC BY-SA 4.0 (LICENSE in archive) |
+
+How they are used:
+- **Attestation:** every Malayalam equivalent the translators propose is checked against the 413,774 words and phrases in these five works; unattested ones are listed in `data/attestation.json` for review.
+- **Tatsama lookup:** each Sanskrit headword is looked up in its Malayalam spelling, and the Malayalam dictionaries' own definitions are attached to the entry (`malayalam` field).
+- **Grounding:** from phase 2 on, translators see those Malayalam definitions next to Apte and the other lexica.
+
+CC BY-SA sources require attribution and share-alike for derived data; record the chosen licence for this project's output before publishing.
+
+**Still not in hand:** modern printed Sanskrit–Malayalam dictionaries.

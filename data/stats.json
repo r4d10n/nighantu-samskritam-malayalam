@@ -1,11 +1,11 @@
 {
  "amara": {
   "chunks": 29,
-  "chunks_done": 25,
-  "verses": 1312,
-  "groups": 3460,
-  "words": 9224,
-  "review_fixes": 646
+  "chunks_done": 26,
+  "verses": 1377,
+  "groups": 3609,
+  "words": 9874,
+  "review_fixes": 673
  },
  "halayudha": {
   "chunks": 18,
@@ -17,20 +17,20 @@
  },
  "vaijayanti": {
   "chunks": 74,
-  "chunks_done": 56,
-  "verses": 1959,
-  "groups": 7253,
-  "words": 13594,
-  "review_fixes": 1417
+  "chunks_done": 58,
+  "verses": 2099,
+  "groups": 7468,
+  "words": 14566,
+  "review_fixes": 1463
  },
  "total": {
-  "headwords": 13718,
-  "malayalam_equivalents": 15802,
+  "headwords": 14277,
+  "malayalam_equivalents": 16076,
   "chunks": 121,
-  "chunks_done": 97,
-  "verses": 4028,
-  "groups": 12996,
-  "words": 29301,
-  "review_fixes": 2533
+  "chunks_done": 100,
+  "verses": 4233,
+  "groups": 13360,
+  "words": 30923,
+  "review_fixes": 2606
  }
 }
