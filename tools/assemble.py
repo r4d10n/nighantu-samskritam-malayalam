@@ -10,7 +10,7 @@ Only chunks that pass the validator and have a review log are included. Writes:
   data/stats.json              coverage and review statistics
 Apte grounding glosses are deliberately left out (see docs/PLAN.md, licensing).
 """
-import json, os, subprocess, sys
+import glob, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAMES = {"amara": "അമരകോശം", "halayudha": "ഹലായുധകോശം", "vaijayanti": "വൈജയന്തീകോശം"}
@@ -28,6 +28,13 @@ def main():
     stats = {k: {"chunks": 0, "chunks_done": 0, "verses": 0, "groups": 0, "words": 0, "review_fixes": 0} for k in NAMES}
     koshas = {k: {"name": NAMES[k], "verses": [], "groups": []} for k in NAMES}
     entries, reverse = {}, {}
+    # Attestation fixes (tools/build_fixes.py + fix pass): gid -> replacement equivalents, checked against the Malayalam dictionaries.
+    fixes = {}
+    for fp in glob.glob(os.path.join(work, "fixes", "*.out.json")):
+        u = os.path.basename(fp)[:-9]
+        if subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "validate_fix.py"), work, u], capture_output=True).returncode: continue
+        for f in json.load(open(fp, encoding="utf-8")): fixes[f["gid"]] = f
+    stats_fix = {"groups_fixed": 0, "meanings_corrected": 0, "no_attested_word": 0}
     for cid in sorted(index):
         k = cid.rsplit("-", 1)[0]; stats[k]["chunks"] += 1
         src_p = os.path.join(work, "chunks", cid + ".json"); out_p = os.path.join(work, "outputs", cid + ".json")
@@ -43,9 +50,17 @@ def main():
             koshas[k]["verses"].append({"num": v["num"], "text": v["text"], "ml": vml[v["num"]], "groups": [g["gid"] for g in v["groups"]]})
             stats[k]["verses"] += 1
             for g in v["groups"]:
-                o = gml[g["gid"]]; glosses = {w["sa"]: w["gloss_ml"] for w in o["words"]}
+                o = dict(gml[g["gid"]]); fx = fixes.get(g["gid"])
+                if fx:
+                    stats_fix["groups_fixed"] += 1
+                    o["equivalents_ml"] = fx["equivalents_ml"]; o["descriptions_ml"] = fx.get("descriptions_ml", [])
+                    if fx.get("meaning_ml"): o["meaning_ml"] = fx["meaning_ml"]; stats_fix["meanings_corrected"] += 1
+                    if fx.get("status") == "no-attested-word": stats_fix["no_attested_word"] += 1
+                glosses = {w["sa"]: w["gloss_ml"] for w in o["words"]}
                 rec = {"gid": g["gid"], "artha": g["artha"], "meaning_ml": o["meaning_ml"], "equivalents_ml": o["equivalents_ml"],
+                       "descriptions_ml": o.get("descriptions_ml", []),
                        "pos": o["pos"], "domain": o["domain"], "note_ml": o.get("note_ml", ""), "verses": g["verses"], "review": stage,
+                       "attestation": ("dictionary-checked" if fx else "as-translated"),
                        "words": [{"sa": w["sa"], "ml": to_ml(w["sa"]), "linga": w["linga"], "gloss_ml": glosses[w["sa"]]} for w in g["words"]]}
                 koshas[k]["groups"].append(rec); stats[k]["groups"] += 1; stats[k]["words"] += len(rec["words"])
                 for w in rec["words"]:
@@ -64,6 +79,7 @@ def main():
     dump("reverse-ml.json", dict(sorted(reverse.items())))
     stats["total"] = {"headwords": len(entries), "malayalam_equivalents": len(reverse),
                       **{f: sum(stats[k][f] for k in NAMES) for f in ("chunks", "chunks_done", "verses", "groups", "words", "review_fixes")}}
+    stats["attestation_fixes"] = stats_fix
     dump("stats.json", stats)
     print(json.dumps(stats["total"]))
 
