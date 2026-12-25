@@ -32,5 +32,10 @@
   "groups": 15868,
   "words": 42467,
   "review_fixes": 3271
+ },
+ "attestation_fixes": {
+  "groups_fixed": 0,
+  "meanings_corrected": 0,
+  "no_attested_word": 0
  }
 }

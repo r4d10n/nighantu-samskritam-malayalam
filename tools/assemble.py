@@ -29,11 +29,11 @@ def main():
     koshas = {k: {"name": NAMES[k], "verses": [], "groups": []} for k in NAMES}
     entries, reverse = {}, {}
     # Attestation fixes (tools/build_fixes.py + fix pass): gid -> replacement equivalents, checked against the Malayalam dictionaries.
-    fixes = {}
+    att_fix = {}
     for fp in glob.glob(os.path.join(work, "fixes", "*.out.json")):
         u = os.path.basename(fp)[:-9]
         if subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools", "validate_fix.py"), work, u], capture_output=True).returncode: continue
-        for f in json.load(open(fp, encoding="utf-8")): fixes[f["gid"]] = f
+        for f in json.load(open(fp, encoding="utf-8")): att_fix[f["gid"]] = f
     stats_fix = {"groups_fixed": 0, "meanings_corrected": 0, "no_attested_word": 0}
     for cid in sorted(index):
         k = cid.rsplit("-", 1)[0]; stats[k]["chunks"] += 1
@@ -50,7 +50,7 @@ def main():
             koshas[k]["verses"].append({"num": v["num"], "text": v["text"], "ml": vml[v["num"]], "groups": [g["gid"] for g in v["groups"]]})
             stats[k]["verses"] += 1
             for g in v["groups"]:
-                o = dict(gml[g["gid"]]); fx = fixes.get(g["gid"])
+                o = dict(gml[g["gid"]]); fx = att_fix.get(g["gid"])
                 if fx:
                     stats_fix["groups_fixed"] += 1
                     o["equivalents_ml"] = fx["equivalents_ml"]; o["descriptions_ml"] = fx.get("descriptions_ml", [])
