@@ -60,11 +60,9 @@ All of these are present in the open dataset behind ashtadhyayi.com (`github.com
 | Olam, English–Malayalam | open licence (ODbL) | bridge for English-sourced glosses |
 | Modern printed Sanskrit–Malayalam dictionaries | in copyright | **not used**; may be consulted by human reviewers only |
 
-### 2.6 Licensing (open question, must be settled before the repo goes public)
+### 2.6 Licensing
 
-- The nighaṇṭu texts and the 19th-century dictionaries are public domain as works.
-- The Cologne digitisations carry their own terms (several are CC BY-NC-SA). Until this is checked work by work, Cologne-derived text is used **only as grounding for translators and is not copied into this repository**. The Malayalam output is new work.
-- The repository stays private until each published source has a recorded licence in `docs/SOURCES.md`.
+The project owner has stated (2026-12-25) that licences are in hand for the non-commercial digitisations and the in-copyright works. All lexica in the dataset are therefore used, and source text may be published with the Malayalam. [SOURCES.md](SOURCES.md) lists every work and tracks which licence documents have been filed; they should be filed before the repository is made public.
 
 ## 3. Data model
 
@@ -108,7 +106,8 @@ Quality gates per phase: 100% of chunks pass the validator; 100% reviewed; a ran
 | Phase | Scope | Output | Status |
 |---|---|---|---|
 | **1. Nighaṇṭus** | Amarakośa, Halāyudha, Vaijayantī: every verse and synonym group | verse translations; 15,868 synonym groups; ~42,000 word entries; thesaurus graph | **in progress** |
-| **2. Core dictionary** | Apte headwords that occur in the three kośas, then the rest of Apte (~31,700 entries) | full sense-by-sense Malayalam entries with Apte's citations translated | planned |
+| **2a. Core dictionary** | the 8,681 Apte entries whose headword occurs in the three kośas; grounded in Apte, Monier-Williams, Śabdakalpadruma, Vācaspatyam, Apte-Hindi | sense-by-sense Malayalam entries, etymology, Apte's citations translated, phrases and compounds | prepared (214 chunks); starts when phase 1 finishes |
+| **2b. Rest of Apte** | the remaining ~23,000 Apte entries | same | planned |
 | **3. Full lexicon** | Monier-Williams (~195,000 headwords), enriched from Śabdakalpadruma and Vācaspatyam; other lexica as cross-checks | complete headword coverage; related words, antonyms | planned |
 | **4. Grammar layer** | Dhātupāṭha, prefixed-root meanings, declension and conjugation tables, derivations | root pages; forms; links to the Aṣṭādhyāyī edition | planned |
 | **5. Specialised** | Names, Purāṇic and Vedic indexes, Buddhist Sanskrit, Āyurveda, epigraphy; English → Sanskrit reverse index | domain supplements | planned |
@@ -142,5 +141,5 @@ web/       reader app (phase 6)
 | Plausible but wrong Malayalam equivalents (plant, animal and technical names especially) | grounding gloss attached to every word; reviewer pass; `note_ml` must say when identification is uncertain; scholar sampling |
 | Sanskrit words passed off as Malayalam (tatsama reuse) | allowed, since Malayalam uses them, but a native equivalent is required as well wherever one exists |
 | Dataset errors in synonym grouping | groups keep their source ids; fixes are logged, not silent |
-| Licence of digitised lexica | §2.6: grounding only, repo private until cleared |
+| Licence of digitised lexica | licences stated to be in hand; documents to be filed (SOURCES.md) before going public |
 | Cost of phase 3 | gate on phase 2 quality; reuse kośa senses; translate distinct senses once |

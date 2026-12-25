@@ -1,0 +1,243 @@
+{
+ "ap90": {
+  "title": "Apte, Practical Sanskrit-English Dictionary (1890)",
+  "lang": "en",
+  "headwords": 45284,
+  "entries": 31720
+ },
+ "mw": {
+  "title": "Monier-Williams, Sanskrit-English (1899)",
+  "lang": "en",
+  "headwords": 195313,
+  "entries": 287628
+ },
+ "mw72": {
+  "title": "Monier-Williams (1872)",
+  "lang": "en",
+  "headwords": 51182,
+  "entries": 55388
+ },
+ "wil": {
+  "title": "Wilson (1832)",
+  "lang": "en",
+  "headwords": 46027,
+  "entries": 44578
+ },
+ "yat": {
+  "title": "Yates (1846)",
+  "lang": "en",
+  "headwords": 46831,
+  "entries": 45206
+ },
+ "ben": {
+  "title": "Benfey (1866)",
+  "lang": "en",
+  "headwords": 17702,
+  "entries": 17309
+ },
+ "md": {
+  "title": "Macdonell (1893)",
+  "lang": "en",
+  "headwords": 20293,
+  "entries": 20749
+ },
+ "cae": {
+  "title": "Cappeller, Sanskrit-English (1891)",
+  "lang": "en",
+  "headwords": 39768,
+  "entries": 40068
+ },
+ "lan": {
+  "title": "Lanman's Reader vocabulary",
+  "lang": "en",
+  "headwords": 4844,
+  "entries": 4944
+ },
+ "shs": {
+  "title": "Shabda-Sagara (1900)",
+  "lang": "en",
+  "headwords": 48621,
+  "entries": 47312
+ },
+ "bhs": {
+  "title": "Edgerton, Buddhist Hybrid Sanskrit",
+  "lang": "en",
+  "headwords": 18002,
+  "entries": 17839
+ },
+ "skd": {
+  "title": "Shabdakalpadruma",
+  "lang": "sa",
+  "headwords": 65977,
+  "entries": 42196
+ },
+ "vcp": {
+  "title": "Vachaspatyam",
+  "lang": "sa",
+  "headwords": 50113,
+  "entries": 48370
+ },
+ "skk": {
+  "title": "Shabdarthakaustubha / Kalpadruma",
+  "lang": "sa",
+  "headwords": 0,
+  "entries": 48713
+ },
+ "aptehindi": {
+  "title": "Apte, Sanskrit-Hindi",
+  "lang": "hi",
+  "headwords": 89031,
+  "entries": 111237
+ },
+ "pwg": {
+  "title": "Boehtlingk-Roth, Grosses Petersburger Woerterbuch",
+  "lang": "de",
+  "headwords": 108952,
+  "entries": 122736
+ },
+ "pw": {
+  "title": "Boehtlingk, kuerzerer Fassung",
+  "lang": "de",
+  "headwords": 135358,
+  "entries": 135787
+ },
+ "ccs": {
+  "title": "Cappeller, Sanskrit-Woerterbuch",
+  "lang": "de",
+  "headwords": 29743,
+  "entries": 30010
+ },
+ "sch": {
+  "title": "Schmidt, Nachtraege",
+  "lang": "de",
+  "headwords": 28933,
+  "entries": 29123
+ },
+ "gra": {
+  "title": "Grassmann, Rig-Veda",
+  "lang": "de",
+  "headwords": 10340,
+  "entries": 10785
+ },
+ "bur": {
+  "title": "Burnouf",
+  "lang": "fr",
+  "headwords": 19193,
+  "entries": 19775
+ },
+ "stc": {
+  "title": "Stchoupak",
+  "lang": "fr",
+  "headwords": 24838,
+  "entries": 24574
+ },
+ "bop": {
+  "title": "Bopp, Glossarium",
+  "lang": "la",
+  "headwords": 8524,
+  "entries": 8960
+ },
+ "pe": {
+  "title": "Puranic Encyclopedia",
+  "lang": "en",
+  "headwords": 6661,
+  "entries": 8799
+ },
+ "pui": {
+  "title": "Purana Index",
+  "lang": "en",
+  "headwords": 11863,
+  "entries": 17512
+ },
+ "vei": {
+  "title": "Vedic Index",
+  "lang": "en",
+  "headwords": 3756,
+  "entries": 3834
+ },
+ "mci": {
+  "title": "Mahabharata Cultural Index",
+  "lang": "en",
+  "headwords": 2369,
+  "entries": 2643
+ },
+ "inm": {
+  "title": "Index to the Names in the Mahabharata",
+  "lang": "en",
+  "headwords": 9475,
+  "entries": 12647
+ },
+ "pgn": {
+  "title": "Personal and Geographical Names in the Gupta Inscriptions",
+  "lang": "en",
+  "headwords": 488,
+  "entries": 485
+ },
+ "ieg": {
+  "title": "Indian Epigraphical Glossary",
+  "lang": "en",
+  "headwords": 7585,
+  "entries": 7907
+ },
+ "acc": {
+  "title": "Aufrecht, Catalogus Catalogorum",
+  "lang": "en",
+  "headwords": 32792,
+  "entries": 48230
+ },
+ "krm": {
+  "title": "Kshiratarangini / dhatu commentaries",
+  "lang": "sa",
+  "headwords": 1704,
+  "entries": 2061
+ },
+ "bharati": {
+  "title": "Bharati Kosha",
+  "lang": "sa",
+  "headwords": 36771,
+  "entries": 22398
+ },
+ "armh": {
+  "title": "Abhidhanaratnamala (Cologne)",
+  "lang": "sa",
+  "headwords": 6693,
+  "entries": 7907
+ },
+ "gst": {
+  "title": "Goldstuecker",
+  "lang": "en",
+  "headwords": 6765,
+  "entries": 6780
+ },
+ "snp": {
+  "title": "Shastriya glossary",
+  "lang": "en",
+  "headwords": 448,
+  "entries": 453
+ },
+ "pd": {
+  "title": "Deccan College Dictionary sample",
+  "lang": "en",
+  "headwords": 0,
+  "entries": 0
+ },
+ "ae": {
+  "title": "Apte, English-Sanskrit",
+  "lang": "en-sa",
+  "headwords": 11347,
+  "entries": 11364
+ },
+ "mwe": {
+  "title": "Monier-Williams, English-Sanskrit",
+  "lang": "en-sa",
+  "headwords": 28238,
+  "entries": 32378
+ },
+ "bor": {
+  "title": "Borooah, English-Sanskrit",
+  "lang": "en-sa",
+  "headwords": 22012,
+  "entries": 24608
+ },
+ "_union_sanskrit_headwords": 367629
+}
