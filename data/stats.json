@@ -25,7 +25,7 @@
  },
  "total": {
   "headwords": 18787,
-  "malayalam_equivalents": 18608,
+  "malayalam_equivalents": 18360,
   "chunks": 121,
   "chunks_done": 121,
   "verses": 5644,
@@ -34,8 +34,8 @@
   "review_fixes": 3271
  },
  "attestation_fixes": {
-  "groups_fixed": 0,
-  "meanings_corrected": 0,
-  "no_attested_word": 0
+  "groups_fixed": 5844,
+  "meanings_corrected": 59,
+  "no_attested_word": 185
  }
 }

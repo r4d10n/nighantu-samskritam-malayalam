@@ -1,0 +1,3436 @@
+[
+ {
+  "id": "apte:9520",
+  "headword": "एक",
+  "forms": [
+   "एक"
+  ],
+  "pos": "pronoun",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഇ (ഇൺ — ഗമിക്കുക) എന്ന ധാതുവിനോട് കൻ പ്രത്യയം (ഉണാദിസൂത്രം 3.43); സർവനാമവിശേഷണം.",
+  "senses": [
+   {
+    "meaning_ml": "ഒന്ന്, ഒറ്റ; തനിച്ച്, മാത്രം.",
+    "equivalents_ml": [
+     "ഒന്ന്",
+     "ഒറ്റയായ",
+     "ഒരു",
+     "ഏകം"
+    ],
+    "domain": "knowledge-language",
+    "citations": []
+   },
+   {
+    "meaning_ml": "മറ്റാരും കൂടെയില്ലാത്ത, തനിച്ചുള്ള.",
+    "equivalents_ml": [
+     "തനിച്ചുള്ള",
+     "ഒറ്റയ്ക്കുള്ള",
+     "മറ്റൊന്നിനോടുകൂടാത്ത"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "മറ്റൊന്നിനോടുകൂടാത്ത"
+    ]
+   },
+   {
+    "meaning_ml": "ഒന്നുതന്നെയായ, അതുതന്നെയായ, ഭിന്നമല്ലാത്ത.",
+    "equivalents_ml": [
+     "ഒന്നുതന്നെയായ",
+     "അനന്യമായ",
+     "ഭിന്നമല്ലാത്ത"
+    ],
+    "domain": "quality",
+    "citations": [
+     {
+      "sa": "एकान्वयो मम",
+      "ref": "Ś. 7",
+      "ml": "(ഇവൻ) എന്റെ അതേ വംശത്തിൽപ്പെട്ടവനാണ്"
+     },
+     {
+      "sa": "मनस्येकं वचस्येकं कर्मण्येकं महात्मनां",
+      "ref": "H. 1. 101",
+      "ml": "മഹാത്മാക്കൾക്കു മനസ്സിലും വാക്കിലും പ്രവൃത്തിയിലും ഒന്നുതന്നെ"
+     }
+    ]
+   },
+   {
+    "meaning_ml": "ഉറച്ച, മാറ്റമില്ലാത്ത.",
+    "equivalents_ml": [
+     "ഉറപ്പായ",
+     "മാറ്റമില്ലാത്ത"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "തന്റെ ഇനത്തിൽ ഒറ്റയായ, അനന്യസാധാരണമായ, അപൂർവമായ.",
+    "equivalents_ml": [
+     "ഒറ്റയായ",
+     "അനന്യസാധാരണമായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "മുഖ്യമായ, ശ്രേഷ്ഠമായ, പ്രധാനപ്പെട്ട, ഏകമായ.",
+    "equivalents_ml": [
+     "ശ്രേഷ്ഠമായ",
+     "പ്രധാനപ്പെട്ട",
+     "മുഖ്യമായ"
+    ],
+    "domain": "quality",
+    "citations": [
+     {
+      "sa": "°ऐश्वर्य",
+      "ref": "M. 1. 1",
+      "ml": "ഏകൈശ്വര്യം — ഏകാധിപത്യം, ഒറ്റയ്ക്കുള്ള പരമാധികാരം"
+     },
+     {
+      "sa": "एको रागिषु राजते",
+      "ref": "Bh. 3. 121",
+      "ml": "അനുരാഗികളിൽ ഒരുവൻ മാത്രം (ശിവൻ) മുഖ്യനായി ശോഭിക്കുന്നു"
+     }
+    ]
+   },
+   {
+    "meaning_ml": "തുല്യമായി മറ്റൊന്നില്ലാത്ത, അതുല്യമായ.",
+    "equivalents_ml": [
+     "അതുല്യമായ",
+     "തുല്യമായി മറ്റൊന്നില്ലാത്ത"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "തുല്യമായി മറ്റൊന്നില്ലാത്ത"
+    ]
+   },
+   {
+    "meaning_ml": "രണ്ടിലോ പലതിലോ ഒന്ന്.",
+    "equivalents_ml": [
+     "ഒരുത്തൻ",
+     "ഒന്ന്",
+     "പലതിൽ ഒന്ന്"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "അനിശ്ചയാർത്ഥത്തിൽ ‘ഒരു’ എന്ന അർത്ഥത്തിൽ പലപ്പോഴും പ്രയോഗിക്കുന്നു.",
+    "equivalents_ml": [
+     "ഒരു",
+     "ഏതോ ഒരു"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "ज्योतिरेकं",
+      "ref": "Ś. 5. 30",
+      "ml": "ഒരു തേജസ്സ്"
+     }
+    ]
+   },
+   {
+    "meaning_ml": "സത്യമായ.",
+    "equivalents_ml": [
+     "സത്യമായ",
+     "നേരായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "അൽപമായ, ചെറുതായ.",
+    "equivalents_ml": [
+     "ചെറുതായ",
+     "അൽപമായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "സമാസമധ്യത്തിൽ ‘മാത്രം’ എന്ന അർത്ഥത്തിൽ വിശേഷണമായോ ക്രിയാവിശേഷണമായോ പലപ്പോഴും വരുന്നു.",
+    "equivalents_ml": [
+     "മാത്രം",
+     "മാത്രമായ"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "दोषैकदृक्",
+      "ref": "",
+      "ml": "ദോഷങ്ങളിൽ മാത്രം കണ്ണുള്ളവൻ"
+     },
+     {
+      "sa": "त्वदेकेषु",
+      "ref": "Ku. 3. 15",
+      "ml": "നിന്റെ ഒരേയൊരു അമ്പു മാത്രം"
+     },
+     {
+      "sa": "भोगैकबद्धस्पृहः",
+      "ref": "",
+      "ml": "ഭോഗങ്ങളിൽ മാത്രം ആഗ്രഹം കെട്ടിയിട്ടവൻ"
+     }
+    ]
+   },
+   {
+    "meaning_ml": "ഏകഃ—അന്യഃ അഥവാ അപരഃ എന്ന ജോടിയിൽ ‘ഒരുവൻ—മറ്റവൻ’; ബഹുവചനത്തിൽ ‘ചിലർ’ (‘മറ്റു ചിലർ’ എന്നതിനോടു ചേർന്ന്).",
+    "equivalents_ml": [
+     "ഒരുവൻ",
+     "ചിലർ"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) വിഷ്ണു, പരമാത്മാവ്.",
+    "equivalents_ml": [
+     "വിഷ്ണു",
+     "പരമാത്മാവ്"
+    ],
+    "domain": "deity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(സ്ത്രീലിംഗം — ഏകാ) ദുർഗ.",
+    "equivalents_ml": [
+     "ദുർഗ",
+     "പാർവതി"
+    ],
+    "domain": "deity",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एकांशः",
+    "meaning_ml": "വേറിട്ട ഒരു ഭാഗം; പൊതുവേ ഭാഗം"
+   },
+   {
+    "sa": "एकाक्ष",
+    "meaning_ml": "(1) ഒറ്റ അച്ചുതണ്ടുള്ള; (2) ഒറ്റക്കണ്ണുള്ള; (3) ശ്രേഷ്ഠമായ കണ്ണുള്ള; (പുല്ലിംഗം) (1) കാക്ക, (2) ശിവൻ"
+   },
+   {
+    "sa": "एकाक्षर",
+    "meaning_ml": "ഒറ്റ അക്ഷരമുള്ള; (നപുംസകം) (1) ഒറ്റ അക്ഷരം, (2) പവിത്രമായ ഓംകാരം"
+   },
+   {
+    "sa": "एकाक्षरकोशः",
+    "meaning_ml": "പുരുഷോത്തമദേവൻ രചിച്ച ഏകാക്ഷരപദങ്ങളുടെ നിഘണ്ടു"
+   },
+   {
+    "sa": "एकाक्षरीभावः",
+    "meaning_ml": "ഒറ്റ അക്ഷരമായിത്തീരൽ, (അക്ഷരങ്ങളുടെ) സങ്കോചം"
+   },
+   {
+    "sa": "एकाग्र",
+    "meaning_ml": "(1) ഒരേ വിഷയത്തിലോ ബിന്ദുവിലോ ഉറപ്പിച്ച; (2) അതീവ ശ്രദ്ധയുള്ള, ഏകാഗ്രതയുള്ള; (3) കുഴങ്ങാത്ത; (4) പ്രസിദ്ധമായ; (5) ഒറ്റ മുനയുള്ള; (പുല്ലിംഗം, ഗണിതത്തിൽ) വിഭജിക്കപ്പെട്ട രൂപത്തിന്റെ നീണ്ട വശം മുഴുവൻ"
+   },
+   {
+    "sa": "एकाग्रचित्त",
+    "meaning_ml": "ഏകാഗ്രമായ മനസ്സുള്ള, അവിഭക്തശ്രദ്ധയുള്ള"
+   },
+   {
+    "sa": "एकाग्रमनस्",
+    "meaning_ml": "ഏകാഗ്രമായ മനസ്സുള്ള"
+   },
+   {
+    "sa": "एकाग्रचित्तम्",
+    "meaning_ml": "മനസ്സിന്റെ ഏകാഗ്രത, ലക്ഷ്യത്തിലുള്ള ഉറപ്പ്"
+   },
+   {
+    "sa": "एकाग्रचित्तता",
+    "meaning_ml": "മനസ്സിന്റെ ഏകാഗ്രത"
+   },
+   {
+    "sa": "एकाग्रदृष्टि",
+    "meaning_ml": "ഒരേ സ്ഥാനത്തു കണ്ണുറപ്പിച്ച"
+   },
+   {
+    "sa": "एकाग्र्य",
+    "meaning_ml": "ഏകാഗ്രമായ; (നപുംസകം) ഏകാഗ്രത"
+   },
+   {
+    "sa": "एकाङ्गः",
+    "meaning_ml": "(1) അംഗരക്ഷകൻ; (2) ബുധൻ അഥവാ ചൊവ്വ; (3) വിഷ്ണു"
+   },
+   {
+    "sa": "एकाङ्गम्",
+    "meaning_ml": "(1) ഒരൊറ്റ അവയവം അഥവാ ഭാഗം; (2) ചന്ദനം; (3) തല"
+   },
+   {
+    "sa": "एकाङ्गिका",
+    "meaning_ml": "ചന്ദനംകൊണ്ടുണ്ടാക്കിയ കൂട്ട്"
+   },
+   {
+    "sa": "एकाण्डः",
+    "meaning_ml": "ഒരുതരം കുതിര"
+   },
+   {
+    "sa": "एकाधिपतिः",
+    "meaning_ml": "ഏകാധിപതി, ഏകച്ഛത്രാധിപതിയായ രാജാവ്"
+   },
+   {
+    "sa": "एकानंशा",
+    "meaning_ml": "ചന്ദ്രന്റെ അംശം ലഭിക്കാത്ത ഏകദിനം; കുഹൂ അഥവാ അമാവാസിയുടെ വിശേഷണം (കൃഷ്ണനോടൊപ്പം ജനിച്ച്, കൃഷ്ണബലദേവന്മാരോടൊപ്പം ആരാധിക്കപ്പെടുന്ന, ദുർഗയായി കരുതപ്പെടുന്ന ദേവി)"
+   },
+   {
+    "sa": "एकानुदिष्ट",
+    "meaning_ml": "ശ്രാദ്ധഭോജനമായി ശേഷിച്ച; അടുത്തിടെ അതിൽ പങ്കുകൊണ്ട; (നപുംസകം) (ഈയിടെ മരിച്ച) ഒരൊറ്റ പിതൃവിനായുള്ള ശ്രാദ്ധം"
+   },
+   {
+    "sa": "एकान्त",
+    "meaning_ml": "(1) വിജനമായ, ഒറ്റപ്പെട്ട; (2) മാറിയുള്ള, വേറിട്ട; (3) ഒരേ ലക്ഷ്യത്തിലേക്കു മാത്രം തിരിഞ്ഞ; (4) അത്യധികമായ; (5) ഒന്നിനെ മാത്രം ആരാധിക്കുന്ന; (6) നിശ്ചിതമായ, മാറ്റമില്ലാത്ത, നിത്യമായ"
+   },
+   {
+    "sa": "एकान्तः",
+    "meaning_ml": "(1) വിജനസ്ഥലം, ഏകാന്തത; (2) അനന്യത; (3) മാറ്റമില്ലാത്ത നിയമം അഥവാ പെരുമാറ്റരീതി; (4) ഏകലക്ഷ്യം അഥവാ അതിര്"
+   },
+   {
+    "sa": "एकान्तम्",
+    "meaning_ml": "ഏകമായ ആശ്രയം, ഉറച്ച നിയമം അഥവാ തത്ത്വം; (അവ്യയമായി — ഏകാന്തേന, ഏകാന്തതഃ, ഏകാന്തേ എന്നും) (1) മാത്രമായി, നിശ്ചയമായും, എപ്പോഴും; (2) അത്യന്തം, തീർത്തും; (3) തനിച്ച്, രഹസ്യമായി"
+   },
+   {
+    "sa": "एकान्तभूत",
+    "meaning_ml": "തനിച്ചായ, ഏകാകിയായ"
+   },
+   {
+    "sa": "एकान्तमति",
+    "meaning_ml": "ഒരേ വിഷയത്തിൽ മാത്രം മനസ്സർപ്പിച്ച"
+   },
+   {
+    "sa": "एकान्तविहारिन्",
+    "meaning_ml": "തനിച്ചു സഞ്ചരിക്കുന്നവൻ"
+   },
+   {
+    "sa": "एकान्तसुषमा",
+    "meaning_ml": "‘നല്ല വർഷങ്ങൾ മാത്രമുള്ളത്’; ജൈനരുടെ ഒരു കാലവിഭാഗം"
+   },
+   {
+    "sa": "एकान्तस्थित",
+    "meaning_ml": "മാറിനിൽക്കുന്ന, വേറിട്ടു കഴിയുന്ന"
+   },
+   {
+    "sa": "एकान्तर",
+    "meaning_ml": "ഒന്നിടവിട്ട, ഒന്നിന്റെ അകലമുള്ള; (പുല്ലിംഗം) ഒന്നിടവിട്ട ദിവസം വരുന്ന ഒരുതരം പനി"
+   },
+   {
+    "sa": "एकान्तिक",
+    "meaning_ml": "അന്തിമമായ, തീർച്ചയായ"
+   },
+   {
+    "sa": "एकान्तित्वम्",
+    "meaning_ml": "ഒരേ വിഷയത്തിലുള്ള ഭക്തി"
+   },
+   {
+    "sa": "एकान्तिन्",
+    "meaning_ml": "ഒരേ വിഷയത്തിൽ മാത്രം ഭക്തിയുള്ള; (പുല്ലിംഗം) വിഷ്ണുഭക്തൻ"
+   },
+   {
+    "sa": "एकान्नम्",
+    "meaning_ml": "ഒരേ ഭക്ഷണം"
+   },
+   {
+    "sa": "एकान्नः",
+    "meaning_ml": "ഒരേ ഊണു പങ്കിടുന്നവൻ, സഹഭോജി"
+   },
+   {
+    "sa": "एकान्नादिन्",
+    "meaning_ml": "ഒരേ ഊണു പങ്കിടുന്നവൻ, സഹഭോജി"
+   },
+   {
+    "sa": "एकाब्दा",
+    "meaning_ml": "ഒരു വയസ്സായ പശുക്കിടാവ്"
+   },
+   {
+    "sa": "एकायन",
+    "meaning_ml": "(1) ഒരാൾക്കു മാത്രം കടക്കാവുന്ന (ഒറ്റയടിപ്പാത പോലെ); (2) ഒരേ വിഷയത്തിൽ ചിന്തയുറപ്പിച്ച, ഏകാഗ്രമായ"
+   },
+   {
+    "sa": "एकायनम्",
+    "meaning_ml": "(1) വിജനസ്ഥലം; (2) സംഗമസ്ഥാനം; (3) ചിന്തകളുടെ ഐക്യം; (4) ഏകദൈവവാദം; (5) ഏകലക്ഷ്യം"
+   },
+   {
+    "sa": "एकायनीभूय",
+    "meaning_ml": "ഏകമനസ്സായി, ഐകകണ്ഠ്യേന"
+   },
+   {
+    "sa": "एकायनगत",
+    "meaning_ml": "ഒരേ വിഷയത്തിൽ ചിന്തയുറപ്പിച്ച (ഏകായനത്തിനു തുല്യം)"
+   },
+   {
+    "sa": "एकार्णवः",
+    "meaning_ml": "സർവത്ര ഒരേ കടലായിത്തീരുന്ന മഹാപ്രളയം"
+   },
+   {
+    "sa": "एकार्थ",
+    "meaning_ml": "ഒരേ അർത്ഥമുള്ള; ഒരേ ലക്ഷ്യമുള്ള; (പുല്ലിംഗം) (1) ഒരേ വസ്തു, ലക്ഷ്യം അഥവാ ഉദ്ദേശ്യം; (2) ഒരേ അർത്ഥം; (3) ഒരു നിഘണ്ടുവിന്റെ പേര്"
+   },
+   {
+    "sa": "एकावम",
+    "meaning_ml": "ഒന്നുകൊണ്ടു കുറഞ്ഞ, ഒന്നു താഴ്ന്ന"
+   },
+   {
+    "sa": "एकावयव",
+    "meaning_ml": "ഒരേ ഘടകങ്ങൾകൊണ്ടുണ്ടായ"
+   },
+   {
+    "sa": "एकाशीत",
+    "meaning_ml": "എൺപത്തൊന്നാമത്തെ"
+   },
+   {
+    "sa": "एकाशीतितम",
+    "meaning_ml": "എൺപത്തൊന്നാമത്തെ"
+   },
+   {
+    "sa": "एकाशीतिः",
+    "meaning_ml": "എൺപത്തൊന്ന്"
+   },
+   {
+    "sa": "एकाष्टका",
+    "meaning_ml": "(1) പൗർണമിക്കു ശേഷമുള്ള ആദ്യത്തെ അഥവാ മുഖ്യമായ അഷ്ടക; (2) മാഘമാസത്തിലെ കറുത്തപക്ഷ അഷ്ടമി (അന്നു ശ്രാദ്ധം നടത്തണം)"
+   },
+   {
+    "sa": "एकाष्ठील",
+    "meaning_ml": "ഒറ്റക്കുരുവുള്ള; (പുല്ലിംഗം) ബകവൃക്ഷം എന്ന ചെടി"
+   },
+   {
+    "sa": "एकाहः",
+    "meaning_ml": "(1) ഒരു ദിവസത്തെ കാലം; (2) ഒരു ദിവസം നീളുന്ന യാഗം"
+   },
+   {
+    "sa": "एकाहगमः",
+    "meaning_ml": "ഒരു ദിവസത്തെ വഴിദൂരം"
+   },
+   {
+    "sa": "एकाहाध्वा",
+    "meaning_ml": "ഒരു ദിവസത്തെ വഴിദൂരം"
+   },
+   {
+    "sa": "एकातपत्र",
+    "meaning_ml": "ഒരേയൊരു വെൺകൊറ്റക്കുടയുള്ള (സാർവഭൗമാധിപത്യത്തെ കാണിക്കുന്നു)"
+   },
+   {
+    "sa": "एकात्मन्",
+    "meaning_ml": "തന്നെ മാത്രം ആശ്രയിക്കുന്ന, തനിച്ചായ"
+   },
+   {
+    "sa": "एकादेशः",
+    "meaning_ml": "രണ്ടോ അധികമോ അക്ഷരങ്ങൾക്കു പകരം വരുന്ന ഒറ്റ ആദേശം (ഒരു സ്വരം ലോപിച്ചോ രണ്ടും ലയിച്ചോ ഉണ്ടാകുന്നത്)"
+   },
+   {
+    "sa": "एकायु",
+    "meaning_ml": "(1) ഏറ്റവും നല്ല അന്നം നൽകുന്ന; (2) ആദ്യത്തെ ജീവി"
+   },
+   {
+    "sa": "एकावलिः",
+    "meaning_ml": "(1) മുത്തിന്റെയോ മണികളുടെയോ ഒറ്റയിഴ മാല; (2) (അലങ്കാരശാസ്ത്രത്തിൽ) വിശേഷണവിശേഷ്യങ്ങൾ ക്രമമായി ശൃംഖലപോലെ കോർത്തു പറയുന്ന ഏകാവലി എന്ന അലങ്കാരം"
+   },
+   {
+    "sa": "एकावली",
+    "meaning_ml": "ഒറ്റയിഴ മാല; ഏകാവലി എന്ന അലങ്കാരം"
+   },
+   {
+    "sa": "एकोक्तिः",
+    "meaning_ml": "ഒരൊറ്റ പ്രയോഗം അഥവാ വാക്ക്"
+   },
+   {
+    "sa": "एकोत्तर",
+    "meaning_ml": "ഒന്നുകൊണ്ടു കൂടിയ, ഒന്നൊന്നായി വർധിക്കുന്ന"
+   },
+   {
+    "sa": "एकोदकः",
+    "meaning_ml": "ഒരേ പിതൃവിന് ഉദകക്രിയ ചെയ്യുന്നതിലൂടെ ബന്ധപ്പെട്ട ബന്ധു"
+   },
+   {
+    "sa": "एकोदरः",
+    "meaning_ml": "ഒരേ വയറ്റിൽ പിറന്ന സഹോദരൻ"
+   },
+   {
+    "sa": "एकोदरा",
+    "meaning_ml": "ഒരേ വയറ്റിൽ പിറന്ന സഹോദരി"
+   },
+   {
+    "sa": "एकोदात्त",
+    "meaning_ml": "ഒരൊറ്റ ഉദാത്തസ്വരമുള്ള"
+   },
+   {
+    "sa": "एकोद्दिष्टम्",
+    "meaning_ml": "മറ്റു പിതൃക്കളെ ഉൾപ്പെടുത്താതെ മരിച്ച ഒരാളെ മാത്രം ഉദ്ദേശിച്ചു നടത്തുന്ന ശ്രാദ്ധം"
+   },
+   {
+    "sa": "एकोन",
+    "meaning_ml": "ഒന്നു കുറഞ്ഞ"
+   },
+   {
+    "sa": "एकर्च्",
+    "meaning_ml": "ഒരൊറ്റ ഋക്കുള്ള"
+   },
+   {
+    "sa": "एकैक",
+    "meaning_ml": "ഓരോന്നായ, ഒറ്റയൊറ്റയായ"
+   },
+   {
+    "sa": "एकैकम्",
+    "meaning_ml": "ഓരോന്നോരോന്നായി, വെവ്വേറെ"
+   },
+   {
+    "sa": "एकैकशः",
+    "meaning_ml": "ഓരോന്നോരോന്നായി, വെവ്വേറെ"
+   },
+   {
+    "sa": "एकौघः",
+    "meaning_ml": "ഇടമുറിയാത്ത ഒഴുക്ക്"
+   },
+   {
+    "sa": "एककपाल",
+    "meaning_ml": "ഒരൊറ്റ കപാലത്തിൽ (പാത്രത്തിൽ) ഉള്ള"
+   },
+   {
+    "sa": "एककर",
+    "meaning_ml": "(1) ഒരേ കാര്യം മാത്രം ചെയ്യുന്ന; (2) ഒറ്റക്കൈയുള്ള; (3) ഒറ്റ രശ്മിയുള്ള"
+   },
+   {
+    "sa": "एककार्य",
+    "meaning_ml": "(1) ഒത്തൊരുമിച്ചു പ്രവർത്തിക്കുന്ന, സഹപ്രവർത്തകനായ; (2) ഒരേ ലക്ഷ്യം സാധിക്കുന്ന; (3) ഒരേ തൊഴിലുള്ള; (നപുംസകം) ഏകമായ അഥവാ ഒരേ കാര്യം"
+   },
+   {
+    "sa": "एककालः",
+    "meaning_ml": "(1) ഒരു സമയം; (2) ഒരേ സമയം"
+   },
+   {
+    "sa": "एककालम्",
+    "meaning_ml": "ഒരു സമയത്ത്, ഒരേ സമയത്ത് (ഏകകാലേ എന്നും)"
+   },
+   {
+    "sa": "एककालभोजनम्",
+    "meaning_ml": "നിശ്ചിതസമയത്തിനുള്ളിൽ ഒരു നേരം മാത്രം ഭക്ഷിക്കൽ"
+   },
+   {
+    "sa": "एककालिक",
+    "meaning_ml": "(1) ഒരിക്കൽ മാത്രം സംഭവിക്കുന്ന; (2) സമകാലികമായ"
+   },
+   {
+    "sa": "एककालीन",
+    "meaning_ml": "(1) ഒരിക്കൽ മാത്രം സംഭവിക്കുന്ന; (2) സമകാലികമായ"
+   },
+   {
+    "sa": "एककुण्डलः",
+    "meaning_ml": "കുബേരൻ; ബലഭദ്രൻ; ശേഷൻ"
+   },
+   {
+    "sa": "एककुष्ठम्",
+    "meaning_ml": "ഒരുതരം കുഷ്ഠം (ശരീരം കറുപ്പും ചുവപ്പും കലർന്ന നിറമാകുന്ന, അസാധ്യമായത് — സുശ്രുതൻ)"
+   },
+   {
+    "sa": "एकक्षीरम्",
+    "meaning_ml": "ഒരേ ഒരുവളുടെ (ധാത്രി മുതലായവളുടെ) പാൽ"
+   },
+   {
+    "sa": "एकगय्यः",
+    "meaning_ml": "പരമാത്മാവ്"
+   },
+   {
+    "sa": "एकगुरु",
+    "meaning_ml": "ഒരേ ഗുരുവുള്ള; (പുല്ലിംഗം) സതീർഥ്യൻ, ഒരേ ഗുരുവിന്റെ ശിഷ്യൻ"
+   },
+   {
+    "sa": "एकगुरुक",
+    "meaning_ml": "ഒരേ ഗുരുവുള്ള; (പുല്ലിംഗം) സതീർഥ്യൻ"
+   },
+   {
+    "sa": "एकग्राम",
+    "meaning_ml": "ഒരേ ഗ്രാമത്തിൽ പാർക്കുന്ന; (പുല്ലിംഗം) ഒരേ ഗ്രാമം"
+   },
+   {
+    "sa": "एकचक्र",
+    "meaning_ml": "(1) ഒറ്റച്ചക്രമുള്ള; (2) ഒരേ രാജാവു ഭരിക്കുന്ന; (പുല്ലിംഗം) സൂര്യന്റെ രഥം"
+   },
+   {
+    "sa": "एकचक्रवर्तिन्",
+    "meaning_ml": "ലോകം മുഴുവന്റെയും ഏകനാഥൻ, സാർവഭൗമൻ"
+   },
+   {
+    "sa": "एकचत्वारिंशत्",
+    "meaning_ml": "നാൽപത്തൊന്ന്"
+   },
+   {
+    "sa": "एकचर",
+    "meaning_ml": "(1) തനിച്ചു സഞ്ചരിക്കുന്ന അഥവാ ജീവിക്കുന്ന; (2) ഒരൊറ്റ പരിചാരകനുള്ള; (3) പരസഹായമില്ലാതെ ജീവിക്കുന്ന; (4) ഒന്നിച്ചോ ഒരേ സമയത്തോ പോകുന്ന; (5) കൂട്ടമായി നടക്കുന്ന; (പുല്ലിംഗം) കാണ്ടാമൃഗം"
+   },
+   {
+    "sa": "एकचरण",
+    "meaning_ml": "ഒറ്റക്കാലുള്ള"
+   },
+   {
+    "sa": "एकचारिन्",
+    "meaning_ml": "(1) തനിച്ചു ജീവിക്കുന്ന; (2) തനിച്ചോ ഒരൊറ്റ അനുചരനോടുകൂടിയോ പോകുന്ന"
+   },
+   {
+    "sa": "एकचारिणी",
+    "meaning_ml": "പതിവ്രത, ഭർത്താവിൽ മാത്രം നിഷ്ഠയുള്ള ഭാര്യ"
+   },
+   {
+    "sa": "एकचित्त",
+    "meaning_ml": "ഒന്നിനെപ്പറ്റി മാത്രം ചിന്തിക്കുന്ന, ഒരേ വിഷയത്തിൽ മുഴുകിയ"
+   },
+   {
+    "sa": "एकचित्तम्",
+    "meaning_ml": "(1) ഒരേ വിഷയത്തിൽ ചിന്തയുടെ ഉറപ്പ്; (2) ഏകാഭിപ്രായം"
+   },
+   {
+    "sa": "एकचित्तीभूय",
+    "meaning_ml": "ഏകമനസ്സായി, ഐകകണ്ഠ്യേന"
+   },
+   {
+    "sa": "एकचित्तता",
+    "meaning_ml": "മനസ്സിന്റെ ഉറപ്പ്, യോജിപ്പ്, ഏകാഭിപ്രായം"
+   },
+   {
+    "sa": "एकचिन्तनम्",
+    "meaning_ml": "ഒരേ വിഷയത്തെപ്പറ്റി മാത്രമുള്ള ചിന്ത"
+   },
+   {
+    "sa": "एकचेतस्",
+    "meaning_ml": "ഏകമനസ്സുള്ള, ഏകാഭിപ്രായമുള്ള"
+   },
+   {
+    "sa": "एकमनस्",
+    "meaning_ml": "ഏകമനസ്സുള്ള, ഏകാഭിപ്രായമുള്ള"
+   },
+   {
+    "sa": "एकचोदन",
+    "meaning_ml": "ഒരേ വിധിയെ ആശ്രയിക്കുന്ന; (നപുംസകം) ഏകവചനത്തിൽ പരാമർശിക്കൽ"
+   },
+   {
+    "sa": "एकज",
+    "meaning_ml": "(1) തനിച്ചു ജനിച്ച; (2) ഒറ്റയ്ക്കു വളരുന്ന (മരം); (3) തന്റെ ഇനത്തിൽ ഒറ്റയായ; (4) ഒരേപോലെയുള്ള, മാറ്റമില്ലാത്ത"
+   },
+   {
+    "sa": "एकजः",
+    "meaning_ml": "ഒരേ മാതാപിതാക്കളുടെ പുത്രൻ, സഹോദരൻ"
+   },
+   {
+    "sa": "एकजा",
+    "meaning_ml": "ഒരേ മാതാപിതാക്കളുടെ പുത്രി, സഹോദരി"
+   },
+   {
+    "sa": "एकजन्मन्",
+    "meaning_ml": "(1) രാജാവ്; (2) ശൂദ്രൻ"
+   },
+   {
+    "sa": "एकजात",
+    "meaning_ml": "ഒരേ മാതാപിതാക്കളിൽനിന്നു ജനിച്ച"
+   },
+   {
+    "sa": "एकजाति",
+    "meaning_ml": "(1) ഒരിക്കൽ മാത്രം ജനിച്ച; (2) ഒരേ കുലത്തിലോ ജാതിയിലോ പെട്ട; (പുല്ലിംഗം) ശൂദ്രൻ (ദ്വിജന്റെ വിപരീതം)"
+   },
+   {
+    "sa": "एकजातीय",
+    "meaning_ml": "ഒരേ ഇനത്തിലോ കുലത്തിലോ പെട്ട"
+   },
+   {
+    "sa": "एकज्या",
+    "meaning_ml": "ചാപത്തിന്റെ ഞാൺ; ജ്യാവ്"
+   }
+  ],
+  "note_ml": "ആപ്തേയുടെ ഈ പദത്തിലെ സമാസഭാഗം വളരെ ദീർഘമാണ്; ലഭ്യമായ പാഠം ‘ഏകജ്യാ’ വരെ മാത്രമേയുള്ളൂ, അതിനാൽ അതിനുശേഷമുള്ള സമാസങ്ങൾ ഇവിടെ ഉൾപ്പെടുത്തിയിട്ടില്ല. വാചസ്പത്യം ‘അന്യം’ (മറ്റൊന്ന്), ‘സമാനം’ എന്നീ അർത്ഥങ്ങളും എടുത്തുപറയുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.1.81",
+    "artha": "असहायः",
+    "linga": "V",
+    "synonyms": [
+     "एकाकिन्",
+     "एक",
+     "एकक"
+    ]
+   },
+   {
+    "kosha": "amara",
+    "ref": "3.1.81",
+    "artha": "भिन्नार्थकाः",
+    "linga": "V",
+    "synonyms": [
+     "भिन्नार्थक",
+     "अन्यतर",
+     "एक",
+     "त्व",
+     "अन्य",
+     "इतर"
+    ]
+   },
+   {
+    "kosha": "amara",
+    "ref": "3.3.16",
+    "artha": "अन्यः",
+    "linga": "V",
+    "synonyms": [
+     "एक",
+     "पर",
+     "इतर"
+    ]
+   },
+   {
+    "kosha": "amara",
+    "ref": "3.3.16",
+    "artha": "केवलः",
+    "linga": "V",
+    "synonyms": [
+     "एक"
+    ]
+   },
+   {
+    "kosha": "amara",
+    "ref": "3.3.16",
+    "artha": "मुख्यः",
+    "linga": "V",
+    "synonyms": [
+     "वृन्दारक",
+     "एक"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "6.4.3",
+    "artha": "मुख्य",
+    "linga": "Tri",
+    "synonyms": [
+     "एक"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "6.4.3",
+    "artha": "अन्य",
+    "linga": "Tri",
+    "synonyms": [
+     "एक"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "6.4.3",
+    "artha": "केवल",
+    "linga": "Tri",
+    "synonyms": [
+     "एक"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏക",
+   "stv": [
+    "ഒന്നായ, ഒറ്റയായ",
+    "മാത്രമായ",
+    "മറ്റൊന്നിനോടുകൂടാത്ത",
+    "ഉറപ്പായ",
+    "മാറ്റപ്പെട്ടിട്ടില്ലാത്ത",
+    "ശ്രേഷ്ഠമായ",
+    "ഒന്നിൽ തന്നെ ചേർന്ന",
+    "അതുല്യമായ",
+    "ചെറുതായ",
+    "സത്യമായ"
+   ],
+   "datuk": [
+    "തുല്യമായി മറ്റൊന്നില്ലാത്ത, പ്രധാനപ്പെട്ട, ശ്രഷ്ഠമായ",
+    "തനിച്ചുള്ള, ഒറ്റയ്ക്കുള്ള",
+    "ഒന്നുതന്നെയായ, അതുതന്നെ ആയ, അനന്യമായ, ഭിന്നമല്ലാത്ത",
+    "ഒന്നായ, ഒറ്റയായ, ഒരു",
+    "സത്യമായ",
+    "ദുർഗ, പാർവതി"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एक pron. a. [इ-कन्] 1 One, single, alone, only; Bh. 3. 14. --2 Not accompanied by any one; U. 2. 28. --3 The same, one and the same, identical; एकान्वयो मम Ś. 7; मनस्येकं वचस्येकं कर्मण्येकं महात्मनां H. 1. 101. --4 Firm, unchanged; Pt. 1. 260. --5 Single of its kind, unique, singular. --6 Chief, supreme, prominent, sole; °पार्थिव, °धनुर्धरः, °ऐश्वर्य M. 1. 1 sole sovereignty; एको रागिषु राजते Bh. 3. 121. --7 Peerless, matchless. --8 One of two or many; Me. 30, 78. --9 Oft. used like the English indefinite article ‘a’ or ‘an’; ज्योतिरेकं Ś. 5. 30. --10 True. --11 Little. Oft. used in the middle of comp. in the sense of ‘only’, with an adjectival or adverbial force; दोषैकदृक् looking only to faults; त्वदेकेषु Ku. 3. 15 your arrow only; so भोगैकबद्धस्पृहः. एकः-अन्यः, or अपरः the one-the other; it is used in the plural in the sense of some, its correlative being अन्ये or अपरे (others); Śi. 12. 45; see अन्य, अपर also. --कः N. of Viṣṇu, the Supreme being. --का N. of Durgā. [cf. Persian yak; L. œquus]. --Comp. --अंशः a separate part, part in general. --अक्ष a. {1} having only one axle. {2} having one eye. {3} having an excellent eye. (--क्षः) {1} a crow. {2} N. of Śiva. --अक्षर a. monosyllabic. (--रं) {1} a monosyllable. {2} the sacred syllable ओम्; Ms. 2. 83. °कोशः a vocabulary of monosyllabic words by Purushottamadeva. °रभीवः the production of only one syllable, contraction. --अग्र a. {1} fixed on one object or point only. {2} closely attentive, concentrated, intent; तद्गीतश्रवणैकाग्रा R. 15. 66; K. 49; Bg. 18. 72; मनुमेकाग्रमासीनं Ms. 1. 1. {3} unperplexed. {4} known, celebrated. {5} single-pointed. (--ग्रः) (in Math.) the whole of the long side of a figure which is subdivided. °चित्त, --मनस् a. with a concentrated mind, with undivided attention. °चित्तं, °चित्तता intentness of purpose, concentration of mind. °दृष्टि a. fixing one's eye on one spot. --अग्र्य = °अ ग्र. (--ग्र्यं) concentration. --अंगः {1} a body-guard. {2} the planet Mercury or Mars. {3} N. of Viṣṇu. (--गं) {1} a single member or part. {2} sandal wood. {3} the head. --अंगिका preparation made with sandal-wood. --अंडः a kind of horse. --अधिपतिः a sole monarch or sovereign. --अनंशा the only (day) receiving no part of the moon, an epithet of Kuhū or day of new moon (born together with Kṛṣṇa and worshipped with Kṛṣṇa and Baladeva and identified with Durgā). --अनुदिष्ट a. {1} left as a funeral feast or one who has recently partaken in it. (--ष्टं) a funeral ceremony performed for only one ancestor (recently dead). --अंत a. {1} solitary, retired. {2} aside, apart. {3} directed towards one point or object only. {4} excessive, great; °शैत्यात्कदलीविशेषाः Ku. 1. 36. {5} worshipping only only. {6} absolute, invariable, perpetual; स्वायत्तमेकांतगुणं Bh. 2. 7; कस्यैकांतं सुखमुपगतं Me. 109. (--तः) {1} a lonely or retired place, solitude; व्योम° विहारिणः Pt. 2. 20; H. 1. 52. {2} exclusiveness. {3} an invariable rule or course of conduct or action; Pt. 3. 7. {4} exclusive aim or boundary. (--तं) an exclusive recourse, a settled rule or principle; तेजः क्षमा वा नैकांतं कालज्ञस्य महीपतेः Śi. 2. 83. (--तं, --तेन, --ततः, --ते) ind. {1} solely, exclusively, invariably, always, absolutely. {2} exceeding, quite, wholly, very much; वयमप्येकांततो निःस्पृहाः Bh. 3. 24; दुःखमेकांततो वा Me. 109; oft. in comp.; °विध्वंसिन् sure or destined to perish; R. 2. 57; °भीरु Mu. 3. 5 always timid; so एकांतकरुण very weak &c. {3} alone, apart, privately. °भूत being alone or solitary. °मति a. devoted to one object only. °विहारिन् a. a solitary wanderer. °सुषमा ‘containing exclusively good years’, a division of time with Jainas. °स्थित a. staying or remaining apart. --अंतर a. next but one, separated by one remove; Ś. 7. 27; V. 1. (--रः) a kind of fever. --अंतिक a. final, conclusive. --अंतित्वं devotion to one object. --अंतिन् a. devoted to one object only. (--m.) a worshipper of Viṣṇu. --अन्नं one and the same food. (--न्नः), --°आदिन् a mess-mate. --अब्दा a heifer one year old. --अयन a. {1} passable for only one (as a foot-path). {2} fixing one's thoughts on one object, closely attentive, intent; see एकाग्र. (--नं) {1} a lonely or retired place. {2} a meeting. --place, rendezvous. {3} union of thoughts. {4} monotheism. {5} the sole object; सा स्नेहस्य एकायनीभूता M. 2. 15; एकायनीभूय Mv. 4 with one accord, unanimously. °गत = एकायन q. v. --अर्णवः general flood, universal deluge. --अर्थ a. {1} having one and the same meaning, having the same object in view; Śi. 2. 114. (--र्थः) {1} the same thing, object, or intention. {2} the same meaning. {3} N. of a glossary. --अवम a. inferior or less by one. --अवयव a. made up of the same components. --अशीत or °तितम a. eighty-first. --अशीतिः f. eighty-one. --अष्टका {1} the first or chief Aṣṭakā after the full moon. {2} the eighth day of the dark fortnight in the month of Māgha (on which a श्राद्ध is to be performed). --अष्ठील a. having one kernel. (--लः) N. of a plant (वकवृक्ष). --अहन् (हः) {1} the period of one day. {2} a sacrifice lasting for one day. °गमः, °अध्वा a day's journey. --आतपत्र a. characterized by only one umbrella (showing universal sovereignty); एकातपत्रं जगतः प्रभुत्वं R. 2. 47. °त्रां भुवं 18. 4; K. 206; Śi. 12. 33; V. 3. 19. --आत्मन् a. depending solely on one-self, solitary. --आदेशः one substitute for two or more letters (got by either dropping one vowel, or by the blending of both); as the आ in एकायन. --आयु a. {1} providing the most excellent food. {2} the first living being. --आवलिः, --ली f. {1} a single string of pearls, beads &c.; एकावली कंठविभूषणं वः Vikr. 1. 30; लताविटपे एकावली लग्ना V. 1. {2} (in Rhetoric) a series of statements in which there is a regular transition from a predicate to a subject, or from a subject to a predicate; स्थाप्यतेऽपोह्यते वापि यथापूर्वं पररपरं । विशेषणतया यत्र वस्तु सैकावली द्विधा ॥ K. P. 10; cf. Chandr. 5. 103-4; नेत्रे कर्णातविश्रांते कर्णौ दोःस्तंभदोलितौ &c. and Bk. 2. 19. --उक्तिः f. a single expression or word. --उत्तर a. greater or increasing by one. --उदकः (a relative) connected by the offering of funeral libations of water to the same deceased ancestor; Ms. 5. 71. --उदरः, --रा uterine, (brother or sister). --उदात्त a. having one Udātta accent. --उद्दिष्टं a Śrāddha or funeral rite performed for one definite individual deceased, not including other ancestors; Ms. 4. 110. --ऊन a. less by one, minus one. --ऋच् a. consisting of one verse (ऋच्). --एक a. one by one, one taken singly, a single one; एकेकमप्यनर्थाय किमु तत्र चतुष्टयं H. Pr. 11; R. 17. 43. (--कं) -एकैकशः, ind. one by one, singly, severally; Ś. 6. 11; °कं निर्दिशन् Ś. 7 pointing to each severally. --ओघः a continuous current. --कपाल a. consisting of or contained in one cup. --कर a. (री f.) {1} doing only one thing. {2} (--रा) one-handed. {3} one-rayed. --कार्य a. {1} acting in concert with, cooperating, having made common cause with; co-worker; अस्माभिः सहैककार्याणां Mu. 2; R. 10. 40. {2} answering the same end. {3} having the same occupation. (--र्यं) sole or same business. --कालः {1} one time. {2} the same time. (--लं, --ले) ind. at one time, at one and the same time. °भोजनं eating but one meal in any given time. --कालिक, --कालीन a. {1} happening once only. {2} contemporary, coeval. --कुंडलः N. of Kubera; of Balabhadra: and Śeṣa. --कुष्ठं a kind of leprosy; कृष्णारुणं येन भवेच्छरीरं तदेककुष्ठं प्रवदंत्यसाध्यं Suśr. --क्षीरं the milk of one (nurse &c.). --गय्यः the Supreme spirit. --गुरु, --गुरुक a. having the same preceptor. (--रुः, --रुकः) a spiritual brother (pupil of the same preceptor). --ग्राम a. living in the same village. (--मः) the same village. --चक्र a. {1} having only one wheel. {2} governed by one king only. (--क्रः) the chariot of the sun. °वर्तिन् m. sole master of the whole universe, universal monarch. --चत्वारिंशत् f. forty-one. --चर a. {1} wandering or living alone, alone; Ki. 13. 3; 3. 53. {2} having one attendant. {3} living unassisted. {4} going together or at the same time. {5} gregarious. (--रः) a rhinoceros. --चरण a. having only one foot. --चारिन् a. {1} living alone, solitary. {2} going alone or with one follower only. (--णी) a loyal wife. --चित्त a. thinking of one thing only, absorbed in one object. (--त्तं) {1} fixedness of thought upon one object. {2} unanimity; एकचित्तीभूय H. 1 unanimously; °ता fixedness of mind, agreement, unanimity. --चिंतनं thinking of only one object. --चेतस्, --मनस् a. unanimous; see °चित्त. --चोदन a. resting upon one rule. (--नं) referring to in the singular number. --ज a. {1} born alone or single. {2} growing alone (a tree). Pt. 3. 54. {3} alone of its kind. {4} uniform, unchanging. --जः, --जा a brother or sister of the same parents. --जन्मन् m. {1} a king. {2} a Śūdra; see °जाति below. --जात a. born of the same parents. --जाति a. {1} once born. {2} belonging to the same family or caste. (--तिः) a Śūdra (opp. द्विजन्मन्); ब्राह्मणः क्षत्रियो चैश्यस्त्रयो वर्णा द्विजातयः । चतुर्थ एकजातिस्तु शूद्रो नारित तु पंचमः ॥ Ms. 10. 4; 8. 270. --जातीय a. of the same kind or family. --ज्या the chord of an arc: sine of",
+   "mw": "ए॑क mfn. (√ इ, Uṇ. iii, 43, probably fr. a base ए; cf. Zd. ae-va; Gk. οἰ-ν-ός, οἶος; Goth. ai-n-s; also Lat. aequu-s; g. सर्वादि, Pāṇ. i, 1, 27; See Gr. 200), one (एकोऽपि, or एकश्-चन, with न preceding or following, no one, nobody; the words एकया न or एकान् न are used before decade numerals to lessen them by one e.g. एकान् न त्रिंशत्, twenty-nine), RV. &c. ‖ (with and without एव) alone, solitary, single, happening only once, that one only (frequently ifc.; cf. धर्मैक-रक्ष, &c.), RV. &c. ‖ the same, one and the same, identical, ŚBr. v; KātyŚr.; Mn. &c. ‖ one of two or many (एक - एक, एक - द्वितीय, the one - the other; esp. pl. एके, some, एके - अपरे some - others, &c.), ŚBr.; KātyŚr.; MBh.; Hit. &c. ‖ (एक repeated twice, either as a compound [cf. एकैक] or uncompounded, may have the sense ‘one and one’, ‘one by one’ RV. i, 20, 7; 123, 8; v, 52, 17; R.; BhP. &c.) ‖ single of its kind, unique, singular, chief, pre-eminent, excellent, Ragh.; Kathās.; Kum. &c. ‖ sincere, truthful, MW. ‖ little, small, L. ‖ (sometimes used as an indefinite article), a, an, R.; Śak.; Vet. &c. (the fem. of एक before a Taddhita suffix and as first member of a compound is एक not एका, Pāṇ. vi, 3, 62) ‖ ए॑क m. N. of a teacher, Āp. ‖ of a son of Raya, BhP. ‖ ए॑क n. unity, a unit (ifc.), Hcat.",
+   "skd": "एकं त्रि, (एतीति । इण गतौ । “इण्भीकापा-शल्यतिमर्च्चिभ्यः कन्” ॥ ३ । ४३ । इत्युणादिसूत्रेण कन् ।) मुख्यम् । अन्यत् । केवलम् । इत्यमरः ॥ (“त्वमेको ह्यस्य सर्व्वस्य विधानस्य स्वयम्भुवः” । इति मनौ १ । ३ । “अजामेकां लोहितशुक्लकृष्णाम्” इति श्रुतिः ॥ “एकातपत्रं जगतः प्रभुत्वम्” । इति रघुवंशे २ । ४७ । “ममात्र भावैकरसं मनः स्थिरम्” इति कुमारे ५ । ८२ ॥) आदिसंख्या । इति मेदिनी । अथैकवाचकानि । परमात्मा १ विधुः २ क्षितिः ३ गणेशदन्तः ४ शुक्रचक्षुः ५ । इति कविकल्प-लता ॥ अग्निः ६ सूर्य्यः ७ देवराजः ८ यमः ९ । इति महाभारते वनपर्ब्ब ॥ (सर्व्वनामशब्दोऽयम् । तथा च सिद्धान्तकौमुद्यां “सर्व्वादयश्च पञ्चत्रिं-शत्” इत्युक्त्वा “त्यद्-तद्-यद् एतद्-इदम्-अदस् एक-द्वि-युष्मद्-अस्मद्-भवत्-किम्” इत्युक्तवान् । यथा शाकुन्तले २ अङ्के । “विश्रान्तेन भवता ममाप्येकस्मिन् कर्म्मणि सहायेन भवितव्यम्” । पुं, स्वनामख्यात ऐलवंशीयो नृपतिभेदः । यथा, भागवते ९ । १५ । २ । ‘श्रुतायोर्वसुमान् पुत्रः सत्यायोश्च श्रुतं जयः । रयस्य सुतएकश्च जयस्य तनयोऽमितः’ ॥ परमेश्वरः । विष्णुः । यथा विष्णुसंहितायाम् । “एको नैकः सवः कः किम्” । “परमार्थतः सजा-तीयविजातीयस्वगतभेदराहित्यादेकः” । इति भाष्यम् । घटे घटान्तरात् भेदः सजातीयभेदः । घटे पटात् भेदः विजातीयभेदः । घटे कपाला-देर्भेदः स्वगतभेदः ॥)",
+   "vcp": "एक त्रि० इण्--कन् । १ एकत्वरूपप्रथमसंख्यान्विते, २ केवले, ३मुख्ये, ४ अन्यार्थे, ५ सत्ये, ६ अद्वितीये, ७ समाने, ८ अल्पे च । प्रायशः संख्यावाचकस्य संख्यासंख्येयोभयपरत्वेऽपि एकशब्दस्य भूरिशः एकत्वसंख्यान्वितपरत्वम् । तेन एकोघट-इत्यादि न तु घटस्यैकः । क्वचित्तु भावप्रधाननिर्द्देशपर-त्वेन संख्यावाचकत्वमपि । “द्व्येकयोर्द्विवचनैकवचने” पा० । इह द्वित्वम् एकत्वं च द्व्येकशब्दयोरर्थः । अत्र द्विव-चनान्तत्वमेव तथार्थत्वे लिङ्गम् संख्येयपरत्वेद्व्येकेषामिति स्यात् द्वन्द्वार्थानां संख्यान्वितानां बहुत्वात् । तेन एकद्विव-चनशब्दोऽपि एकत्वद्वित्वार्थकः तत्रार्थे तयोःपरिभाषितत्वात् अतएव “सुपां कर्म्मादयोऽप्यर्थाः संख्या चैव तथा तिङा-म्” इति सुपां तिङाञ्च संख्यावाचकत्वमुक्तम् । तथा “अ-नेकमन्यपदार्थे” पा० सूत्रे अनेकपदस्य एकवचनान्ततया प्रयोगात् नास्ति एकत्वं यत्र इति विग्रहेण एकत्वशू-न्यार्थकता । एकसंख्यान्वितपरत्वे अनेके इति स्यात् “पत-न्त्यनेके जलधेरिवोर्मय” इत्यादौ बहुवचनान्ततयैवानेक शब्दस्य प्रयोगात् । स्वारसिकप्रयोगे तु न लक्षणा तेन घटस्यैक इत्यादि न प्रयोगः इति द्रष्टव्यम् । इतरसंख्यासु एकत्वस्यानुगमात् द्वित्वादीनामेकत्वबुद्ध्यैव जननाच्च इण्धात्वर्थानुगमात् तस्य अन्वर्थनामता । संख्या च द्रव्यसमवेतो गुणबिशेषः गुणादौ च संख्यान्वयः पर-म्परयेति विशेषः । एकत्वादेर्जातित्वनिरासेन गुण-त्वव्यवस्थापन …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9521",
+  "headword": "एकक",
+  "forms": [
+   "एकक"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഏക എന്നതിനോട് ‘സഹായമില്ലാത്ത’ എന്ന അർത്ഥത്തിൽ കൻ പ്രത്യയം (പാണിനി 5.3.52 അനുസരിച്ച് — ശബ്ദകൽപദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "ഒറ്റയായ, തനിച്ചുള്ള, കൂട്ടില്ലാത്ത, സഹായിയില്ലാത്ത.",
+    "equivalents_ml": [
+     "താനേയുള്ള",
+     "തനിച്ചുള്ള",
+     "ഒറ്റയായ"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "താനേയുള്ള"
+    ]
+   },
+   {
+    "meaning_ml": "ഒന്നുതന്നെയായ, അതുതന്നെയായ.",
+    "equivalents_ml": [
+     "അതുതന്നെയായ",
+     "അനന്യമായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.1.81",
+    "artha": "असहायः",
+    "linga": "V",
+    "synonyms": [
+     "एकाकिन्",
+     "एक",
+     "एकक"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏകക",
+   "stv": [
+    "താനേയുള്ള",
+    "ഒന്നു മാത്രമായിട്ടുള്ള"
+   ],
+   "datuk": [
+    "തനിച്ചുള്ള, ഒറ്റയായ, ഏകമായ",
+    "അനന്യമായ, അതുതന്നെയായ"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एकक a. 1 Single, alone, solitary, without a co-adjutor; U. 5. 5; Dk. 111. --2 Same, identical. ",
+   "mw": "एकक॑ mf(आ, इका)n. single, alone, solitary, RV. x, 59, 9; AV. xx, 132, 1.",
+   "skd": "एककः त्रि, (“एकादाकिनिच्चासहाये” । ५ । ३ । ५२ । इत्यत्र चकारात् पक्षे कन् ।) असहायः । एकला इति भाषा । तत्पर्य्यायः । एकः २ एकाकी ३ । इत्यमरः ॥ (“महानप्येकको वृक्षः सर्व्वतः सुप्रतिष्ठितः । प्रसह्यैव हि वातेन शक्यो धर्षयितुं यतः” ॥ इति पञ्चतन्त्रे ३ । ५२ । ॥ तथा नैषधे । २ । ३६ । “विधिरेककचक्रचारिणम् किमु निर्म्मित्सति मान्मथं रथम्” ॥)",
+   "vcp": "एकक त्रि० एक + असहायेऽर्थे वा कन् । असहाये “क्षमाचरिष्ण्वे-ककं भरतामप यद्रपः” ऋ० १०, ५९, ९ । “महानप्येकको वृक्षः सर्वतः सुप्रतिष्ठितः । प्रसह्यैव हि वातेन शक्यो-धर्ययितुं यतः” पञ्चत० । “विधिरेककचक्रचारिणम्” नैषधम् । सर्वनामत्वेन टेरकचि तु । एकशब्दार्थे इति भेदः"
+  }
+ },
+ {
+  "id": "apte:9525",
+  "headword": "एकता",
+  "forms": [
+   "एकता"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം (ഏകത്വം — നപുംസകലിംഗം)",
+  "etymology_ml": "ഏക എന്നതിനോട് ഭാവാർത്ഥത്തിൽ തൽ പ്രത്യയവും ടാപ്പും; ഒന്നെന്ന ഭാവം (ശബ്ദകൽപദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "ഒന്നെന്നുള്ള സ്ഥിതി, ഒരുമ, ഐക്യം, അഭേദം. (ഏകത്വം എന്നും.)",
+    "equivalents_ml": [
+     "ഒരുമ",
+     "ഐക്യം",
+     "ഏകത്വം",
+     "ഒരുമിപ്പ്"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "5.1.33",
+    "artha": "पङ्क्ति",
+    "linga": "S",
+    "synonyms": [
+     "पङ्क्ति",
+     "संख्या",
+     "संख्येय",
+     "वस्तु",
+     "द्व्येकबहुता",
+     "एकता"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "5.1.34",
+    "artha": "विंशति",
+    "linga": "S",
+    "synonyms": [
+     "विंशति",
+     "गो",
+     "आवृत्ति",
+     "एकता",
+     "विप्र",
+     "भट"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏകത",
+   "stv": [
+    "ഒന്ന് എന്നുള്ള സ്ഥിതി",
+    "ഐക്യം"
+   ],
+   "datuk": [
+    "ഏകത്വം, ഐക്യം, ഒരുമിപ്പ്, ഒരുമ",
+    "ഒന്നെന്നുള്ള സ്ഥിതി"
+   ],
+   "gundert": [
+    "ഏകത, ഏകത്വം oneness = ഐക്യം."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एकता, --त्वं Oneness, unity, union, identity. ",
+   "mw": "ए॑क—ता f. oneness, unity, union, coincidence, identity, ŚBr.; ChUp.; MBh. &c. ‖ (एकताम् अपि-√ या, to become one with [instr.] VP.)",
+   "skd": "एकता, स्त्री, (एकस्य भावः । एक + तल् + टाप् ।) एकत्वम् । ऐक्यम् । इति व्याकरणम् ॥ (यथा, रामायणे ६६ । १३ । “वह्वीरपि मतीर्गत्वा मन्त्रिणो मन्त्रनिर्णये । पुनर्यत्रैकतां प्राप्ताः स मन्त्रो मध्यमः स्मृतः” ॥)",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:9527",
+  "headword": "एकदा",
+  "forms": [
+   "एकदा"
+  ],
+  "pos": "indeclinable",
+  "linga": "",
+  "etymology_ml": "ഏക എന്നതിനോട് കാലാർത്ഥത്തിൽ ദാ പ്രത്യയം (പാണിനി 5.3.15 — ശബ്ദകൽപദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "ഒരിക്കൽ, ഒരു കാലത്ത്, ഒരു സമയം.",
+    "equivalents_ml": [
+     "ഒരിക്കൽ",
+     "ഒരു കാലത്ത്",
+     "ഒരു നാൾ"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഒരേ സമയത്ത്, ഒന്നിച്ച്, പെട്ടെന്ന്.",
+    "equivalents_ml": [
+     "ഒരേ സമയത്ത്",
+     "ഒന്നിച്ച്",
+     "ഒരുമിച്ച്"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.4.22",
+    "artha": "एकस्मिन्_काले",
+    "linga": "A",
+    "synonyms": [
+     "युगपत्",
+     "एकदा"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏകദാ",
+   "stv": [
+    "ഒരിക്കൽ",
+    "ഒരു കാലത്ത് (ഒരു നാൾ)"
+   ],
+   "datuk": [
+    "അതേസമയത്ത്, പെട്ടെന്ന്",
+    "ഒരിക്കൽ, ഒരുസമയം"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एकदा ind. 1 Once, once upon a time, at one time. --2 At the same time, all at once, simultaneously; H. 4. 93. ",
+   "mw": "एकदा ind. at the same time, at once, Sāh. ‖ sometimes, once, one time, some time ago, MBh.; Pañcat.; Hit. &c.",
+   "skd": "एकदा, व्य, (एक + “सर्व्वैकान्यकिंयत्तदः काले दा” । ५ । ३ । १५ । इति दा ।) एकस्मिन् काले । तत्पर्य्यायः । युगपत् २ । इत्यमरः ॥ (यथा भागवते ६ । ३ । २९ । “जिह्वा न वक्ति मगवद्गुणनामधेयं चेतश्च न स्मरति चच्चरणारविन्दम् । कृष्णाय नो नमति यच्छिर एकदापि तानानयध्वमसतोऽकृतविष्णुकृत्यान्” ॥)",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:9531",
+  "headword": "एकाकिन्",
+  "forms": [
+   "एकाकिन्"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഏക എന്നതിനോട് ‘സഹായമില്ലാത്ത’ എന്ന അർത്ഥത്തിൽ ആകിനിച് പ്രത്യയം (പാണിനി 5.3.52).",
+  "senses": [
+   {
+    "meaning_ml": "തനിച്ചുള്ള, ഒറ്റയ്ക്കുള്ള, കൂട്ടിനാരുമില്ലാത്ത.",
+    "equivalents_ml": [
+     "താനേയുള്ള",
+     "തനിച്ചുള്ള",
+     "ഒറ്റയ്ക്കുള്ള",
+     "ഏകാകി"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "താനേയുള്ള"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മലയാളത്തിൽ ‘ഏകാകി’ (സ്ത്രീലിംഗം ഏകാകിനി) എന്ന രൂപം നാമമായും പ്രയോഗിക്കുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.1.81",
+    "artha": "असहायः",
+    "linga": "V",
+    "synonyms": [
+     "एकाकिन्",
+     "एक",
+     "एकक"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏകാകി",
+   "stv": [
+    "താനേയുള്ള"
+   ],
+   "datuk": [
+    "താനേയുള്ളവൻ, ഒറ്റയ്ക്കുള്ളവൻ, വേറാരും കൂടെയില്ലാത്തവൻ, ഏകൻ. (സ്ത്രീ.) ഏകാകിനി"
+   ],
+   "gundert": [
+    "ഏകാകി alone, hermit എല്ലാം വെടിഞ്ഞു സന്യസിച്ചേകാകിയായല്ലാതെ മുക്തിവന്നീടുകയില്ല എന്നു ചിലർ KeiN. — fem. ഏകാകിയും വൃദ്ധയുമായ MR. in po. ഏകാകിനി UR."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एकाकिन् a. Alone, solitary. ",
+   "mw": "एकाकि॑न् mfn. (Pāṇ. v, 3, 52) alone, solitary, AV. xix, 56, 1; ŚBr.; MBh. &c.",
+   "skd": "",
+   "vcp": "एकाकिन् त्रि० एक + असहाये पक्षे आकिनि । सजातीय-सहचररहिते “एकाकी हयमारुह्य जगाम गहनं वनम्” देवीमा० । अत्र हयस्य विजातीयत्वात् तत्सहायत्वे-ऽपि न क्षतिः । असहायत्वञ्च एकजातीयक्रियाकरणे अन्यसहायरहितत्वम् तेन हयस्य स्वगतिक्रियां प्रति सह-चरत्वाभावात् नानुपपत्तिः । तत्रन्यत्वं प्रकृत्यर्थसंख्या-न्वितपदार्थभिन्नत्वम् तेन “एकाकिनोऽपि परितः पौरु-षेयकृता इव” माघे प्रत्येकमेकत्वसंख्यान्वितानां राम-कृष्णोद्ध्ववानामन्यासहायकत्वात् एकाकिन इति प्रयोगः । “एकाकी चिन्तयेन्नित्यं विविक्ते हितमात्मनः । एकाकी चिन्तयानोहि परं श्रेयोऽधिगच्छति” मनुः । “एका-किना चात्ययिके” मनुः । स्त्रियां ङीप् । “एक किन्यपि यामि सत्वरमतः स्रोतस्तमालावलम्” सा० द० ।"
+  }
+ },
+ {
+  "id": "apte:9544",
+  "headword": "एजन",
+  "forms": [
+   "एजन",
+   "एजनं"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "വിറയൽ, കുലുക്കം, ഇളക്കം.",
+    "equivalents_ml": [
+     "വിറയൽ",
+     "നടുങ്ങൽ",
+     "കമ്പം"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.9.89",
+    "artha": "कम्पः",
+    "linga": "N",
+    "synonyms": [
+     "एजन",
+     "वेपथु",
+     "कम्प"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏജന",
+   "stv": [
+    "വിറയൽ",
+    "നടുങ്ങൽ"
+   ],
+   "datuk": [],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एजनं Trembling, shaking. ",
+   "mw": "एजन n. tremor, L.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:9548",
+  "headword": "एड",
+  "forms": [
+   "एड"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; നാമമായി പുല്ലിംഗം",
+  "etymology_ml": "ഇല് (ഉറങ്ങുക) എന്ന ധാതുവിനോട് അച് പ്രത്യയം, ഡകാരലകാരങ്ങൾ തമ്മിൽ അഭേദം; അല്ലെങ്കിൽ ഈഡ് (സ്തുതിക്കുക) എന്നതിൽനിന്ന് (ശബ്ദകൽപദ്രുമം, വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ചെവി കേൾക്കാത്ത, ബധിരനായ.",
+    "equivalents_ml": [
+     "ചെവി കേൾക്കാത്ത",
+     "പൊട്ടനായ",
+     "ബധിരനായ"
+    ],
+    "domain": "body",
+    "citations": [],
+    "unattested_ml": [
+     "പൊട്ടനായ"
+    ]
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) ഒരുതരം ആട്, ചെമ്മരിയാട്.",
+    "equivalents_ml": [
+     "ഒരുതരം ചെമ്മരിയാട്",
+     "മേഷം"
+    ],
+    "domain": "animal",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एडगजः",
+    "meaning_ml": "തകര (ചക്രമർദം) എന്ന ഔഷധച്ചെടി; പുഴുക്കടി മാറ്റാൻ ഉപയോഗിക്കുന്നു"
+   },
+   {
+    "sa": "एडमूक",
+    "meaning_ml": "(1) ചെവി കേൾക്കാത്തവനും ഊമയുമായ; (2) ദുഷ്ടനായ, വക്രബുദ്ധിയായ"
+   }
+  ],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.6.48",
+    "artha": "श्रवणशक्तिहीनः",
+    "linga": "P",
+    "synonyms": [
+     "एड",
+     "बधिर"
+    ]
+   },
+   {
+    "kosha": "halayudha",
+    "ref": "2.409",
+    "artha": "एड",
+    "linga": "P",
+    "synonyms": [
+     "एड",
+     "बधिर"
+    ]
+   },
+   {
+    "kosha": "halayudha",
+    "ref": "2.609",
+    "artha": "बधिर",
+    "linga": "P",
+    "synonyms": [
+     "एड",
+     "बधिर"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "5.4.13",
+    "artha": "अन्ध",
+    "linga": "P",
+    "synonyms": [
+     "अनेडमूक",
+     "अन्ध",
+     "काण",
+     "एकदृश्",
+     "एड"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏഡ",
+   "stv": [
+    "ചെവി കേൾക്കാത്ത"
+   ],
+   "datuk": [
+    "ചെവികേൾക്കാത്ത"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एड a. Deaf. --डः A kind of sheep. --Comp. --गजः the medicinal plant Cassia Tora or Alata (उरण) used for curing ring-worms. --मूक a. {1} deaf and dumb; cf. अनेडमूक. {2} wicked, perverse. ",
+   "mw": "एड m. a kind of sheep, KātyŚr. ‖ एड mfn. deaf, L.",
+   "skd": "एडः, त्रि, (इलति । इल स्वप्ने । अच् । डलयो-रैक्यम् । यद्वा आ सर्व्वतः ईड्यते । ईड स्तुतौ । घञ् ।) वधिरः । इत्यमरः ॥ (मेषः । यथाह कात्यायनः । “श्वैडवराहेषूदधारा प्राचीदं विष्णुः” ॥)",
+   "vcp": "एड पुंस्त्री इल--स्वप्ने अच् डस्य लः । १ मेषे “श्वैडवराहेषूद धारा प्राचीदं विष्णुरिति” कात्या० २५, ४, १८ । स्त्रियां जातित्वात् ङीष् २ बधिरे त्रि० । एडमूकः ।"
+  }
+ },
+ {
+  "id": "apte:9549",
+  "headword": "एडक",
+  "forms": [
+   "एडक",
+   "एडकः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം; (ഏഡകാ) സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഏഡ’ ശബ്ദത്തോട് സ്വാർത്ഥത്തിൽ ‘കൻ’ പ്രത്യയം; അല്ലെങ്കിൽ ‘ഇല്’ ധാതുവിനോട് ‘ണ്വുൽ’ പ്രത്യയം ചേർന്ന്, ലകാരത്തിന് ഡകാരം വന്നത് (ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ആൺചെമ്മരിയാട്; മുട്ടനാട്.",
+    "equivalents_ml": [
+     "ആട്ടുകൊറ്റൻ",
+     "മുട്ടാട്",
+     "മേഷം"
+    ],
+    "domain": "animal",
+    "citations": []
+   },
+   {
+    "meaning_ml": "കാട്ടാട്.",
+    "equivalents_ml": [
+     "കാട്ടാട്",
+     "വരയാട്",
+     "വനച്ഛാഗം"
+    ],
+    "domain": "animal",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഒരുതരം ഔഷധസസ്യം.",
+    "equivalents_ml": [
+     "ഒരു ഔഷധച്ചെടി",
+     "ഏഡകം"
+    ],
+    "domain": "plant",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏഡകാ) പെൺചെമ്മരിയാട്.",
+    "equivalents_ml": [
+     "പെണ്ണാട്",
+     "ഏഡക"
+    ],
+    "domain": "animal",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം വലിയ കൊമ്പുള്ള ആട്, ആടിനെപ്പോലുള്ള ദക്ഷിണാപഥത്തിലെ ഒരു മൃഗം എന്നീ അർത്ഥങ്ങൾ കൂടി നൽകുന്നു. ഔഷധസസ്യം ഏതെന്ന് നിശ്ചയമില്ല.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.9.77",
+    "artha": "मेषः",
+    "linga": "P",
+    "synonyms": [
+     "मेढ्र",
+     "उरभ्र",
+     "उरण",
+     "ऊर्णायु",
+     "मेष",
+     "वृष्णि",
+     "एडक",
+     "अवि"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.4.64",
+    "artha": "मेष",
+    "linga": "P",
+    "synonyms": [
+     "मेष",
+     "शृङ्गिण",
+     "सम्पाल",
+     "वृष्णि",
+     "पेत्व",
+     "हूलु",
+     "ह्रद",
+     "एडक",
+     "उरण",
+     "मीढ",
+     "उरभ्र",
+     "रोमश"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏഡകം",
+   "stv": [
+    "ആട്ടുകൊറ്റൻ",
+    "കുറിയാട്"
+   ],
+   "datuk": [
+    "ഒരു ഔഷധം",
+    "കുറിയാട്, കോലാട്, മുട്ടാട്, വരയാട്"
+   ],
+   "gundert": [
+    "ഏഡകം ēd̄aγam S. (Tu. ഏടു = ആടു) Ram."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एडकः 1 A ram. --2 A wild goat. --3 A kind of medicinal plant. --का A ewe. ",
+   "mw": "एडक m. a kind of sheep, ram, wild goat, MBh.; Bhpr. &c. ‖ a kind of medicinal plant, Suśr. ‖ एडक f(आ, इका). (आ g. अजादि, Pāṇ. iv, 1, 4, and इका) the female of the above sheep, a ewe, Bhpr. (cf. ऐडक.)",
+   "skd": "एडकः, पुंः (एड + स्वार्थे कन् । यद्वा इलति एलयति वा इल + ण्वुल् ।) मेषः । इत्यमरः ॥ वनच्छगलः । इति त्रिकाण्डशेषः ॥",
+   "vcp": "एडक पुंस्त्री० इल--ण्वुल् डंस्य लः । १ वनच्छागे, २ पृथु शृङ्गे मेषे ३ मेषमात्रे च जातित्वात् स्त्रीत्वे अजादि त्वात् टापि क्षिपकादि० नात इत्त्वम् एडका । एड इव प्रतिकृतौ कन् । मेषसदृशे दक्षिणापथप्रसिद्धे ४ पशुभेदे । वर्द्धन्ते पक्षिसंघाश्च तथा पशुगवेडकम्” भा० व० १४२ अ० । तस्येदम् अण् । ऐडक तत्संबन्धिनि त्रि० स्त्रियां ङीष् । “अनैडकीरूर्णाः प्रक्षाल्य” कात्या० ५, ३, ७ । एडको नाम दक्षिणापथे मेषाकृतिः पशुः तस्येमाः ऐडक्यः” कर्क० “तयोर्मेषे मेष्यां च यद्यनैडकीरूर्ण्णा विन्देत ताः प्रणिज्य निश्लेषयेत्” शत० ब्रा० २, ५, २, १५, एडकैवाचरपि क्यच् एडकीयति उपसर्गस्थावर्णात् परस्य वा पररूपम् उपे(पै)डकीयति"
+  }
+ },
+ {
+  "id": "apte:9551",
+  "headword": "एण",
+  "forms": [
+   "एण",
+   "एणः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം; (ഏണീ) സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഇ’ (ഗമിക്കുക) ധാതുവിനോട് ‘ണ’ പ്രത്യയം; വേഗത്തിൽ ഓടുന്നത് എന്ന് അക്ഷരാർത്ഥം (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "കറുത്ത നിറമുള്ള ഒരിനം മാൻ; കൃഷ്ണമൃഗം (ഏണകഃ എന്നും രൂപം). വിവിധയിനം മാനുകളെ പറയുന്ന ശ്ലോകം ആപ്തേ ഉദ്ധരിക്കുന്നു.",
+    "equivalents_ml": [
+     "മാൻ",
+     "കറുത്തമാൻ",
+     "കൃഷ്ണമൃഗം",
+     "ഏണം"
+    ],
+    "domain": "animal",
+    "citations": [
+     {
+      "sa": "अनृचो माणवो ज्ञेय एणः कृष्णमृगः स्मृतः । रुरुर्गौरमुखः प्रोक्तः शंबरः शोण उच्यते ॥",
+      "ref": "",
+      "ml": "ഋക്ക് അഭ്യസിക്കാത്തവനെ മാണവൻ എന്നറിയണം; ഏണം കൃഷ്ണമൃഗമെന്നു സ്മരിക്കപ്പെടുന്നു; രുരു വെളുത്ത മുഖമുള്ളതെന്നും ശംബരം ചുവന്നതെന്നും പറയപ്പെടുന്നു."
+     }
+    ],
+    "unattested_ml": [
+     "കറുത്തമാൻ"
+    ]
+   },
+   {
+    "meaning_ml": "(ജ്യോതിഷത്തിൽ) മകരം രാശി.",
+    "equivalents_ml": [
+     "മകരം രാശി",
+     "മകരം"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एणाजिनम्",
+    "meaning_ml": "മാൻതോൽ"
+   },
+   {
+    "sa": "एणतिलकः",
+    "meaning_ml": "ചന്ദ്രൻ (മാനിനെ അടയാളമായി ധരിക്കുന്നവൻ)"
+   },
+   {
+    "sa": "एणभृत्",
+    "meaning_ml": "ചന്ദ്രൻ"
+   },
+   {
+    "sa": "एणाङ्कः",
+    "meaning_ml": "ചന്ദ്രൻ (മാൻ അടയാളമായുള്ളവൻ)"
+   },
+   {
+    "sa": "एणलाञ्छनः",
+    "meaning_ml": "ചന്ദ്രൻ"
+   },
+   {
+    "sa": "एणदृश्",
+    "meaning_ml": "(വിശേഷണം) മാനിന്റേതുപോലുള്ള കണ്ണുകളുള്ള, മാൻകണ്ണുള്ള; (പുല്ലിംഗം) മകരം രാശി"
+   }
+  ],
+  "note_ml": "ആപ്തേയിൽ ‘ഏണദൃശ്’ എന്ന സമാസം അച്ചടിപ്പിഴയോടെയാണ് കാണുന്നത്. മലയാളത്തിൽ ‘ഏണം’ എന്നതിന് ഭംഗി, ഉറപ്പ് തുടങ്ങിയ ദ്രാവിഡാർത്ഥങ്ങൾ വേറെയുണ്ട്; അവ സംസ്കൃതശബ്ദത്തിന്റേതല്ല.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.5.11",
+    "artha": "मृगभेदः",
+    "linga": "P",
+    "synonyms": [
+     "कृष्णसार",
+     "रुरु",
+     "न्यङ्कु",
+     "रङ्कु",
+     "शम्बर",
+     "रौहिष",
+     "गोकर्ण",
+     "पृषत",
+     "एण",
+     "ऋश्य",
+     "रोहित",
+     "चमर"
+    ]
+   },
+   {
+    "kosha": "halayudha",
+    "ref": "2.230",
+    "artha": "मृग",
+    "linga": "P",
+    "synonyms": [
+     "एण",
+     "कुरङ्ग",
+     "हरिण",
+     "मृग",
+     "सारङ्ग",
+     "ऋष्य",
+     "पृषत",
+     "रुरु",
+     "न्यङ्कु",
+     "रङ्कु",
+     "वातप्रमी",
+     "शम्बर"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.4.12",
+    "artha": "हरिण",
+    "linga": "P",
+    "synonyms": [
+     "एण",
+     "ताम्र",
+     "हरिण",
+     "तृणसंवर"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏണം",
+   "stv": [
+    "മാൻ",
+    "കൃഷ്ണമൃഗം",
+    "വിശാലമായ കണ്ണുകളുള്ള കറുത്ത മാൻ"
+   ],
+   "datuk": [
+    "(ജ്യോ.) മകരം രാശി",
+    "ഒരുവക മാൻ, കറുത്തമാൻ, കൃഷ്ണമൃഗം. (സ്ത്രീ.) ഏണി",
+    "സൗന്ദര്യം, ഭംഗി",
+    "ഉറപ്പ്, സ്ഥിരത, ബലം",
+    "വേണ്ടും, വേണം, -ഏണം, അണം എന്നു രൂപപരിണാമം. ഉദാ: കേൾക്കേണം, ചെയ്യേണം"
+   ],
+   "gundert": [
+    "ഏണം ēṇam S. 1. Deer, fawn. ഏണി f. hind. ഏണനേർമിഴിയാൾ VCh. ഏണാക്ഷി, ഏണ ലോചന, ഏണീദൃക=മാൻകണ്ണി.—"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एणः, एकणः 1 A kind of black antelope; the several kinds of deer are given in this verse: --अनृचो माणवो ज्ञेय एणः कृष्णमृगः स्मृतः । रुरुर्गौरमुखः प्रोक्तः शंबरः शोण उच्यते ॥. --2 (In astr.) Capricorn. --Comp. --अजिनं deerskin. --तिलकः, --भृत् the moon; so °अंकः, °लांछनः &c. --ट्टश् a. one having eyes like those of a deer. (--m.) Capricorn. ",
+   "mw": "एण mf(ई॑). a species of deer or antelope (described as being of a black colour with beautiful eyes and short legs), AV. v, 14, 11; VS. xxiv, 36; Mn. iii, 269; MBh. &c. ‖ एण m. (in astron.) Capricorn.",
+   "skd": "एणः, पुं स्त्री, (एति द्रतं गच्छतीति । इ + बाहुल-कात् णः ।) हरिणः । इति राजनिर्घण्टः ॥ मृग-विशेषः । इत्यमरः ॥ अस्य मांसगुणाः । कषा-यत्वम् । मधुरत्वम् पित्तरक्तकफज्वरनाशित्वम् । संग्राहित्वम् । रोचनत्वम् । हृद्यत्वम् । बलकारि-त्वञ्च । इति राजवल्लभः ॥ (यथा मनुः ३ । २६९ । “अष्टावेणस्य मांसेन रौरवेण नवैव तु” ॥ अस्य लक्षणं यथा ॥ “एणः कृष्णः प्रकीर्त्तितः” । इति भावप्रकाशस्य पूर्व्वखण्डे २ भागे ॥)",
+   "vcp": "एण पुंस्त्री इ--ण तस्य नत्त्वम् । कष्णवर्णे मृगे । स्त्रियाम् ङीप् “यस्य स्तनप्रणयिभिर्मुहुरेणशावैः” रघुः । “अष्टा-वेणस्य मांसेन रौरवेण नवैव तु” मनुः । तस्य कृष्णत्व-मुक्तम् छन्दोग० “अनृचोमाणवोज्ञेय एणः कृष्णमृगः स्मृतः । रुरुर्गौरमुखः प्रोक्तः शंवरः शोण उच्यते” । “तं त्वेणकुणकं कृपणं स्रोतसानुह्यमानम्” भाग० ५, ८, ८ “एणकुणकं मृगशावकम्” श्रीधरः । एगया क्रीतम् “एण्या ढञ् पा० ढञ् । ऐणेय एणीक्रीते त्रि० । एणेन क्रीत-मित्यत्राणेव । ऐण तत्क्रीते त्रि० । स्वार्थे कन् । एणक तत्रैव शब्दरत्ना० ।"
+  }
+ },
+ {
+  "id": "apte:9553",
+  "headword": "एत",
+  "forms": [
+   "एत"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം (സ്ത്രീ. ഏതാ, ഏനീ)",
+  "etymology_ml": "‘ഇണ്’ (ഗമിക്കുക) ധാതുവിനോട് ‘തൻ’ പ്രത്യയം; ‘വന്ന’ എന്ന അർത്ഥത്തിൽ ആ + ഇണ് + ക്ത (ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "പലനിറമുള്ള, പുള്ളിയുള്ള; തിളങ്ങുന്ന.",
+    "equivalents_ml": [
+     "പലനിറമുള്ള",
+     "പ്രകാശമുള്ള",
+     "കർബുരവർണ്ണമായ"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "കർബുരവർണ്ണമായ"
+    ]
+   },
+   {
+    "meaning_ml": "വന്ന, വന്നുചേർന്ന.",
+    "equivalents_ml": [
+     "വന്ന",
+     "ചെന്നുചേർന്ന",
+     "ആഗതമായ"
+    ],
+    "domain": "action",
+    "citations": [],
+    "unattested_ml": [
+     "ആഗതമായ"
+    ]
+   },
+   {
+    "meaning_ml": "പോകുന്ന, ഒഴുകുന്ന.",
+    "equivalents_ml": [
+     "പോകുന്ന",
+     "ഒഴുകുന്ന"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏതഃ, പുല്ലിംഗം) മാൻ, കൃഷ്ണമൃഗം.",
+    "equivalents_ml": [
+     "മാൻ",
+     "ഹരിണം"
+    ],
+    "domain": "animal",
+    "citations": []
+   },
+   {
+    "meaning_ml": "മാനിന്റെ തോൽ.",
+    "equivalents_ml": [
+     "മാൻതോൽ",
+     "മൃഗചർമ്മം"
+    ],
+    "domain": "animal",
+    "citations": []
+   },
+   {
+    "meaning_ml": "പലനിറം കലർന്ന നിറം.",
+    "equivalents_ml": [
+     "പലനിറം",
+     "കർബുരവർണ്ണം",
+     "ശബളവർണ്ണം"
+    ],
+    "domain": "quality",
+    "citations": [],
+    "unattested_ml": [
+     "പലനിറം",
+     "കർബുരവർണ്ണം",
+     "ശബളവർണ്ണം"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "5.3.23",
+    "artha": "शबल",
+    "linga": "P",
+    "synonyms": [
+     "तार",
+     "अवतार",
+     "किर्मीर",
+     "शबल",
+     "एत",
+     "चित्रक",
+     "नानावर्णसमुच्चय"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏത",
+   "stv": [
+    "പലനിറമുള്ള",
+    "ചെന്നുചേർന്ന"
+   ],
+   "datuk": [
+    "പ്രകാശമുള്ള",
+    "ചെന്നുചേർന്ന",
+    "പലനിറമുള്ള",
+    "മാൻപേട"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एत a. (एता, एनी f.) 1 Of a variegated colour; shining. --2 Come, arrived. --3 Going, flowing. --तः 1 A deer or antelope. --2 The hide of a deer. --3 A variegated colour. ",
+   "mw": "1. ए॑त (for 2. See s.v.) mfn. come near, approached, RV.; Nir. &c. ‖ 2. ए॑त (for 1. See 4. ए) mf(आ and ए॑नी, Pāṇ. iv, 1, 39)n. (√ इ, Uṇ. iii, 86), ‘rushing’, ‘darting’ ‖ of a variegated colour, varying the colour, shining, brilliant, RV.; AV.; TS.; VS. &c. ‖ ए॑त m. a kind of deer or antelope, RV. ‖ the hide of the same, RV. ‖ variegated colour, T.",
+   "skd": "एतं, त्रि, (आ + इण् + क्त ।) आगतम् । इति मेदिनी ॥ कर्व्वूरवर्णयुक्तम् । इत्यमरः ॥ (स्त्रियां एनी एता । पाणिनिः ४ । १ । ३९ ॥) ‖ एतः, पुं, (आ सम्यक् एति गच्छतीति । आ + इण् + क्त ।) मृगः । इति शब्दरत्नावली ॥ कर्व्वूरवर्णः । इति मेदिनी ॥",
+   "vcp": "एत पु० इण--तन् । १ कर्व्वुरवर्णे । २ तद्वति त्रि० । तोपध-वर्णवाचित्वात् स्त्रियां ङीप् तस्य नश्च । “त्र्येन्याः शलल्याः” श्रुतिः “मैत्रोवरुण्योऽन्यत एन्योमैत्र्यः” यजु० २४, ८ । वर्णवाचिनि एते परे “वर्ण्णोवर्ण्णेष्वनेते” पा० एतशब्दपर्य्युदासात् तत्पुरुषे पूर्व्वपदं न प्रकृत्या । कृष्णैतः शुक्लैत इत्यादौ न प्रकृतिस्वरः । आ + इण-कर्त्तरि क्त । ३ आगते त्रि० । “कया मती कुत एतास एतेऽर्चन्ति” ऋ० १, ६५, १ । “एतास आगताः” भा० महो भिरेता उपयुज्महे” ऋ० १, ६६, ५ । “एतानागन्तून्” भा०"
+  }
+ },
+ {
+  "id": "apte:9556",
+  "headword": "एतश",
+  "forms": [
+   "एतश"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; (ഏതശഃ) പുല്ലിംഗം",
+  "etymology_ml": "‘ഇണ്’ ധാതുവിനോട് ഉണാദി ‘തശൻ’ പ്രത്യയം (ഉണാദിസൂത്രം 3.149, ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "(വൈദികം) പലനിറമുള്ള, തിളങ്ങുന്ന.",
+    "equivalents_ml": [
+     "പലനിറമുള്ള",
+     "തിളങ്ങുന്ന",
+     "ശോഭയുള്ള"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏതശഃ) പുള്ളിക്കുതിര; വിശേഷിച്ച് സൂര്യന്റെ കുതിരകൾ.",
+    "equivalents_ml": [
+     "പുള്ളിക്കുതിര",
+     "സൂര്യാശ്വം",
+     "കുതിര"
+    ],
+    "domain": "animal",
+    "citations": [],
+    "unattested_ml": [
+     "പുള്ളിക്കുതിര",
+     "സൂര്യാശ്വം"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ്, ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം, വൈജയന്തി എന്നിവ ‘ബ്രാഹ്മണൻ’ എന്ന അർത്ഥവും, മോണിയർ-വില്യംസ് ഇന്ദ്രൻ രക്ഷിച്ച ഒരാളുടെ പേര് എന്ന അർത്ഥവും നൽകുന്നു; ആപ്തേയിൽ ഇവയില്ല.",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.6.1",
+    "artha": "ब्राह्मण",
+    "linga": "P",
+    "synonyms": [
+     "ब्राह्मण",
+     "मुखज",
+     "विप्र",
+     "भूदेव",
+     "मैत्र",
+     "एतश",
+     "अग्रजन्मन्",
+     "वेदगर्भ",
+     "वाडब",
+     "त्रयीपुष"
+    ]
+   }
+  ],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "एतश a. Ved. Of a variegated colour, shining. --शः A dappled horse (particularly the horses of the sun). ",
+   "mw": "ए॑तश ए॑तश and एतश॑ mfn. of variegated colour, shining, brilliant (said of Brahmaṇas-pati), RV. x, 53, 9 ‖ ए॑तश m. a horse of variegated colour, dappled horse (esp. said of the Sun's horse), RV. ‖ N. of a man (protected by Indra), RV. ‖ a Brāhman, Uṇ. iii, 149.",
+   "skd": "एतशः, पुं, (इण् + “इणस्तशन्तशसुनौ” ३ । १४९ । इति उणादिसूत्रेण तशन् ।) ब्राह्मणः । इत्यु-णादिकोषः ॥",
+   "vcp": "एतश पु० इण्--तशन् । १ ब्राह्मणे उज्ज्व० २ अश्वे निरु० । “येन वृश्चादेतशो ब्रह्मणस्पतिः” ऋ० १०, ५३, ९ । “यत्रैतशोऽभिधीयसे” यजु० ४, ३२ । “सजूः सूर एत-शेन” १२, ७४ । एतशेनाश्वेनेति” वेददी० “उभे चक्रं न वर्त्येतशस्” ऋ० ८, ६, ३८ ।"
+  }
+ },
+ {
+  "id": "apte:9561",
+  "headword": "एतर्हि",
+  "forms": [
+   "एतर्हि"
+  ],
+  "pos": "indeclinable",
+  "linga": "",
+  "etymology_ml": "‘ഇദം’ ശബ്ദത്തോട് കാലാർത്ഥത്തിൽ ‘ർഹിൽ’ പ്രത്യയം (പാണിനി 5.3.16); ‘ഇദം’ എന്നതിന് ‘ഏത’ ആദേശം (5.3.4).",
+  "senses": [
+   {
+    "meaning_ml": "ഇപ്പോൾ, ഈ സമയത്ത്, ഇക്കാലത്ത്.",
+    "equivalents_ml": [
+     "ഇപ്പോൾ",
+     "ഇക്കാലത്ത്",
+     "ഇന്നത്തെ കാലത്ത്",
+     "ഈ സമയത്ത്"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   },
+   {
+    "meaning_ml": "അപ്പോൾ (‘യർഹി’ എന്നതിനോട് പരസ്പരബന്ധത്തിൽ).",
+    "equivalents_ml": [
+     "അപ്പോൾ",
+     "അന്നേരം"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഒരു കാലയളവ്: പതിനഞ്ച് ‘ഇദാനീം’ ചേർന്നത്, അഥവാ ഒരു ക്ഷിപ്രത്തിന്റെ പതിനഞ്ചിലൊന്ന്.",
+    "equivalents_ml": [
+     "ഒരു കാലയളവ്",
+     "ഏതർഹി"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മൂന്നാമത്തെ അർത്ഥം ശതപഥബ്രാഹ്മണത്തിൽ (12.3.2.5) നപുംസകനാമമായിട്ടാണ് എന്ന് മോണിയർ-വില്യംസ്.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.4.23",
+    "artha": "अस्मिन्काले",
+    "linga": "A",
+    "synonyms": [
+     "एतर्हि",
+     "सम्प्रति",
+     "इदानीम्",
+     "अधुना",
+     "साम्प्रतम्"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.8.5",
+    "artha": "अस्मिन् काल",
+    "linga": "A",
+    "synonyms": [
+     "एतर्हि"
+    ]
+   }
+  ],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "एतर्हि ind. 1 Now, at this time, at present, now-a-days; Ki. 1. 32. --2 Then (correlative to यर्हि). --3 A certain measure of time = 15 idānīms or one-fifteenth of a Kṣipra; cf. इदानीं. ",
+   "mw": "एत॑र्हि ind. now, at this time, at present, now-a-days, TS.; ŚBr.; AitBr. &c. ‖ then (correlating to य॑र्हि), ib. ‖ एत॑र्हि n. (इ) a measure of time (fifteen Idānis, or the fifteenth part of a Kṣipra), ŚBr. xii, 3, 2, 5.",
+   "skd": "एतर्हि, व्य, (इदम् + “इदमोर्हिल्” । ५ । ३ । १६ । इति र्हिल् ततो “एतेतौ रथोः” ५ । ३ । ४ । इति एतादेशः ।) एतस्मिन् काले । सम्प्रति । इत्यमरः ॥ (यथा भागवते १ । १७ । ४२ । “स एष एतर्ह्यध्यास्त आसनं पार्थिवोचितम्” ॥)",
+   "vcp": "एतर्हि अव्य० इदम् + काले र्हिल् “एतैतौ रथोः” पा० एतादेशः । अस्मिन् काले इत्यर्थे “अथ योऽयमेतर्ह्यग्निः स भीषा निलिल्ये” शत० ब्रा० १, २, ३, १ । “एतर्हि खलु वा एतद्यज्ञमुखम्” तैत्ति० ।"
+  }
+ },
+ {
+  "id": "apte:9565",
+  "headword": "एतन",
+  "forms": [
+   "एतन",
+   "एतनः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ആങ് + ‘ഇണ്’ (ഗമിക്കുക) ധാതു + ‘തന’ പ്രത്യയം; ഇടവിടാതെ ഗമിക്കുന്നത് എന്നതിനാൽ ശ്വാസം (വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ശ്വാസം; പുറത്തേക്കു വിടുന്ന ശ്വാസം, നിശ്വാസം.",
+    "equivalents_ml": [
+     "ശ്വാസം",
+     "നിശ്വാസം",
+     "ശ്വസനം"
+    ],
+    "domain": "body",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഒരിനം മത്സ്യം (സിലൂറസ് പെലോറിയസ്).",
+    "equivalents_ml": [
+     "ഒരിനം മത്സ്യം",
+     "ഒരുവക മീൻ"
+    ],
+    "domain": "animal",
+    "citations": [],
+    "unattested_ml": [
+     "ഒരുവക മീൻ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മലയാളനിഘണ്ടുക്കൾ ‘ഏതനം’ എന്നതിന് നാശം എന്ന അർത്ഥവും നൽകുന്നു; സംസ്കൃതകോശങ്ങളിൽ അതു കാണുന്നില്ല.",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.6.204",
+    "artha": "श्वास",
+    "linga": "P",
+    "synonyms": [
+     "श्वास",
+     "श्वसित",
+     "उच्छ्वास",
+     "आहर",
+     "आन",
+     "निःश्वास",
+     "पान",
+     "एतन"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏതനം",
+   "stv": [
+    "നശിക്ക",
+    "ഒരുവക മത്സ്യം",
+    "ശ്വാസം വലിക്കുക"
+   ],
+   "datuk": [
+    "ഒരിനം മത്സ്യം",
+    "ശ്വസനം, ശ്വാസം",
+    "നാശം"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एतनः 1 Breath, expiration. --2 A kind of fish (Silurus Pelorius). ",
+   "mw": "एतन m. expiration, breathing out, discharging air from the lungs, L. ‖ the fish Silurus Pelorius, L.",
+   "skd": "एतनः, पुं, (आङ् + इ + तन ।) निश्वासः । इति हेमचन्द्रः ॥",
+   "vcp": "एतन पु० आ + इण्--तन । निश्वासे हेमच० । निश्वासस्य सन्ततगतित्वात्तथा ।"
+  }
+ },
+ {
+  "id": "apte:9569",
+  "headword": "एध",
+  "forms": [
+   "एध",
+   "एधः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "‘ഇന്ധ്’ (ജ്വലിപ്പിക്കുക) ധാതുവിനോട് കരണാർത്ഥത്തിൽ ‘ഘഞ്’; ഇതുകൊണ്ട് അഗ്നി ജ്വലിപ്പിക്കപ്പെടുന്നു എന്നർത്ഥം (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "വിറക്, ഇന്ധനം.",
+    "equivalents_ml": [
+     "വിറക്",
+     "ഇന്ധനം",
+     "ഏധസ്സ്"
+    ],
+    "domain": "dwelling-city",
+    "citations": [
+     {
+      "sa": "स्फुलिंगावस्थया वह्निरेधापेक्ष इव स्थितः",
+      "ref": "Ś. 7. 15",
+      "ml": "തീപ്പൊരിയുടെ അവസ്ഥയിൽ വിറകിനെ കാത്തിരിക്കുന്ന അഗ്നിയെപ്പോലെ നിലകൊള്ളുന്നവൻ."
+     }
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും ‘ഏധ്’ (വർദ്ധിക്കുക) എന്ന ഭ്വാദിഗണ ആത്മനേപദ ധാതുവിനെയും ഇതേ രൂപത്തിൽ നൽകുന്നു; ശബ്ദതാരാവലിയിലെ ‘വർദ്ധന’ എന്ന അർത്ഥം അതിൽനിന്നാണ്.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.4.13",
+    "artha": "अग्निसन्दीपनकाष्ठम्",
+    "linga": "P",
+    "synonyms": [
+     "इन्धन",
+     "एध",
+     "इध्म"
+    ]
+   },
+   {
+    "kosha": "amara",
+    "ref": "2.4.13",
+    "artha": "यागादौ_हूयमानकाष्ठम्",
+    "linga": "P",
+    "synonyms": [
+     "एध",
+     "समित्"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏധ",
+   "stv": [
+    "ഉഗയം",
+    "വർദ്ധന"
+   ],
+   "datuk": [],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एधः Fuel; स्फुलिंगावस्थया वह्निरेधापेक्ष इव स्थितः Ś. 7. 15; Śi. 2. 99; R. 9. 81. ",
+   "mw": "ए॑ध m. (√ इन्ध्), fuel, RV. i, 158, 4; x, 86, 18; VS.; ŚBr.; Ragh. &c. ‖ ए॑ध mfn. ifc. kindling See अग्न्य्-एध ‖ एध [cf. Gk. αἰθός, αἶθος; Hib. aodh; O.H.G. eit; Angl.Sax. âd.]",
+   "skd": "एध, ङ, वृद्धौ । इति कविकल्पद्रुमः ॥ (भ्वादिं-आत्मं-अकं-सेट् ।) ङ एधते । इति दुर्गादासः ॥ (यथा मनुः ४ । १७० । “हिंसारतश्च यो नित्यं नेहासौ सुखमेधते” ॥) ‖ एधः, पुं, (इध्यतेऽनेनाग्निः । इन्ध + “हलश्च” ३ । ३ । १२१ । इति करणे घञ् । अवोदैधौद्मप्रश्रथ-हिमश्रथा” इति घञि नलोपो गुणश्च निपा-तितः ॥) इन्धनम् । इत्यमरः ॥ जालानि काठ इति भाषा । (यथा रघौ ९ । ८१ “एधान् हुताशनवतः स मुनिर्ययाचे” ॥) ‖ एधः, [स्] क्ली, (एध् + असुन् ।) इन्धनम् । इत्य-मरः ॥ (यथा गीतायाम् । ४ । ३७ । “यथैधांसि समिद्धोऽग्निर्भस्मसात् कुरुतेऽर्ज्जुनः” ॥)",
+   "vcp": "एध वृद्धौ भ्यादि० आत्म० अक० सेट् । एधते ऐधिष्ट । एधाम्-बभूव--आस--चक्रे । एधितव्यः एधनीयः एध्यः एधिता एधितः एधनम् एधः एधमानः एधित्वा समेध्य एधांसि । “हिरण्यभूमिसंप्राप्त्या पार्थिवो न तथैधते” मनुः । क्वचिदस्य आमभावः “यत्र मैथुनैरेधिरे प्रजाः” भाग० ३, २१, १ । आर्षत्वात् समाधेयः “तपसा महतैधित” भा० आ० ८८३ । “विवर्द्ध ज्वलना इवैधमानाः” ७१, ५५ । “लोकयोरुभयोः शक्यं नित्यदा सुखमेधितुम्” रामा० । क्वचित् पर० । “न हि साहसकर्त्तारः सुखमेधन्ति भारत!” भा० व० २४५ अ० । णिचि एधयति ते ऐदिधत् त । “किं त्वं मामजुगुप्सिष्ठानैदिधः स्वपराक्रमम्” भट्टिः । उपसर्ग-स्थावर्णात् वृद्धिरेव न पररूपं प्रैधते एङादित्वे एव तथा तेन मा प्रेदिधत् इत्यादौ न वृद्धिः । ‖ एध पु० इध्यतेऽग्निरनेन इन्ध--करणे घञ् नि० नलोपगुणौ । काष्ठे “एधान् हुताशनवतः स मुनिर्ययाचे” रघुः “एधो-दक्वं मूलफलमन्नमभ्युदितं च यत्” मनुः । “यथैधः स्वस-मुत्थेन वह्निना नाशमृच्छति” भा० व० ८४ अ० ।"
+  }
+ },
+ {
+  "id": "apte:9572",
+  "headword": "एधस्",
+  "forms": [
+   "एधस्"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "‘ഇന്ധ്’ ധാതുവിനോട് ‘അസി’ പ്രത്യയം, നകാരലോപവും ഗുണവും നിപാതനത്താൽ; ഇതുകൊണ്ട് അഗ്നി ജ്വലിപ്പിക്കപ്പെടുന്നു (വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "വിറക്, ഇന്ധനം.",
+    "equivalents_ml": [
+     "വിറക്",
+     "ഇന്ധനം"
+    ],
+    "domain": "dwelling-city",
+    "citations": [
+     {
+      "sa": "यथैधांसि समिद्धोग्निर्भस्मसात् कुरुतेऽर्जुन",
+      "ref": "Bg. 4. 37",
+      "ml": "അർജ്ജുനാ, ജ്വലിക്കുന്ന അഗ്നി വിറകുകളെ ഭസ്മമാക്കുന്നതുപോലെ."
+     },
+     {
+      "sa": "अनलायागुरुचंदनैधसे",
+      "ref": "R. 8. 71",
+      "ml": "അകിലും ചന്ദനവും വിറകായുള്ള അഗ്നിക്ക്."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "അഭിവൃദ്ധി, ഐശ്വര്യം (സമാസത്തിൽ).",
+    "equivalents_ml": [
+     "അഭിവൃദ്ധി",
+     "ഐശ്വര്യം",
+     "സൗഖ്യം"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "halayudha",
+    "ref": "1.69",
+    "artha": "इन्धन",
+    "linga": "N",
+    "synonyms": [
+     "एधस्",
+     "तर्पण",
+     "इन्धन",
+     "एधस्",
+     "समिध्",
+     "इध्म"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.6.96",
+    "artha": "इन्धन",
+    "linga": "N",
+    "synonyms": [
+     "होमेन्धन",
+     "इध्म",
+     "इध्म",
+     "एधस्",
+     "समित्",
+     "इन्धन",
+     "एधस्",
+     "आलाद्य",
+     "अहोत्र",
+     "तृणेन्धन"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏധസ്സ്",
+   "stv": [
+    "വിറക്"
+   ],
+   "datuk": [
+    "വിറക്",
+    "സൗഖ്യം, ഐശ്വര്യം"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एधस् n. 1 Fuel; यथैधांसि समिद्धोग्निर्भस्मसात् कुरुतेऽर्जुन Bg. 4. 37; अनलायागुरुचंदनैधसे R. 8. 71; Ms. 11. 71; Y. 2. 166. --2 Prosperity (in comp.). ",
+   "mw": "1. एधस् n. happiness, prosperity, ŚāṅkhGṛ. v, 1, 8; MBh. ‖ 2. ए॑धस् n. fuel, AV. vii, 89, 4; xii, 3, 2; Mn.; Śak. &c.",
+   "skd": "",
+   "vcp": "एधस् न० इध्यतेऽग्निरनेन इन्ध--असि नि० नलोपगुणौ । काष्ठे “यथैधांसि समिद्धोऽग्निर्भस्मसात् कुरुतेऽर्ज्जुन ।” गीता । “अनलायागुरुचन्दनैधसे” रघुः । “फलैधः कुसु-भस्तेयमधैर्य्यञ्च मलावहम्” “यथैधस्तेजसा वह्निः” मनुः ।"
+  }
+ },
+ {
+  "id": "apte:9574",
+  "headword": "एधित",
+  "forms": [
+   "एधित"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "‘ഏധ്’ (വർദ്ധിക്കുക) ധാതുവിനോട് ‘ക്ത’ പ്രത്യയം.",
+  "senses": [
+   {
+    "meaning_ml": "വളർന്ന, വർദ്ധിച്ച.",
+    "equivalents_ml": [
+     "വളർന്ന",
+     "വർദ്ധിച്ച",
+     "പ്രവൃദ്ധമായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "വളർത്തപ്പെട്ട, പോറ്റിവളർത്തിയ.",
+    "equivalents_ml": [
+     "വളർത്തപ്പെട്ട",
+     "പോറ്റിവളർത്തിയ"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "मृगशावैः सममेधितो जनः",
+      "ref": "Ś. 2. 18",
+      "ml": "മാൻകുട്ടികളോടൊപ്പം വളർന്ന ആൾ."
+     }
+    ],
+    "unattested_ml": [
+     "പോറ്റിവളർത്തിയ"
+    ]
+   },
+   {
+    "meaning_ml": "നിറഞ്ഞ, നിറയ്ക്കപ്പെട്ട.",
+    "equivalents_ml": [
+     "നിറഞ്ഞ",
+     "പൂരിതമായ"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.1.75",
+    "artha": "प्रवृद्धम्",
+    "linga": "V",
+    "synonyms": [
+     "प्रवृद्ध",
+     "प्रौढ",
+     "एधित",
+     "उच्छ्रित"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "5.4.116",
+    "artha": "एधित",
+    "linga": "A",
+    "synonyms": [
+     "एधित"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏധിത",
+   "stv": [
+    "വർദ്ധിക്കപ്പെട്ട",
+    "വർദ്ധിച്ച"
+   ],
+   "datuk": [
+    "വർധിച്ച, വളർന്ന"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एधित p. p. 1 Grown, increased; Śi. 14. 31. --2 Brought up; मृगशावैः सममेधितो जनः Ś. 2. 18. --3 Filled; Mv. 7. 6. ",
+   "mw": "एधित mfn. grown, increased, enlarged, made big, made to spread, filled up, MBh.; Śak. &c.",
+   "skd": "एधितः, त्रि, (एध वृद्धौ + क्त ।) बर्द्धितः । वृद्धि-प्राप्तः । इत्यमरः ॥",
+   "vcp": "एधित त्रि० एध--कर्त्तरि क्त । १ वृद्धे णिच्--कर्म्मणि क्त । २ वर्द्धिते त्रि० । “मधुसमृद्धिसमेधितमेधया” माघः ।"
+  }
+ },
+ {
+  "id": "apte:9575",
+  "headword": "एनस्",
+  "forms": [
+   "एनस्"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "‘ഇ’ (ഇണ്, ഗമിക്കുക) ധാതുവിനോട് ‘അസുൻ’ പ്രത്യയവും ‘നുട്’ ആഗമവും (ഉണാദി 4.197); പ്രായശ്ചിത്തംകൊണ്ടോ ക്ഷമാപണംകൊണ്ടോ നീങ്ങിപ്പോകുന്നത് എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "പാപം, അപരാധം, കുറ്റം.",
+    "equivalents_ml": [
+     "പാപം",
+     "കുറ്റം",
+     "ദോഷം",
+     "അപരാധം"
+    ],
+    "domain": "religion-ritual",
+    "citations": [
+     {
+      "sa": "आत्मघातिन एनसा संयुज्यते",
+      "ref": "K. 174",
+      "ml": "ആത്മഹത്യ ചെയ്തവന്റെ പാപത്തോടു ചേർക്കപ്പെടുന്നു (ആത്മഘാതിയുടെ പാപം ബാധിക്കുന്നു)."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "ദ്രോഹം, അക്രമം, കുറ്റകൃത്യം.",
+    "equivalents_ml": [
+     "ദ്രോഹം",
+     "കുറ്റകൃത്യം",
+     "അക്രമം"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ദുഃഖം, അസുഖം, ദുരിതം.",
+    "equivalents_ml": [
+     "ദുഃഖം",
+     "ദുരിതം",
+     "അസൗഖ്യം"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   },
+   {
+    "meaning_ml": "നിന്ദ, കുറ്റപ്പെടുത്തൽ.",
+    "equivalents_ml": [
+     "നിന്ദ",
+     "പഴി",
+     "അപവാദം"
+    ],
+    "domain": "knowledge-language",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "1.4.25",
+    "artha": "पापम्",
+    "linga": "N",
+    "synonyms": [
+     "पङ्क",
+     "पाप्मन्",
+     "पाप",
+     "किल्बिष",
+     "कल्मष",
+     "कलुष",
+     "वृजिन",
+     "एनस्",
+     "अघ",
+     "अंहस्",
+     "दुरित",
+     "दुष्कृत"
+    ]
+   },
+   {
+    "kosha": "halayudha",
+    "ref": "3.627",
+    "artha": "पाप",
+    "linga": "N",
+    "synonyms": [
+     "वृजिन",
+     "दुरित",
+     "दुष्कृत",
+     "अघ",
+     "अंहस्",
+     "किल्विष",
+     "तमस्",
+     "कल्क",
+     "एनस्",
+     "कल्मष",
+     "अशुभ",
+     "पाप"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.7.47",
+    "artha": "अपराध",
+    "linga": "N",
+    "synonyms": [
+     "अपराध",
+     "मन्तु",
+     "एनस्",
+     "खस्रम",
+     "विप्रिय",
+     "आगस्",
+     "अपवाद",
+     "निर्देश",
+     "निदेश",
+     "शासन"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.3.16",
+    "artha": "पाप्मन्",
+    "linga": "N",
+    "synonyms": [
+     "एनस्"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏനസ്സ്",
+   "stv": [
+    "പാപം",
+    "കുറ്റം"
+   ],
+   "datuk": [
+    "പാപം, ദോഷം, കുറ്റം"
+   ],
+   "gundert": [
+    "ഏനസ്സ് ēnas S. (ഇൻ √) Sin (po.)"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एनस् n. [इ-असुन् नुट् Uṇ. 4. 197] 1 Sin, offence, fault; आत्मघातिन एनसा संयुज्यते K. 174; Śi. 14. 35; 16. 8. --2 Mischief, crime. --3 Unhappiness. --4 Censure, blame. ",
+   "mw": "ए॑नस् n. (√ इ, Uṇ. iv, 197; √ इन्, BRD.), mischief, crime, sin, offence, fault, RV.; AV.; ŚBr.; Mn. &c. ‖ evil, unhappiness, misfortune, calamity, RV.; AV. ‖ censure, blame, L.; ‖ एनस् [cf. Zd. aenaṅh; Gk. αἰνός.]",
+   "skd": "",
+   "vcp": "एनस् ब० एति गच्छति प्रायश्चित्तेन क्षमापणेन वा आगसि अर्थे इण--असुन् नुट् च । १ अपराधे । ईश्वराज्ञा लङ्घनरूपनिषिद्धाचरणापराधजन्यत्वात् २ पापे च । “एनोनिवृत्तेन्द्रियवृत्तिरेनम्” । “अकामोपनतेनेव साधोर्हृदयमेनसा” । “एनसां स्थूलसूक्ष्माणां चिकीर्ष-न्नपनोदनम्” मनुः । पापभेदाश्च प्रा० वि० दर्शिताः यथा “अथ पापोद्देशः । तत्र विष्णुः “अथ पुरुषस्य काम क्रोधलोभाख्यं रिपुत्रयं सुघोरं भवति परिग्रहप्र-सङ्गाद्विशेषेण गृहाश्रमिणस्तेनायमाक्रान्तोऽतिपातक महापातकानुपातकोपपातकेषु प्रवर्त्तते । जातिभ्रंश करेषु सङ्करीकरणेषु अपात्रीकरणेषु मलावहेषु प्रकी-र्ण्णेषु च” । अनेन नवविधत्वं पापस्योक्तम् । हारीतस्तु पञ्चविधत्वमाह “पञ्चविधमशुद्धं भवति प्रासङ्गिकोपपातक-पातकमहापातकात्यन्तपातकानि” पूर्व्ववचने पूर्व्वं पूर्व्वं गरीयः अत्र तूत्तरोत्तरम् । प्रासङ्गिकं जाति भ्रंशकरादिपञ्चकम् । पातकपदमनुपातकपर्यायः । ननु नवस्वेव पापेषु पातकशब्दो दृश्यते यथा पैठीनसिः “स्त्रीगोवृषलवैश्यक्षत्रियघाती शूद्रसहभोजी कन्या-दूष्यगारदाही वृषलीपतिः अग्न्युच्छेदी चेति पात-कानि” नवविधं पापमभिधायाह विष्णुः । “एवं पा-तकिनः पापमनुभूय सुदुखिताः । तिर्य्यग्योनौ प्रप-द्यन्ते दुःखानि विविधानि च” । याज्ञवल्क्यः “नीचाभि-गमनं गर्भपातनं भर्त्तृहिंसनम् । विशेषपतनीयानि नृणामेतान्यपि ध्रुवम्” । पतनीयानि पातकानीत्यर्थः । “कृत्यल्युटोबहुलमिति” करणेऽनीय …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9580",
+  "headword": "एरका",
+  "forms": [
+   "एरका"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം; (ഏരകം) നപുംസകലിംഗം",
+  "etymology_ml": "‘ഇണ്’ ധാതുവിനോട് ബാഹുലകത്താൽ ‘ര’ പ്രത്യയം, പിന്നെ സംജ്ഞയിൽ ‘കൻ’ (വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ഒരിനം പുല്ല്; കൃഷ്ണനും കുലവും പറിച്ചെടുത്തപ്പോൾ ഇരുമ്പുലക്കകളായി മാറി എന്നു പറയപ്പെടുന്നത് (മഹാഭാരതം, മൗസലപർവ്വം).",
+    "equivalents_ml": [
+     "ഏരകപ്പുല്ല്",
+     "ഏരക"
+    ],
+    "domain": "plant",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏരകം) കമ്പിളിവിരിപ്പ്.",
+    "equivalents_ml": [
+     "കമ്പിളിവിരിപ്പ്",
+     "കമ്പിളിപ്പരവതാനി"
+    ],
+    "domain": "clothing-ornament",
+    "citations": [],
+    "unattested_ml": [
+     "കമ്പിളിപ്പരവതാനി"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ഭാവപ്രകാശം ഉദ്ധരിച്ച് ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും ഗുന്ദ്രമൂലാ, ശിംബീ, ഗുന്ദ്രാ, ശരീ എന്നീ പര്യായങ്ങളും, തണുപ്പുള്ളത്, കണ്ണിനു നല്ലത് തുടങ്ങിയ ഗുണങ്ങളും പറയുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.3.233",
+    "artha": "एरका",
+    "linga": "S",
+    "synonyms": [
+     "गोऽर्गल",
+     "एरका",
+     "तृण"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏരകാ",
+   "stv": [
+    "ഏരകപ്പുല്ല്"
+   ],
+   "datuk": [],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एरका A kind of grass (said to have turned to clubs when plucked by Kṛṣṇa and his family; cf. Mb. मौसलपर्वन्). --कं A woollen carpet. ",
+   "mw": "एरका f. a kind of grass of emollient and diluent properties, MBh.; VP.; Bhpr. &c. ‖ एरका ([cf. Gk. αἶρα])",
+   "skd": "एरका, स्त्री, तृणविशेषः । तत्पर्य्यायः । गुन्द्रमूला २ शिम्बी ३ गुन्द्रा ४ शरी ५ । यथा भागवते १ । ३ । १८ । “चतुर्द्दशं नारसिंहं बिभ्रद् दैत्येन्द्रमूर्ज्जितम् । ददार करजैर्वक्षस्येरकां कटकृद् यथा” ॥) अस्या गुणाः । हिमत्वम् । शुक्रवृद्धिकारित्वम् । चक्षुर्हितत्वम् । वातकोपनत्वम् । मूत्रकृच्छ्राश्मरी-दाहपित्तशोणितनाशित्वञ्च । इति राजनिर्घण्टः ॥ (यथा वैद्यके, “एरका शिशिरा वृष्या चक्षुष्या वातकोपिनी । मूत्रकृच्छ्राश्मरीदाहपित्तशोणितनाशिनी” ॥ एषा यत्र व्यवह्रियते तद्यथा, --“निर्व्वापणः स्याज्जलमेरका च” । इति चरके सूत्रस्थाने तृतीयेऽध्याये ॥ “एरका होग्गलः” । इति चरकस्य शिवदासीयटीका ॥)",
+   "vcp": "एरका स्त्री इण--बा० र ततः संज्ञायां कन् । निर्ग्रन्थि-तृणभेदे (नलखाडा) “एरका गुन्द्रमूला च शिम्बी गुन्द्रा शरीति च । एरका शिशिरा वृष्या चक्षुष्या वातकोपिनी । मूत्रकृच्छ्राश्मरीदाहपित्तशोणितना-शिनी” मावप्र० । “ददार करजैरूरावेरकां कटकृद्यथा” भाग० १, ३१९, “एरकाणां तदा मुष्टिं कोपाज्जग्राह केशवः” । भा० मौस० ३ अ० “एरकारूपिभिर्वज्रैर्निज घ्नुरितरेतरम्” भा० आ० २ अ० । २ कौरव्यवंशजे सर्पभेदे “एरकः कुम्बलोवेणी वेणीस्कन्दः कुमारकः” भा० आ० ५७ अ० । नागनामकीर्त्तने"
+  }
+ },
+ {
+  "id": "apte:9582",
+  "headword": "एरण्ड",
+  "forms": [
+   "एरण्ड",
+   "एरंडः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം; (ഏരണ്ഡാ) സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഈർ’ (ചലിപ്പിക്കുക) ധാതുവിനോട് ‘അണ്ഡച്’ പ്രത്യയം; വായുവിനെ (അഥവാ മലത്തെ താഴേക്ക്) ഇളക്കിവിടുന്നത് എന്നർത്ഥം (ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ആവണക്ക്; ഇലകൾ കുറഞ്ഞ ചെറുമരം. അതിനാൽ ഒരു പഴഞ്ചൊല്ലുമുണ്ട്.",
+    "equivalents_ml": [
+     "ആവണക്ക്",
+     "ഏരണ്ഡം"
+    ],
+    "domain": "plant",
+    "citations": [
+     {
+      "sa": "निरस्तपादपे देशे एरंडोपि द्रुमायते",
+      "ref": "",
+      "ml": "മരങ്ങളില്ലാത്ത നാട്ടിൽ ആവണക്കും മഹാവൃക്ഷമായി ഗണിക്കപ്പെടുന്നു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(ഏരണ്ഡാ) തിപ്പലി.",
+    "equivalents_ml": [
+     "തിപ്പലി",
+     "പിപ്പലി"
+    ],
+    "domain": "plant",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एरण्डपत्रिका",
+    "meaning_ml": "ദന്തി എന്ന ചെടി (ക്രോട്ടൺ പോളിയാൻഡ്രം)"
+   },
+   {
+    "sa": "एरण्डफला",
+    "meaning_ml": "ദന്തി എന്ന ചെടി (ക്രോട്ടൺ പോളിയാൻഡ്രം; ദന്തീവൃക്ഷം)"
+   }
+  ],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.4.51",
+    "artha": "एरण्डः",
+    "linga": "P",
+    "synonyms": [
+     "व्याघ्रपुच्छ",
+     "गन्धर्वहस्तक",
+     "एरण्ड",
+     "उरुबूक",
+     "रुचक",
+     "चित्रक",
+     "चञ्चु",
+     "पञ्चाङ्गुल",
+     "मण्ड",
+     "वर्धमान",
+     "व्यडम्बक"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.3.64",
+    "artha": "अरिमेद",
+    "linga": "P",
+    "synonyms": [
+     "मरूद्भव",
+     "विटखदिर",
+     "अरिम",
+     "अरिमेदक",
+     "कण्टकिन्",
+     "एरण्ड",
+     "हस्तपर्ण",
+     "अलम्बक"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏരണ്ഡ",
+   "stv": [],
+   "datuk": [
+    "വലിയ ദന്തി",
+    "തിപ്പലി"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एरंडः The castor-oil plant; (a small tree with a scanty number of leaves); and hence the proverb: निरस्तपादपे देशे एरंडोपि द्रुमायते. --डा Long pepper. --Comp. --पत्रिका, --फला the plant Croton Polyandrum (दंतीवृक्ष). ",
+   "mw": "एरण्ड m. the castor-oil plant, Ricinus Communis or Palma Christi, Suśr.; Pañcat. &c.",
+   "skd": "एरण्डः पुं, (एरयति वायुम् । आ + ईर गतौ कम्पने च + बाहुलकात् अण्डच् ।) वृक्षविशेषः । भेरेण्डा इति भाषा । तत्पर्य्यायः । व्याघ्रपुच्छः २ गन्धर्व्व-हस्तकः ३ उरुवूकः ४ रुवूकः ५ चित्रकः ६ चञ्चुः ७ पञ्चाङ्गुलः ८ मण्डः ९ वर्द्धमानः १० व्यडम्बकः ११ । इत्यमरः ॥ उरुवुकः १२ रुवुकः १३ रूवुकः १४ रुवकः १५ वुकः १६ अमण्डः १७ आमण्डः १८ व्यडम्बनः १९ । इति तट्टीकायां भरतः ॥ कान्तः २० तरुणः २१ शुक्लः २२ वातारिः २३ दीर्घपत्रकः २४ । इति राजनिर्घण्टः ॥ अस्य तैलस्य गुणाः । मधुरत्वम् । गुरुत्वम् । अतिश्लेष्म-वर्द्धनत्वम् । वातरक्तगुल्महृद्रोगजीर्णज्वरनाशि-त्वञ्च । इति राजवल्लभः ॥ अपि च । कृमिदोष-सकलाङ्गशूलकुष्ठनाशित्वम् । स्वादुत्वम् । रसाय-नोत्तमत्वम् । पित्तप्रकोपनत्वम् । अतिदीपनत्वम् । आमवातनाशित्वञ्च । इति राजनिर्घण्टः ॥ अस्य भेदकत्वगुणोऽप्यस्ति ॥ श्वेतैरण्डगुणाः । कटुत्वम् । तिक्तत्वम् । उष्णत्वम् । कफार्त्तिज्वरवायुकासना-शित्वम् । रसार्हत्वञ्च । इति राजनिर्घण्टः ॥ अस्य मूलगुणाः । शूलवायुकफनाशित्वम् । शुक्रकारित्वञ्च । इति राजवल्लभः ॥ (शुक्लरक्तैरण्डयोः पर्य्यायगुणा यथा, --“शुक्ल एरण्ड आमण्डुश्चित्रो गन्धर्व्वहस्तकः । पञ्चाङ्गुलो वर्द्धमानो दीर्घदण्डोऽप्यदण्डकः । वातारिस्तरुणश्चापि रुवूकश्च निगद्यते ॥ रक्तोऽपरो रुवुकः स्यादुरुवूको रुवूस्तथा । व्याघ्रपुच्छश्च वातारिश्चञ्चुरुत्तानपत्रकः ॥ एरण्डयुग्मं मधुरमुष्णं गुरु विनाशयेत् । शूलशोथकटीवस्तिशिरःपीडोदरज्वरान् ॥ व्रध्नश्वासकफानाहकासकुष्ठाममारुतान् । एरण्डपत्रं वातघ्नं कफक्रिमिविनाशनम् ॥ मूत्रकृच्छ्रहरञ्चापि पित्तरक्तप्रकोपनम् । वातार्य्यग्रदलं गुल्मं वस्तिशूलहरं परम् ॥ कफवातक्रिमीन् हन्ति वृद्धिं सप्तविधामपि । एरण्डफलमत्युष्णं गुल्मशूलानिलापहम् ॥ य …[truncated]",
+   "vcp": "एरण्ड पु० ईरयति वायुम् मलं वाऽधः ईर--अण्डच् नि० गुणश्च । १ वृक्षभेदे (एरडी) । (भेरण्डा) । “एरण्डयुग्भं भधुर मुष्णं गुरु विनाशयेत् । शूलशोथकटीवस्तिशिरःपीडो-दरज्वरान् । व्रध्नश्वासकफानाहकासकुष्ठाममारुतानिति” एरण्डयुग्मम् शुक्लरक्तैरण्डौ “एरण्डपत्रं वातघ्नं कफ कृमिविनाशनम् ॥ मूत्रकृच्छ्रहरञ्चापि पित्तरक्तप्रकोप-णम् । वातार्य्यग्रदलं गुल्मवस्तिशूलहरं परम् । कफवातकृमीन् हन्ति वृद्धि सप्तविधामपि । एरण्डफल-मत्युष्ण गुल्भशूलानिलापहम् । यकृत्प्लीहोदरार्शोघ्नं क-टुकं दीपनं मतम् । तद्वन्मज्जा च विड्भेदी वातश्लेष्मो-दरापह । क्वाथेऽस्य मूलं संग्राह्यमित्याहुरपरे जनाः” “एरण्डर्तलं तीक्ष्णोष्णं दीपनं पिच्छिलं गुरु । वृष्यं त्वच्यं वयःस्थायि मेधाकान्तिषलप्रदम् । कषायानुरसं सूक्ष्मं योनिशुक्रविशोधनम् । विस्रं स्वादुरसं पाके सुतिक्तं कटुकं सरम् (रेचकम्) विषमज्वरहृद्रोगपृष्ठ-गुह्यादिशूलहृत् । हन्ति वातोदरानाहगुल्माष्ठीलाकटि-ग्रहान् ॥ वातशोणितविड्बन्धश्लेघ्मशोथामविद्रधीन् । आमवातगजेन्द्रस्य शरीरवनचारिणः । एक एव निह-न्तायमेरण्डस्नेहकेशरी” भावप्र० । स्वार्थे कन् । तत्रैव । एरण्डस्य फलम् अण् । ऐरण्ड तत्फले । “ऐरण्डं कोमलं ग्राह्यं फलं तक्रेण स्वेदितम् । पाचितं कटुतैलेन हिङ्गुनातिसुवासितम् । कफानिलहरं वृष्यं रूक्षमुष्णञ्च पित्तलम् । अग्निसंजननं रुच्यं गुरु पाके-ऽतिपिच्छिलम्” भावप्र० । “फले लुक्” पा० अणोलु …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9585",
+  "headword": "एर्वारु",
+  "forms": [
+   "एर्वारु",
+   "एर्वारुः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം, സ്ത്രീലിംഗം",
+  "etymology_ml": "ആ + ‘ഈർ’ ധാതു + ക്വിപ് = ‘ഏര’; അതിനെ തടയുന്നത് (‘വൃ’ ധാതു + ഉണ്) എന്ന് ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും.",
+  "senses": [
+   {
+    "meaning_ml": "ഒരിനം വെള്ളരി (ഏർവാരുകഃ എന്നും രൂപം).",
+    "equivalents_ml": [
+     "വെള്ളരി",
+     "കക്കരി",
+     "ഏർവാരു"
+    ],
+    "domain": "plant",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ്: കുക്കുമിസ് യൂട്ടിലിസ്സിമസ്; നപുംസകത്തിൽ അതിന്റെ കായ്. ശബ്ദകല്പദ്രുമം കർക്കടീഭേദം എന്നു പറയുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "halayudha",
+    "ref": "2.209",
+    "artha": "एर्वारु",
+    "linga": "S",
+    "synonyms": [
+     "एर्वारु",
+     "चिर्भट",
+     "वालुकी",
+     "कर्कटी"
+    ]
+   }
+  ],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "एर्वारुः, एर्वारुकः A species of cucumber. ",
+   "mw": "एर्वारु mf. Cucumis Utilissimus, Yājñ. iii, 142; Suśr. ‖ एर्वारु n. the fruit of the above plant.",
+   "skd": "एर्व्वारुः, पुं, (एरणमिति । आ + ईर् + सम्पदादि-त्वात् क्विप् । एरं वृणोति वारयति वा । वृञ् + बाहुलकात् उण् ।) कर्कटीभेदः । तत्पर्य्यायः । व्यालपत्रा २ लोमशा ३ स्थूला ४ तोयफला ५ हस्तिदन्तफला ६ कर्कटी ७ । अस्य गुणाः । पित्त-हरत्वम् । सुशीतलत्वम् । मधुरत्वम् । मूत्रामय-घ्नत्वम् । रुचिप्रदत्वम् । सन्तापमूर्च्छापहरत्वम् तृप्तिदातृत्वम् । अतिसेवितश्चेत् वातप्रकोपका-रित्वञ्च । इति राजनिर्घण्टः ॥ (“एर्व्वारुकं स्वादु शीतं सक्षारं कफवातकृत् । नातिपित्तकरं रुच्यं दीपनं दाहनाशनम्” ॥ इति प्रथमस्थाने दशमेऽध्याये हारीतेनोक्तम् ॥ “त्रपुषैर्व्वारुकं स्वादु गुरु विष्टम्भि शीतलम् । एर्व्वारुकञ्च सम्पक्वं दाहतृष्णाक्लमार्त्तिनुत्” ॥ इति सूत्रस्थाने सप्तविंशेऽध्याये चरकेणोक्तम् ॥)",
+   "vcp": "एर्वारु पु० आ + ईर--क्विप् एरं वारयति वृ--णिच् उण् । चिर्भट्याम् कर्कटीभेदे (काकुँड) “एर्वारुवीजं तोयेन-पिबेद्वा लवणीकृतम्” सुश्रु० । “कट्वेर्वारौ यथा पक्वे मधुरः सन्रसोऽपि न” या० स्वार्थे कन् तत्रैव ।"
+  }
+ },
+ {
+  "id": "apte:9586",
+  "headword": "एलक",
+  "forms": [
+   "एलक",
+   "एलकः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "‘ഏഡക’ ശബ്ദത്തിലെ ഡകാരത്തിന് ലകാരം വന്ന രൂപം (വാചസ്പത്യം); ‘ഇല്’ ധാതു + ണ്വുൽ എന്ന് ശബ്ദകല്പദ്രുമം.",
+  "senses": [
+   {
+    "meaning_ml": "ആൺചെമ്മരിയാട്, മുട്ടനാട്; ‘ഏഡക’ നോക്കുക.",
+    "equivalents_ml": [
+     "ആട്ടുകൊറ്റൻ",
+     "മുട്ടാട്",
+     "മേഷം"
+    ],
+    "domain": "animal",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വൈജയന്തി ഈ ശബ്ദത്തെ നാരകത്തിന്റെ (നാരംഗം) പര്യായമായും ചേർക്കുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.3.36",
+    "artha": "नारङ्ग",
+    "linga": "P",
+    "synonyms": [
+     "नागरङ्ग",
+     "नारङ्ग",
+     "नार्यङ्ग",
+     "तक्रवासन",
+     "त्वग्गन्ध",
+     "एलक",
+     "योगिन्",
+     "मुचुलिन्द",
+     "निम्नक"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏലകം",
+   "stv": [
+    "ആട്ടുകൊറ്റൻ",
+    "മുട്ടാട്"
+   ],
+   "datuk": [
+    "മുട്ടാട്"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एलकः A ram; see एडक. ",
+   "mw": "एलक = एडक, q.v., L.",
+   "skd": "एलकः, त्रि, (एलति विग्रहादिस्थले आत्मानं क्षिप-तीति इल् + ण्वुल् ।) मेषः । इति राजनिर्घण्टः ॥",
+   "vcp": "एलक पुंस्त्री एडक + डस्य लः । मेषे स्त्रियां अजा० टाप् क्षिपा० नातैत्त्वम् डलयोरेकत्रस्मरणात् ।"
+  }
+ },
+ {
+  "id": "apte:9590",
+  "headword": "एला",
+  "forms": [
+   "एला"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഇല്’ ധാതുവിനോട് ‘അച്’ പ്രത്യയവും സ്ത്രീപ്രത്യയമായ ‘ടാപ്’ ഉം (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "ഏലച്ചെടി.",
+    "equivalents_ml": [
+     "ഏലം",
+     "ഏലച്ചെടി",
+     "ഏലത്തൈ"
+    ],
+    "domain": "plant",
+    "citations": [
+     {
+      "sa": "एलानां फलरेणवः",
+      "ref": "R. 4. 47",
+      "ml": "ഏലങ്ങളുടെ കായ്കളിലെ പൊടി."
+     }
+    ],
+    "unattested_ml": [
+     "ഏലച്ചെടി",
+     "ഏലത്തൈ"
+    ]
+   },
+   {
+    "meaning_ml": "ഏലക്കായ്, ഏലത്തരി (ചെടിയുടെ വിത്ത്).",
+    "equivalents_ml": [
+     "ഏലക്കായ്",
+     "ഏലത്തരി",
+     "ഏലം"
+    ],
+    "domain": "food-drink",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एलापर्णी",
+    "meaning_ml": "മൈമോസ ഒക്ടാൻഡ്ര എന്ന ചെടി"
+   }
+  ],
+  "note_ml": "മോണിയർ-വില്യംസ് പതിനഞ്ചക്ഷരം വീതമുള്ള നാലു പാദങ്ങളുള്ള ഒരു വൃത്തം, ഒരു നദി, വിനോദം എന്നീ അർത്ഥങ്ങളും നൽകുന്നു. മലയാളത്തിലെ ‘ഏല’ (വയൽ, പണിപ്പാട്ട്) വേറെ ദ്രാവിഡശബ്ദമാണ്.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.4.125",
+    "artha": "एला",
+    "linga": "S",
+    "synonyms": [
+     "पृथ्वीका",
+     "चन्द्रबाला",
+     "एला",
+     "निष्कुटी",
+     "बहुला"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.3.103",
+    "artha": "वार्ताकी",
+    "linga": "S",
+    "synonyms": [
+     "गोपवातिङ्गन",
+     "एला",
+     "परुका",
+     "जलजम्बुका",
+     "हस्तिवातिङ्गन",
+     "इभ्या",
+     "विशाला",
+     "दद्रुनाशिनी"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.8.87",
+    "artha": "एला",
+    "linga": "S",
+    "synonyms": [
+     "निष्कुटी",
+     "चन्द्रबाला",
+     "एला",
+     "पृथ्वीका",
+     "त्रिदिवा",
+     "सूक्ष्मा",
+     "त्रिपुटा",
+     "कुन्ति",
+     "त्रुटि",
+     "तुत्थोपकुञ्चिका"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏലാ",
+   "stv": [
+    "ഏലത്തൈ, ഏലത്തരി",
+    "തടിയും മറ്റും പിടിക്കുമ്പോൾ പാടുന്ന പാട്ട്"
+   ],
+   "datuk": [
+    "പുരയിടം, പറമ്പ്",
+    "പാടശേഖരം, വയൽ",
+    "നിഷേധരൂപം, ഏലുകയില്ല.",
+    "ഒരു വൃത്തം"
+   ],
+   "gundert": [
+    "ഏലാ ēlā 5. (= എടാ?) Cry to encourage one another in hard work."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एला 1 Cardamom plant; एलानां फलरेणवः R. 4. 47, 6. 64. --2 Cardamoms (the seed of the plant). --Comp. --पर्णी the plant Mimosa Octandra. ",
+   "mw": "1. एला f. any species of Cardamom, Suśr.; Kathās. ‖ N. of a metre (consisting of four lines of fifteen syllables each) ‖ N. of a river, Hariv. ‖ (v.l. अर्ला.) ‖ 2. एला f. sport, pastime, merriness g. कण्ड्व्-आदि, Pāṇ. iii, 1, 27.",
+   "skd": "एला, स्त्री, (इल् + अच् + टाप् ।) फलवृक्षविशेषः । एलाचि इति भाषा । तत्पर्य्यायः । बहुलगन्धा २ ऐन्द्री ३ द्राविडी ४ कपोतपर्णी ५ बाला ६ बल-वती ७ हिमा ८ चन्द्रिका ९ सागरगामिनी १० गन्धालीगर्भः ११ एलीका १२ कायस्था १३ । इति राजनिर्घण्टः ॥ सा द्विविधा सूक्ष्मा । गुजराटी एलाचि इति भाषा । स्थूला च । वड एलाचि इति भाषा । आद्यायाः पर्य्यायः । उपकुञ्चिका १ तुत्था २ कोरङ्गी ३ त्रिपुटा ४ त्रुटिः ५ । इत्यमरः ॥ वयस्था ६ तीक्ष्णगन्धा ७ सूक्ष्मैला ८ त्रिपुटी ९ । इति रत्नमाला ॥ द्वितीयायाः पर्य्यायः । पृथ्वीका २ चन्द्रबाला ३ निष्कुटिः ४ बहुला ५ । इत्यमरः ॥ स्थूला ६ मालेया ७ ताडका-फलम् ८ । इति रत्नमाला ॥ एलाद्वयगुणाः । शीतलत्वम् । तिक्तत्वम् । उष्णत्वम् । सुगन्धित्वम् । पित्तरोगकफनाशित्वम् । हृद्रोगकारित्वम् । मला-र्त्तिवान्तिपुंस्त्वघ्नत्वम् । स्थविरस्य गुणाढ्यत्वञ्च । इति राजनिर्घण्टः ॥ अपिच । शूलकोष्ठबद्ध-तृष्णाच्छर्द्दिवायुनाशित्वम् । इति राजवल्लभः ॥ सूक्ष्मैलाविशेषगुणाः । कफश्वासकासार्शोमूत्र-कृच्छ्रनाशित्वम् । इति राजनिर्घण्टः ॥ (“एला स्थूला च बहुला पृथ्वीका त्रिपुटापि च” । इति भावप्रकाशस्य पूर्व्वखण्डे प्रथमे भागे ॥)",
+   "vcp": "इ(ए)ला कण्ड्वा० यक् प० अक० सेट् । इ(ए)लायति । ‖ एला स्त्री इल--अच् । १ स्वनामख्यातलतायाम् । (एलाची) तद्भेदगुणादि भावप्र० उक्तम् । “एला स्थूला च बहुला पृथ्वीका त्रिपुटापि च । भद्रैला वृहदेला च चन्द्रबाला च निष्कुटी । स्थूलैला कटुका पाके रसे वानाहकृल्लघुः । रूक्षोष्णा श्लेष्मपित्तास्रकफश्वासतृषापहा । हृल्लासविषवस्त्यास्य शिरोरुग्वमिकासनुत् । सूक्ष्मैला कुञ्चिका तुच्छा को रङ्गी द्राविडी गुटिः । एला सूक्ष्मा कफश्वासकासार्शो मूत्रकृच्छ्रहृत् । रसे तु कटुका शीता लघ्वी वातहरी मता” “एलालतालिङ्गितचन्दनासु” रघुः । तस्याः फलम् अण् तस्य लुप् लुपि प्रकृतिलिङ्गत्वेन तत्फलेऽपि स्त्री । “ससञ्जुरश्वक्षुण्णानामेलानामुत्पतिष्णवः” रघुः । “सजना नयौ शरदशयतिरियमेला” वृ० र० उक्ते २ पञ्चदशा-क्षरपादके छन्दोभेदे । ‖ एला विलासे कण्ड्वा० प० अक० सेट् । एलायति ऐलायीत् । एलायां बभूव आस चकार ।"
+  }
+ },
+ {
+  "id": "apte:9594",
+  "headword": "एव",
+  "forms": [
+   "एव"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; (ഏവഃ) പുല്ലിംഗം",
+  "etymology_ml": "‘ഇ’ (ഗമിക്കുക) ധാതുവിൽനിന്ന് ഉണാദിപ്രത്യയം ചേർന്നത് (ഉണാദി 1.150 എന്ന് ആപ്തേ).",
+  "senses": [
+   {
+    "meaning_ml": "(വൈദികം) പോകുന്ന, ചലിക്കുന്ന.",
+    "equivalents_ml": [
+     "പോകുന്ന",
+     "ഗമിക്കുന്ന",
+     "ചലിക്കുന്ന"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "വേഗമുള്ള, ശീഘ്രഗതിയായ.",
+    "equivalents_ml": [
+     "വേഗമുള്ള",
+     "ശീഘ്രമായ"
+    ],
+    "domain": "quality",
+    "citations": [
+     {
+      "sa": "ये च एवा मरुतः",
+      "ref": "Uṇ. 1. 150",
+      "ml": "വേഗവാന്മാരായ മരുത്തുക്കൾ ആരോ അവരും."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(ഏവഃ) ഗതി, വഴി; അല്ലെങ്കിൽ ഓട്ടക്കുതിര, വേഗമുള്ള കുതിര. ബഹുവചനത്തിൽ നടപടിക്രമം, ആചാരം, ശീലം; സായണന്റെ അഭിപ്രായത്തിൽ ആഗ്രഹം അല്ലെങ്കിൽ സ്തോത്രം.",
+    "equivalents_ml": [
+     "ഗതി",
+     "വഴി",
+     "കുതിര",
+     "ആചാരം",
+     "ശീലം"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "स्वेभिरेवैश्चरतः",
+      "ref": "Rv. 1. 62. 8",
+      "ml": "സ്വന്തം ഗതികളാൽ (വഴികളിലൂടെ) സഞ്ചരിക്കുന്നവർ."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एवया",
+    "meaning_ml": "(വിശേഷണം) സംരക്ഷണം നൽകുന്ന; അല്ലെങ്കിൽ വഴികളിലൂടെ ഗമിക്കുന്ന"
+   },
+   {
+    "sa": "एवयावन्",
+    "meaning_ml": "(വിശേഷണം) കുതിരകളോടുകൂടി ഗമിക്കുന്ന, ആഗ്രഹങ്ങൾ നൽകുന്ന, വേഗത്തിൽ പോകുന്ന; (പുല്ലിംഗം) വിഷ്ണുവിന്റെ ഒരു പേര്"
+   }
+  ],
+  "note_ml": "ഈ യൂണിറ്റിലെ മോണിയർ-വില്യംസ്, ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം ഉദ്ധരണികൾ ‘ഏവ’ എന്ന അവ്യയത്തെക്കുറിച്ചുള്ളതാണ്; മലയാളത്തിലെ ‘ഏവ’ (സർവ്വനാമരൂപം) ഇതുമായി ബന്ധമില്ലാത്തതാണ്.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.4.15",
+    "artha": "निश्चयार्थः",
+    "linga": "A",
+    "synonyms": [
+     "एवम्",
+     "तु",
+     "पुनर्",
+     "वा",
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "साम्य",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "अवधारण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "पादपूरण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏവ",
+   "stv": [
+    "തന്നെ",
+    "ഇത്രയും ‘ഏ’ എന്ന സർവനാമങ്ങളുടെ ബഹുവചനങ്ങൾ ആകുന്നു; നപുംസകത്തിൽ പ്രയോഗം"
+   ],
+   "datuk": [
+    "എല്ലാത്തരത്തിലുള്ളതും, എത്ര പ്രയാസപ്പെട്ടതും എന്ന അർത്ഥത്തിലും പ്രയോഗം. ഉദാ: ഏതു വഴിക്കും, ഏതുകൊണ്ടും, ഏത് ആളും, ഏതും. (പ്ര.) ഏത് അവൻ = ആര് (അനാദരസൂചകം), ഏത് ആൾ (ആര്), ഏത് ഇടം (എവിടെ)",
+    "പലതുള്ളതിൽ ഇന്നതെന്നു അറിയാൻ വേണ്ടിയുള്ള ചോദ്യശബ്ദം",
+    "വ്യപേക്ഷകസർവനാമമായും പ്രയോഗം. ഏത് എന്നതിൻറെ ബഹുവചനം. (സംസ്കൃതശൈലിയുടെ അനുകരണം) ഉദാ: ഏതോ അത്",
+    "തന്നെ, മാത്രം"
+   ],
+   "gundert": [
+    "ഏവ ēva S. Thus; indeed. ഏവം thus (po.) = എന്നു."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "1 एव a. Ved. 1 Going, moving. --2 Speedy, quick, एवोगंता; ये च एवा मरुतः Uṇ. 1. 150. --वः A course, way; or a courser, a fleet horse; स्वेभिरेवैश्चरतः Rv. 1. 62. 8; (pl.) mode of proceeding, custom, habit; or, according to Sāy., a desire or hymn. --Comp. --या a. granting protection; or going in ways or courses. --यावन् a. going with horses or granting desires, going quickly. (--m.) N. of Viṣṇu. ",
+   "mw": "1. एव॑ ind. (in the Saṃhitā also एवा॑) (√ इ, Uṇ. i, 152; fr. pronom. base ए, BRD., probably connected with 2. ए॑व), so, just so, exactly so (in the sense of the later एवम्), RV.; AV. ‖ indeed, truly, really (often at the beginning of a verse in conjunction with other particles, as इद्, हि), RV. ‖ (in its most frequent use of strengthening the idea expressed by any word, एव must be variously rendered by such adverbs as) just, exactly, very, same, only, even, alone, merely, immediately on, still, already, &c. (e.g. त्वम् एव यन्ता नान्यो ऽस्ति पृथिव्याम्, thou alone art a charioteer, no other is on earth, i.e. thou art the best charioteer, MBh. iii, 2825; तावतीम् एव रात्रिम्, just so long as a night; एवम् एव or तथैव, exactly so, in this manner only; in the same manner as above; तेनैव मन्त्रेण, with the same Mantra as above; अपः स्पृष्ट्वैव, by merely touching water; तान् एव, these very persons; न चिराद् एव, in no long time at all; जप्येनैव, by sole repetition; अभुक्त्वैव, even without having eaten; इति वदन्न् एव, at the very moment of saying so; स जीवन्न् एव, he while still living, &c.), RV. &c., MBh. &c. ‖ (sometimes, esp. in connection with other adverbs, एव is a mere expletive without any exact meaning and not translatable e.g. त्व् एव, चैव, एव च, &c.; according to native authorities एव implies emphasis, affirmation, detraction, diminution, command, restrainment); ‖ एव [cf. Zd. aeva; Goth. aiv; Old Germ. eo, io; Mod. Germ. je.] ‖ 2. ए॑व mfn. (√ इ), going, moving, speedy, quic …[truncated]",
+   "skd": "एव, व्य, (अयनमिति । इण् + “इणशीभ्यां वन्” । १ । ५२ । उणादिः वन् ।) अवधारणम् । यथा । त्वमेव जानासि । तत्पर्य्यायः । एवम् २ तु ३ पुनः ४ वा ५ । इत्यमरः ॥ व ६ च ७ । इति सुभूतिः ॥ सादृश्यम् । इति भरतः । नियोगः । वाक्यपूरणम् । चारनियोगः । विनिग्रहः । इति मेदिनी ॥ (अनि-योगः । यथा “अद्येव” इति मुग्धबोधव्याकरणम् । एवकारस्त्रिविधः । विशेष्यसङ्गतः विशेषेण-सङ्गतः क्रियासङ्गतश्चेति । तत्र विशेष्यसङ्ग-तस्य एवकारस्य अन्ययोगव्यवच्छेदोऽर्थः । पार्थ-एव धनुर्द्ध्वर इत्यादौ विशेषणे धनुर्द्ध्वरे पार्था-न्ययोगव्यवच्छेदाबोधात् । धनुर्द्ध्वरपदस्य उत्कृष्ट-धनुर्द्ध्वरे लाक्षणिकत्वात् तथैव तात्पर्य्यात् । पार्थान्ययोगस्तादात्म्यम् । विशेषणसङ्गतस्य एव-कारस्य अयोगव्यवच्छेदोऽर्थः । शङ्खः पाण्डुर-एव इत्यादौ विशेष्ये शङ्खे पाण्डुरत्वायोग-व्यवच्छेदबोधात् । क्रियासङ्गतस्य एवकारस्य चात्यन्तायोगव्यवच्छेदोऽर्थः । सम्भवाभिप्रायके नीलं सरोजं भवत्येव इत्यादौ अन्वयितावच्छेदक-सरोजत्वसामानाधिकरण्येन सरोजनीलभवन-कर्त्तृत्वात्यन्तायोगव्यवच्छेदबोधादिति सम्प्रदायः ॥) गमनकर्त्तरि त्रि । इति सिद्धान्तकौमुदी (यथा ऋग्वेदे ६ । ५१ । २ । “ऋजुमर्तेषु वृजिन च पश्यन्नभिचष्टे सूरो अर्य एवान्” ॥ अश्वे पुं, यथा, ऋग्वेदे । १ । १५८ । ३ । “उप वामवः शरणम् गमेयं शूरो नाज्म पतयद्भिरेवः” ॥ “एवैरश्वैः” इति भाष्यम् । गमने क्ली । यथा, ऋग्वेदे १ । १२९ । ३ । “एवेन सद्यः पर्य्येति पार्थिवम्” । “एवेन गमनेन” । इति । भाष्यम् ॥) ‖ एवं, व्य, साम्यम् । सादृश्यम् । यथा । अग्निरेवं विप्रः । अग्निरिवेत्यर्थः । तत्पर्य्यायः । वत् २ वा ३ यथा ४ तथा ५ इव ६ । वत्स्थाने व इति केचित् पठन्ति । अयं प्रकारः । (यथा, कुमारे । ६ । ८४ । “एवंवादिनि देवर्षौ पार्श्वे पितुर …[truncated]",
+   "vcp": "एव अव्य० इण्--वन् । १ सादृश्ये, २ अनियोगे, ३ वाक्यभूषणे, ४ चारनियोगे, ५ विनिग्रहे, ६ परिभवे ७ ईषदर्थे च । विशेष्यसङ्गतः ८ अन्ययोगव्यवच्छेदे । यथा पार्थ एव धनुर्द्ध्वरः इत्यादौ पार्थान्यपदार्थे प्रशस्तधनुर्द्धरत्वम् व्यवच्छिद्यते । विशेषणसङ्गतः ९ अयोगव्यवच्छेदे यथा शङ्खः पाण्डर एवेत्यादौ शङ्खे पाण्डरत्वायोगो व्यवच्छि-द्यते । क्रियासङ्गतः १० अत्यन्तायोगव्यवच्छेदे यथा नीलं सरोजं भवत्येवेत्थादौ सरोजे नीलत्वात्यन्तायोगो व्यव-च्छिद्यते । ११ गन्तरि त्रि० । “एवेत्यवधारणानियोगौ-पम्यनियोगेषु” इत्युक्त्वा गणरत्ने यथाक्रममुदा-हृतम् । “अहमेब ददामि । अद्येव । इहैव । श्रीस्तएव-मेऽस्तु । अद्यैव गच्छ । अत्रानियोगोऽनवधारणम् । “एवे चानियोगे” वार्त्ति० । तत्र क्वेव भोक्ष्यसे” इत्यत्र पररूपैकादेशः । एतद्योगे च “न च वाहाहैवयुक्ते” पा० न वस्नसाद्यादेशः । “ब्राह्मणस्यैव कर्म्मैतदुपदिष्ट मनो-षिभिः” । “स जीवन्नेव शूद्रत्वमाशु गच्छति सान्वय” मनुः । १२ एवमित्यर्थे च । “एवा न इन्द्रोतिभिः” ऋ० ४, ३३, ७, एवा एवम् भा० । अत्र वेदे “एवा नु दूर्वे प्रतनु” इत्यादि वत् दीर्घः । तत्र गन्तरि “एवा न देव्या-दितिरनर्वा” तैत्ति० ३, १, १, ५, “एवा गमनशीला” भा० । शीघ्रगन्तृत्वात् १३ अश्वे पु० । “शूरोनाम पत-यद्भिरेवैः” ऋ० १, १५८, २, “एवैरश्वैः” भा० । करणे भावे वा वन् । १४ गमनसाधने १५ गमने च । “एवेन सद्यः पर्य्येति पार्थिवम्” ऋ० …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9595",
+  "headword": "एव",
+  "forms": [
+   "एव"
+  ],
+  "pos": "indeclinable",
+  "linga": "",
+  "etymology_ml": "‘ഇണ്’ ധാതുവിനോട് ‘വൻ’ പ്രത്യയം (ഉണാദി; ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ഒരു പദം പ്രകടിപ്പിക്കുന്ന ആശയത്തെ ബലപ്പെടുത്താനും ഊന്നിപ്പറയാനും ഉപയോഗിക്കുന്ന നിപാതം: (1) തന്നെ, കൃത്യമായി, അതേപടി; ഉദാ: ‘ഏവമേവ’ = അങ്ങനെതന്നെ.",
+    "equivalents_ml": [
+     "തന്നെ",
+     "അതേപടി"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(2) അതേ, അതുതന്നെയായ (അഭിന്നത).",
+    "equivalents_ml": [
+     "അതേ",
+     "അതുതന്നെ"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "अर्थोष्मणा विरहितः पुरुषः स एव",
+      "ref": "Bh. 2. 40",
+      "ml": "ധനത്തിന്റെ ചൂട് ഇല്ലാതായ ആ പുരുഷൻ അതേ ആൾ തന്നെ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(3) മാത്രം, മാത്രമേ (മറ്റുള്ളതിനെ ഒഴിവാക്കുന്ന അർത്ഥം); ഉദാ: ‘സ ഏവ വീരഃ’ = അവൻ മാത്രമാണ് വീരൻ.",
+    "equivalents_ml": [
+     "മാത്രം",
+     "തന്നെ"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "सा तथ्यमेवाभिहिता भवेन",
+      "ref": "Ku. 3. 63",
+      "ml": "ശിവൻ അവളോടു പറഞ്ഞത് സത്യം മാത്രമാണ്."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(4) ഇതിനകം തന്നെ, കഴിഞ്ഞുതന്നെ.",
+    "equivalents_ml": [
+     "ഇതിനകം",
+     "നേരത്തേതന്നെ"
+    ],
+    "domain": "cosmos-time",
+    "citations": [
+     {
+      "sa": "गत एव नते निवर्तते",
+      "ref": "Ku. 4. 30",
+      "ml": "നിന്റെ ആ പ്രിയൻ പോയിക്കഴിഞ്ഞു തന്നെ; ഇനി മടങ്ങിവരുന്നില്ല."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(5) ഉടൻതന്നെ, ...യപ്പോഴേക്കും (മുഖ്യമായും കൃദന്തങ്ങളോടു ചേർന്ന്); ഉദാ: ‘ഇതി ചിന്തയന്നേവ’ = ഇങ്ങനെ ചിന്തിച്ചുകൊണ്ടിരിക്കെത്തന്നെ.",
+    "equivalents_ml": [
+     "ഉടൻതന്നെ",
+     "അപ്പോഴേക്കും"
+    ],
+    "domain": "cosmos-time",
+    "citations": [
+     {
+      "sa": "उपस्थितेयं कल्याणी नाम्नि कीर्तित एव यत्",
+      "ref": "R. 1. 87",
+      "ml": "പേര് ഉച്ചരിച്ച ഉടൻതന്നെ ഈ മംഗളവതി അടുത്തെത്തിയിരിക്കുന്നുവല്ലോ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(6) കൂടി, അതുപോലെതന്നെ; ഉദാ: ‘തഥൈവ’ = അങ്ങനെതന്നെയും.",
+    "equivalents_ml": [
+     "കൂടി",
+     "അതുപോലെ",
+     "ഉം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(7) പോലെ (സാദൃശ്യം കാണിക്കാൻ).",
+    "equivalents_ml": [
+     "പോലെ",
+     "കണക്കെ"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "श्रीस्त एव मेस्तु",
+      "ref": "G. M.",
+      "ml": "നിന്റേതുപോലുള്ള ഐശ്വര്യം എനിക്കും ഉണ്ടാകട്ടെ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(8) പൊതുവെ ഒരു പ്രസ്താവനയ്ക്ക് ഉറപ്പു നൽകാൻ; തീർച്ചയായും.",
+    "equivalents_ml": [
+     "തീർച്ചയായും",
+     "നിശ്ചയമായും",
+     "തന്നെ"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "भवितव्यमेव तेन",
+      "ref": "U. 4.",
+      "ml": "അത് സംഭവിക്കുക തന്നെ ചെയ്യും."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(9) നിന്ദ, താഴ്ത്തിപ്പറയൽ എന്ന അർത്ഥവും ഇതിനുണ്ടെന്നു പറയപ്പെടുന്നു.",
+    "equivalents_ml": [
+     "നിന്ദ",
+     "അവഹേളനം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(10) അല്പത്വം, കുറവ്.",
+    "equivalents_ml": [
+     "അല്പത്വം",
+     "ഈഷദർത്ഥം"
+    ],
+    "domain": "grammar",
+    "citations": [],
+    "unattested_ml": [
+     "ഈഷദർത്ഥം"
+    ]
+   },
+   {
+    "meaning_ml": "(11) ആജ്ഞ, നിയോഗം.",
+    "equivalents_ml": [
+     "ആജ്ഞ",
+     "നിയോഗം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(12) നിയന്ത്രണം, അടക്കൽ.",
+    "equivalents_ml": [
+     "നിയന്ത്രണം",
+     "വിനിഗ്രഹം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(13) വെറും വാക്യപൂരണമായും പ്രയോഗിക്കുന്നു. (വേദങ്ങളിൽ ഈ നിപാതം ‘അങ്ങനെ, അങ്ങനെതന്നെ, പോലെ, തീർച്ചയായും, സത്യമായും’ എന്നീ അർത്ഥങ്ങളിൽ പ്രയോഗിക്കുന്നു.)",
+    "equivalents_ml": [
+     "വാക്യപൂരണം",
+     "പാദപൂരണം"
+    ],
+    "domain": "grammar",
+    "citations": [],
+    "unattested_ml": [
+     "വാക്യപൂരണം"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം നവ്യന്യായരീതിയിൽ അന്യയോഗവ്യവച്ഛേദം (‘പാർത്ഥ ഏവ ധനുർധരഃ’), അയോഗവ്യവച്ഛേദം, അത്യന്തായോഗവ്യവച്ഛേദം എന്നിങ്ങനെ ഏവകാരത്തിന്റെ അർത്ഥഭേദങ്ങൾ വിവരിക്കുന്നു. അമരകോശം ഇതിനെ നിശ്ചയാർത്ഥത്തിൽ (അവധാരണം) ചേർക്കുന്നു. മലയാളത്തിലെ ‘ഏവ’ (സർവ്വനാമരൂപം) വേറെ ശബ്ദമാണ്.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.4.15",
+    "artha": "निश्चयार्थः",
+    "linga": "A",
+    "synonyms": [
+     "एवम्",
+     "तु",
+     "पुनर्",
+     "वा",
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "साम्य",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "अवधारण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "पादपूरण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏവ",
+   "stv": [
+    "തന്നെ",
+    "ഇത്രയും ‘ഏ’ എന്ന സർവനാമങ്ങളുടെ ബഹുവചനങ്ങൾ ആകുന്നു; നപുംസകത്തിൽ പ്രയോഗം"
+   ],
+   "datuk": [
+    "എല്ലാത്തരത്തിലുള്ളതും, എത്ര പ്രയാസപ്പെട്ടതും എന്ന അർത്ഥത്തിലും പ്രയോഗം. ഉദാ: ഏതു വഴിക്കും, ഏതുകൊണ്ടും, ഏത് ആളും, ഏതും. (പ്ര.) ഏത് അവൻ = ആര് (അനാദരസൂചകം), ഏത് ആൾ (ആര്), ഏത് ഇടം (എവിടെ)",
+    "പലതുള്ളതിൽ ഇന്നതെന്നു അറിയാൻ വേണ്ടിയുള്ള ചോദ്യശബ്ദം",
+    "വ്യപേക്ഷകസർവനാമമായും പ്രയോഗം. ഏത് എന്നതിൻറെ ബഹുവചനം. (സംസ്കൃതശൈലിയുടെ അനുകരണം) ഉദാ: ഏതോ അത്",
+    "തന്നെ, മാത്രം"
+   ],
+   "gundert": [
+    "ഏവ ēva S. Thus; indeed. ഏവം thus (po.) = എന്നു."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "2 एव ind. This particle is most frequently used to strengthen and emphasize the idea expressed by a word:-- (1) Just, quite, exactly; एवमेव quite so, just so; (2) same, very, identical; अर्थोष्मणा विरहितः पुरुषः स एव Bh. 2. 40 that very man; (3) only, alone, merely, (implying exclusion); सा तथ्यमेवाभिहिता भवेन Ku. 3. 63 only the truth, nothing but the truth; so नाम्नैव, स एव वीरः he alone (and not others); (4) already; गत एव नते निवर्तते Ku. 4. 30; (5) scarcely, the moment, as soon as; chiefly with participles; उपस्थितेयं कल्याणी नाम्नि कीर्तित एव यत् R. 1. 87 as soon as the name was uttered; इति चिन्तयन्नेव while just thinking &c.; (6) also, likewise; तथैव so also; (7) like, as (showing similarity); श्रीस्त एव मेस्तु G. M. (= तव इव); and (8) generally to emphasize a statement; भवितव्यमेव तेन U. 4. it will (surely) take place. It is also said to imply the senses of (9) detraction; (10) diminution; (11) command; (12) restraint; or (13) used merely as an expletive. (This particle is used in the Vedas in the senses of so, just so, like, indeed, truly, really). ",
+   "mw": "1. एव॑ ind. (in the Saṃhitā also एवा॑) (√ इ, Uṇ. i, 152; fr. pronom. base ए, BRD., probably connected with 2. ए॑व), so, just so, exactly so (in the sense of the later एवम्), RV.; AV. ‖ indeed, truly, really (often at the beginning of a verse in conjunction with other particles, as इद्, हि), RV. ‖ (in its most frequent use of strengthening the idea expressed by any word, एव must be variously rendered by such adverbs as) just, exactly, very, same, only, even, alone, merely, immediately on, still, already, &c. (e.g. त्वम् एव यन्ता नान्यो ऽस्ति पृथिव्याम्, thou alone art a charioteer, no other is on earth, i.e. thou art the best charioteer, MBh. iii, 2825; तावतीम् एव रात्रिम्, just so long as a night; एवम् एव or तथैव, exactly so, in this manner only; in the same manner as above; तेनैव मन्त्रेण, with the same Mantra as above; अपः स्पृष्ट्वैव, by merely touching water; तान् एव, these very persons; न चिराद् एव, in no long time at all; जप्येनैव, by sole repetition; अभुक्त्वैव, even without having eaten; इति वदन्न् एव, at the very moment of saying so; स जीवन्न् एव, he while still living, &c.), RV. &c., MBh. &c. ‖ (sometimes, esp. in connection with other adverbs, एव is a mere expletive without any exact meaning and not translatable e.g. त्व् एव, चैव, एव च, &c.; according to native authorities एव implies emphasis, affirmation, detraction, diminution, command, restrainment); ‖ एव [cf. Zd. aeva; Goth. aiv; Old Germ. eo, io; Mod. Germ. je.] ‖ 2. ए॑व mfn. (√ इ), going, moving, speedy, quic …[truncated]",
+   "skd": "एव, व्य, (अयनमिति । इण् + “इणशीभ्यां वन्” । १ । ५२ । उणादिः वन् ।) अवधारणम् । यथा । त्वमेव जानासि । तत्पर्य्यायः । एवम् २ तु ३ पुनः ४ वा ५ । इत्यमरः ॥ व ६ च ७ । इति सुभूतिः ॥ सादृश्यम् । इति भरतः । नियोगः । वाक्यपूरणम् । चारनियोगः । विनिग्रहः । इति मेदिनी ॥ (अनि-योगः । यथा “अद्येव” इति मुग्धबोधव्याकरणम् । एवकारस्त्रिविधः । विशेष्यसङ्गतः विशेषेण-सङ्गतः क्रियासङ्गतश्चेति । तत्र विशेष्यसङ्ग-तस्य एवकारस्य अन्ययोगव्यवच्छेदोऽर्थः । पार्थ-एव धनुर्द्ध्वर इत्यादौ विशेषणे धनुर्द्ध्वरे पार्था-न्ययोगव्यवच्छेदाबोधात् । धनुर्द्ध्वरपदस्य उत्कृष्ट-धनुर्द्ध्वरे लाक्षणिकत्वात् तथैव तात्पर्य्यात् । पार्थान्ययोगस्तादात्म्यम् । विशेषणसङ्गतस्य एव-कारस्य अयोगव्यवच्छेदोऽर्थः । शङ्खः पाण्डुर-एव इत्यादौ विशेष्ये शङ्खे पाण्डुरत्वायोग-व्यवच्छेदबोधात् । क्रियासङ्गतस्य एवकारस्य चात्यन्तायोगव्यवच्छेदोऽर्थः । सम्भवाभिप्रायके नीलं सरोजं भवत्येव इत्यादौ अन्वयितावच्छेदक-सरोजत्वसामानाधिकरण्येन सरोजनीलभवन-कर्त्तृत्वात्यन्तायोगव्यवच्छेदबोधादिति सम्प्रदायः ॥) गमनकर्त्तरि त्रि । इति सिद्धान्तकौमुदी (यथा ऋग्वेदे ६ । ५१ । २ । “ऋजुमर्तेषु वृजिन च पश्यन्नभिचष्टे सूरो अर्य एवान्” ॥ अश्वे पुं, यथा, ऋग्वेदे । १ । १५८ । ३ । “उप वामवः शरणम् गमेयं शूरो नाज्म पतयद्भिरेवः” ॥ “एवैरश्वैः” इति भाष्यम् । गमने क्ली । यथा, ऋग्वेदे १ । १२९ । ३ । “एवेन सद्यः पर्य्येति पार्थिवम्” । “एवेन गमनेन” । इति । भाष्यम् ॥) ‖ एवं, व्य, साम्यम् । सादृश्यम् । यथा । अग्निरेवं विप्रः । अग्निरिवेत्यर्थः । तत्पर्य्यायः । वत् २ वा ३ यथा ४ तथा ५ इव ६ । वत्स्थाने व इति केचित् पठन्ति । अयं प्रकारः । (यथा, कुमारे । ६ । ८४ । “एवंवादिनि देवर्षौ पार्श्वे पितुर …[truncated]",
+   "vcp": "एव अव्य० इण्--वन् । १ सादृश्ये, २ अनियोगे, ३ वाक्यभूषणे, ४ चारनियोगे, ५ विनिग्रहे, ६ परिभवे ७ ईषदर्थे च । विशेष्यसङ्गतः ८ अन्ययोगव्यवच्छेदे । यथा पार्थ एव धनुर्द्ध्वरः इत्यादौ पार्थान्यपदार्थे प्रशस्तधनुर्द्धरत्वम् व्यवच्छिद्यते । विशेषणसङ्गतः ९ अयोगव्यवच्छेदे यथा शङ्खः पाण्डर एवेत्यादौ शङ्खे पाण्डरत्वायोगो व्यवच्छि-द्यते । क्रियासङ्गतः १० अत्यन्तायोगव्यवच्छेदे यथा नीलं सरोजं भवत्येवेत्थादौ सरोजे नीलत्वात्यन्तायोगो व्यव-च्छिद्यते । ११ गन्तरि त्रि० । “एवेत्यवधारणानियोगौ-पम्यनियोगेषु” इत्युक्त्वा गणरत्ने यथाक्रममुदा-हृतम् । “अहमेब ददामि । अद्येव । इहैव । श्रीस्तएव-मेऽस्तु । अद्यैव गच्छ । अत्रानियोगोऽनवधारणम् । “एवे चानियोगे” वार्त्ति० । तत्र क्वेव भोक्ष्यसे” इत्यत्र पररूपैकादेशः । एतद्योगे च “न च वाहाहैवयुक्ते” पा० न वस्नसाद्यादेशः । “ब्राह्मणस्यैव कर्म्मैतदुपदिष्ट मनो-षिभिः” । “स जीवन्नेव शूद्रत्वमाशु गच्छति सान्वय” मनुः । १२ एवमित्यर्थे च । “एवा न इन्द्रोतिभिः” ऋ० ४, ३३, ७, एवा एवम् भा० । अत्र वेदे “एवा नु दूर्वे प्रतनु” इत्यादि वत् दीर्घः । तत्र गन्तरि “एवा न देव्या-दितिरनर्वा” तैत्ति० ३, १, १, ५, “एवा गमनशीला” भा० । शीघ्रगन्तृत्वात् १३ अश्वे पु० । “शूरोनाम पत-यद्भिरेवैः” ऋ० १, १५८, २, “एवैरश्वैः” भा० । करणे भावे वा वन् । १४ गमनसाधने १५ गमने च । “एवेन सद्यः पर्य्येति पार्थिवम्” ऋ० …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9596",
+  "headword": "एव",
+  "forms": [
+   "एव",
+   "एवं"
+  ],
+  "pos": "indeclinable",
+  "linga": "",
+  "etymology_ml": "‘ഇണ്’ ധാതുവിൽനിന്നുള്ള ‘ഏവ’ ശബ്ദവുമായി ബന്ധപ്പെട്ട അവ്യയം; വേദങ്ങളിൽ ‘ഏവം’ വളരെ വിരളം, പകരം ‘ഏവ’ ആണ് പ്രയോഗം.",
+  "senses": [
+   {
+    "meaning_ml": "ഇങ്ങനെ, ഇപ്രകാരം, ഈ വിധത്തിൽ (മുൻപു പറഞ്ഞതിനെയും തുടർന്നു പറയുന്നതിനെയും സൂചിപ്പിക്കും). ‘ഏവമസ്തു’ = അങ്ങനെയാകട്ടെ; ‘യദ്യേവം’ = അങ്ങനെയെങ്കിൽ; ‘കിമേവം’ = എന്തിനിങ്ങനെ; ‘മാ മൈവം’ = അയ്യോ, അങ്ങനെയരുത്. ചിലപ്പോൾ വിശേഷണത്തിന്റെ ശക്തിയുമുണ്ട്: ‘ഏവം വചനം’ = ഇത്തരം വാക്ക്.",
+    "equivalents_ml": [
+     "ഇങ്ങനെ",
+     "ഇപ്രകാരം",
+     "അങ്ങനെ",
+     "ഏവം"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "अस्त्येवं",
+      "ref": "Pt. 1",
+      "ml": "അത് അങ്ങനെതന്നെയാണ്."
+     },
+     {
+      "sa": "एवंवादिनि देवर्षौ",
+      "ref": "Ku. 6. 84",
+      "ml": "ദേവർഷി ഇങ്ങനെ പറഞ്ഞുകൊണ്ടിരിക്കെ."
+     },
+     {
+      "sa": "ब्रूया एवं",
+      "ref": "Me. 101",
+      "ml": "നീ ഇങ്ങനെ പറയണം."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "അതെ, അങ്ങനെതന്നെ (സമ്മതം സൂചിപ്പിക്കാൻ).",
+    "equivalents_ml": [
+     "അതെ",
+     "അങ്ങനെതന്നെ",
+     "ശരി"
+    ],
+    "domain": "grammar",
+    "citations": [
+     {
+      "sa": "सीताअहो जाने तस्मिन्नेव काले वर्ते । रामः-एवं",
+      "ref": "U. 1",
+      "ml": "സീത: അഹോ, ഞാൻ ആ കാലത്തുതന്നെ കഴിയുകയാണെന്നു തോന്നുന്നു. രാമൻ: അതെ, അങ്ങനെതന്നെ."
+     },
+     {
+      "sa": "एवं यदात्थ भगवन्",
+      "ref": "Ku. 2. 31",
+      "ml": "ഭഗവാനേ, അങ്ങ് അരുളിച്ചെയ്തത് അങ്ങനെതന്നെ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(3) സാദൃശ്യം എന്ന അർത്ഥവും ഇതിനുണ്ടെന്നു പറയപ്പെടുന്നു.",
+    "equivalents_ml": [
+     "പോലെ",
+     "സാദൃശ്യം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(4) അതേ രീതി, പ്രകാരസാമ്യം.",
+    "equivalents_ml": [
+     "അതേ വിധം",
+     "അതേ പ്രകാരം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(5) ഉറപ്പിച്ചുപറയൽ, നിശ്ചയം.",
+    "equivalents_ml": [
+     "നിശ്ചയം",
+     "അവധാരണം"
+    ],
+    "domain": "grammar",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(6) ആജ്ഞ; അല്ലെങ്കിൽ പലപ്പോഴും വെറും വാക്യപൂരണമായി പ്രയോഗിക്കുന്നു.",
+    "equivalents_ml": [
+     "ആജ്ഞ",
+     "വാക്യപൂരണം"
+    ],
+    "domain": "grammar",
+    "citations": [],
+    "unattested_ml": [
+     "വാക്യപൂരണം"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "एवमवस्थ",
+    "meaning_ml": "(വിശേഷണം) ഇങ്ങനെയുള്ള അവസ്ഥയിലായ, ഇപ്രകാരം സ്ഥിതിചെയ്യുന്ന"
+   },
+   {
+    "sa": "एवमादि",
+    "meaning_ml": "(വിശേഷണം) ഇത്തരം ഗുണങ്ങളോ തരമോ ഉള്ള, ഇതു മുതലായ"
+   },
+   {
+    "sa": "एवमाद्य",
+    "meaning_ml": "(വിശേഷണം) ഇതു മുതലായ, ഇത്തരത്തിലുള്ള"
+   },
+   {
+    "sa": "एवंकारम्",
+    "meaning_ml": "(അവ്യയം) ഈ വിധത്തിൽ"
+   },
+   {
+    "sa": "एवंकाल",
+    "meaning_ml": "(വിശേഷണം) ഇത്ര മാത്രകൾ (അക്ഷരകാലം) ഉള്ള"
+   },
+   {
+    "sa": "एवंक्रतु",
+    "meaning_ml": "(വിശേഷണം, വൈദികം) ഇപ്രകാരം മനസ്സുള്ള, ഇങ്ങനെ നിശ്ചയിച്ച"
+   },
+   {
+    "sa": "एवंगत",
+    "meaning_ml": "(വിശേഷണം) ഈ അവസ്ഥയിലായ; ‘ഏവം ഗതേ’ = ഈ സാഹചര്യത്തിൽ"
+   },
+   {
+    "sa": "एवंगुण",
+    "meaning_ml": "(വിശേഷണം) ഇത്തരം ഗുണങ്ങളുള്ള"
+   },
+   {
+    "sa": "एवंनामन्",
+    "meaning_ml": "(വിശേഷണം) ഈ പേരുള്ള, ഇങ്ങനെ വിളിക്കപ്പെടുന്ന"
+   },
+   {
+    "sa": "एवंप्रकार",
+    "meaning_ml": "(വിശേഷണം) ഈ തരത്തിലുള്ള"
+   },
+   {
+    "sa": "एवंप्राय",
+    "meaning_ml": "(വിശേഷണം) ഏതാണ്ട് ഈ തരത്തിലുള്ള"
+   },
+   {
+    "sa": "एवंभूत",
+    "meaning_ml": "(വിശേഷണം) ഇത്തരം ഗുണമോ സ്വഭാവമോ ഉള്ള, ഇങ്ങനെയുള്ള"
+   },
+   {
+    "sa": "एवंरूप",
+    "meaning_ml": "(വിശേഷണം) ഇത്തരം രൂപമോ തരമോ ഉള്ള"
+   },
+   {
+    "sa": "एवंवादः",
+    "meaning_ml": "ഇത്തരം പ്രയോഗം, ഇങ്ങനെയുള്ള വാക്ക്"
+   },
+   {
+    "sa": "एवंविद्",
+    "meaning_ml": "(വിശേഷണം) ഇങ്ങനെ അറിയുന്ന, നല്ല അറിവുള്ള"
+   },
+   {
+    "sa": "एवंविद्वस्",
+    "meaning_ml": "(വിശേഷണം) ഇപ്രകാരം അറിയുന്ന, വിവരമുള്ള"
+   },
+   {
+    "sa": "एवंविध",
+    "meaning_ml": "(വിശേഷണം) ഈ വിധമുള്ള, ഇത്തരം"
+   },
+   {
+    "sa": "एवंवीर्य",
+    "meaning_ml": "(വിശേഷണം) ഇത്തരം ശക്തിയുള്ള"
+   },
+   {
+    "sa": "एवंवृत्त",
+    "meaning_ml": "(വിശേഷണം) ഇങ്ങനെ പെരുമാറുന്ന; ഈ തരത്തിലുള്ള"
+   },
+   {
+    "sa": "एवंवृत्ति",
+    "meaning_ml": "(വിശേഷണം) ഇങ്ങനെ പെരുമാറുന്ന; ഈ തരത്തിലുള്ള"
+   }
+  ],
+  "note_ml": "‘ഏവംഗുണ’ എന്നതിന് ആപ്തേ ശാകുന്തളം 1.12 (‘പുത്രമേവംഗുണോപേതം...’) ഉദ്ധരിക്കുന്നു. ഈ യൂണിറ്റിലെ മറ്റു കോശോദ്ധരണികൾ ‘ഏവ’ എന്ന നിപാതത്തെക്കുറിച്ചുള്ളതാണ്; അമരകോശം ‘ഏവം’ നിശ്ചയാർത്ഥത്തിലും അനുമതിയിലും ചേർക്കുന്നു.",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "3.4.15",
+    "artha": "निश्चयार्थः",
+    "linga": "A",
+    "synonyms": [
+     "एवम्",
+     "तु",
+     "पुनर्",
+     "वा",
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "साम्य",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "अवधारण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "8.7.18",
+    "artha": "पादपूरण",
+    "linga": "A",
+    "synonyms": [
+     "एव"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏവ",
+   "stv": [
+    "തന്നെ",
+    "ഇത്രയും ‘ഏ’ എന്ന സർവനാമങ്ങളുടെ ബഹുവചനങ്ങൾ ആകുന്നു; നപുംസകത്തിൽ പ്രയോഗം"
+   ],
+   "datuk": [
+    "എല്ലാത്തരത്തിലുള്ളതും, എത്ര പ്രയാസപ്പെട്ടതും എന്ന അർത്ഥത്തിലും പ്രയോഗം. ഉദാ: ഏതു വഴിക്കും, ഏതുകൊണ്ടും, ഏത് ആളും, ഏതും. (പ്ര.) ഏത് അവൻ = ആര് (അനാദരസൂചകം), ഏത് ആൾ (ആര്), ഏത് ഇടം (എവിടെ)",
+    "പലതുള്ളതിൽ ഇന്നതെന്നു അറിയാൻ വേണ്ടിയുള്ള ചോദ്യശബ്ദം",
+    "വ്യപേക്ഷകസർവനാമമായും പ്രയോഗം. ഏത് എന്നതിൻറെ ബഹുവചനം. (സംസ്കൃതശൈലിയുടെ അനുകരണം) ഉദാ: ഏതോ അത്",
+    "തന്നെ, മാത്രം"
+   ],
+   "gundert": [
+    "ഏവ ēva S. Thus; indeed. ഏവം thus (po.) = എന്നു."
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एवं ind. 1 Thus, so, in this manner or way; (referring to what precedes as well as to what follows): अस्त्येवं Pt. 1 it is so; एवंवादिनि देवर्षौ Ku. 6. 84; ब्रूया एवं Me. 101 (what follows); एवमस्तु be it so, amen; यद्येवं if so; किमेवं why so; भैवं, मा भैवं oh, not so, (do not do so); एवं has sometimes an adjectival force; एवं वचनं such words. --2 Yes, quite so (implying assent); सीताअहो जाने तस्मिन्नेव काले वर्ते । रामः-एवं U. 1; एवं यदात्थ भगवन् Ku. 2. 31. It is also said to have the senses of (3) likeness; (4) sameness of manner; (5) affirmation or determination; (6) command; or it is often used merely as an expletive. (In the Vedas एवं occurs very rarely; its place being usually taken up by एव). --Comp. --अवस्थ a. so situated or circumstanced. --आदि, --आद्य a. of such qualities or kind, such and the like; एवमादिभिः Ś. 5; Ku. 5. 29. --कारं ind. in this manner. --काल a. containing so many syllabic instants. --क्रतु a. Ved. thus minded. --गत a. being in this condition or so circumstanced; एवं गते under these circumstances. --गुण a. possessing such virtues; पुत्रमेवंगुणोपेतं चक्रवर्तिनमाप्नुहि Ś. 1. 12. --नामन् a. so called, bearing this name. --प्रकार,--प्राय a. of such a kind; U. 5. 29; Ś. 7. 24. --भूत a. of such quality or description, so, such. --रूप a. of such a kind or form. --वादः such an expression. --विद्, --विद्वस् a. knowing so or such, well-informed. --विध a. of such a kind, such. --वीर्य a. possessing such a power. --वृत्त or वृत्ति a. behaving such; of such a kind. ",
+   "mw": "1. एव॑ ind. (in the Saṃhitā also एवा॑) (√ इ, Uṇ. i, 152; fr. pronom. base ए, BRD., probably connected with 2. ए॑व), so, just so, exactly so (in the sense of the later एवम्), RV.; AV. ‖ indeed, truly, really (often at the beginning of a verse in conjunction with other particles, as इद्, हि), RV. ‖ (in its most frequent use of strengthening the idea expressed by any word, एव must be variously rendered by such adverbs as) just, exactly, very, same, only, even, alone, merely, immediately on, still, already, &c. (e.g. त्वम् एव यन्ता नान्यो ऽस्ति पृथिव्याम्, thou alone art a charioteer, no other is on earth, i.e. thou art the best charioteer, MBh. iii, 2825; तावतीम् एव रात्रिम्, just so long as a night; एवम् एव or तथैव, exactly so, in this manner only; in the same manner as above; तेनैव मन्त्रेण, with the same Mantra as above; अपः स्पृष्ट्वैव, by merely touching water; तान् एव, these very persons; न चिराद् एव, in no long time at all; जप्येनैव, by sole repetition; अभुक्त्वैव, even without having eaten; इति वदन्न् एव, at the very moment of saying so; स जीवन्न् एव, he while still living, &c.), RV. &c., MBh. &c. ‖ (sometimes, esp. in connection with other adverbs, एव is a mere expletive without any exact meaning and not translatable e.g. त्व् एव, चैव, एव च, &c.; according to native authorities एव implies emphasis, affirmation, detraction, diminution, command, restrainment); ‖ एव [cf. Zd. aeva; Goth. aiv; Old Germ. eo, io; Mod. Germ. je.] ‖ 2. ए॑व mfn. (√ इ), going, moving, speedy, quic …[truncated]",
+   "skd": "एव, व्य, (अयनमिति । इण् + “इणशीभ्यां वन्” । १ । ५२ । उणादिः वन् ।) अवधारणम् । यथा । त्वमेव जानासि । तत्पर्य्यायः । एवम् २ तु ३ पुनः ४ वा ५ । इत्यमरः ॥ व ६ च ७ । इति सुभूतिः ॥ सादृश्यम् । इति भरतः । नियोगः । वाक्यपूरणम् । चारनियोगः । विनिग्रहः । इति मेदिनी ॥ (अनि-योगः । यथा “अद्येव” इति मुग्धबोधव्याकरणम् । एवकारस्त्रिविधः । विशेष्यसङ्गतः विशेषेण-सङ्गतः क्रियासङ्गतश्चेति । तत्र विशेष्यसङ्ग-तस्य एवकारस्य अन्ययोगव्यवच्छेदोऽर्थः । पार्थ-एव धनुर्द्ध्वर इत्यादौ विशेषणे धनुर्द्ध्वरे पार्था-न्ययोगव्यवच्छेदाबोधात् । धनुर्द्ध्वरपदस्य उत्कृष्ट-धनुर्द्ध्वरे लाक्षणिकत्वात् तथैव तात्पर्य्यात् । पार्थान्ययोगस्तादात्म्यम् । विशेषणसङ्गतस्य एव-कारस्य अयोगव्यवच्छेदोऽर्थः । शङ्खः पाण्डुर-एव इत्यादौ विशेष्ये शङ्खे पाण्डुरत्वायोग-व्यवच्छेदबोधात् । क्रियासङ्गतस्य एवकारस्य चात्यन्तायोगव्यवच्छेदोऽर्थः । सम्भवाभिप्रायके नीलं सरोजं भवत्येव इत्यादौ अन्वयितावच्छेदक-सरोजत्वसामानाधिकरण्येन सरोजनीलभवन-कर्त्तृत्वात्यन्तायोगव्यवच्छेदबोधादिति सम्प्रदायः ॥) गमनकर्त्तरि त्रि । इति सिद्धान्तकौमुदी (यथा ऋग्वेदे ६ । ५१ । २ । “ऋजुमर्तेषु वृजिन च पश्यन्नभिचष्टे सूरो अर्य एवान्” ॥ अश्वे पुं, यथा, ऋग्वेदे । १ । १५८ । ३ । “उप वामवः शरणम् गमेयं शूरो नाज्म पतयद्भिरेवः” ॥ “एवैरश्वैः” इति भाष्यम् । गमने क्ली । यथा, ऋग्वेदे १ । १२९ । ३ । “एवेन सद्यः पर्य्येति पार्थिवम्” । “एवेन गमनेन” । इति । भाष्यम् ॥) ‖ एवं, व्य, साम्यम् । सादृश्यम् । यथा । अग्निरेवं विप्रः । अग्निरिवेत्यर्थः । तत्पर्य्यायः । वत् २ वा ३ यथा ४ तथा ५ इव ६ । वत्स्थाने व इति केचित् पठन्ति । अयं प्रकारः । (यथा, कुमारे । ६ । ८४ । “एवंवादिनि देवर्षौ पार्श्वे पितुर …[truncated]",
+   "vcp": "एव अव्य० इण्--वन् । १ सादृश्ये, २ अनियोगे, ३ वाक्यभूषणे, ४ चारनियोगे, ५ विनिग्रहे, ६ परिभवे ७ ईषदर्थे च । विशेष्यसङ्गतः ८ अन्ययोगव्यवच्छेदे । यथा पार्थ एव धनुर्द्ध्वरः इत्यादौ पार्थान्यपदार्थे प्रशस्तधनुर्द्धरत्वम् व्यवच्छिद्यते । विशेषणसङ्गतः ९ अयोगव्यवच्छेदे यथा शङ्खः पाण्डर एवेत्यादौ शङ्खे पाण्डरत्वायोगो व्यवच्छि-द्यते । क्रियासङ्गतः १० अत्यन्तायोगव्यवच्छेदे यथा नीलं सरोजं भवत्येवेत्थादौ सरोजे नीलत्वात्यन्तायोगो व्यव-च्छिद्यते । ११ गन्तरि त्रि० । “एवेत्यवधारणानियोगौ-पम्यनियोगेषु” इत्युक्त्वा गणरत्ने यथाक्रममुदा-हृतम् । “अहमेब ददामि । अद्येव । इहैव । श्रीस्तएव-मेऽस्तु । अद्यैव गच्छ । अत्रानियोगोऽनवधारणम् । “एवे चानियोगे” वार्त्ति० । तत्र क्वेव भोक्ष्यसे” इत्यत्र पररूपैकादेशः । एतद्योगे च “न च वाहाहैवयुक्ते” पा० न वस्नसाद्यादेशः । “ब्राह्मणस्यैव कर्म्मैतदुपदिष्ट मनो-षिभिः” । “स जीवन्नेव शूद्रत्वमाशु गच्छति सान्वय” मनुः । १२ एवमित्यर्थे च । “एवा न इन्द्रोतिभिः” ऋ० ४, ३३, ७, एवा एवम् भा० । अत्र वेदे “एवा नु दूर्वे प्रतनु” इत्यादि वत् दीर्घः । तत्र गन्तरि “एवा न देव्या-दितिरनर्वा” तैत्ति० ३, १, १, ५, “एवा गमनशीला” भा० । शीघ्रगन्तृत्वात् १३ अश्वे पु० । “शूरोनाम पत-यद्भिरेवैः” ऋ० १, १५८, २, “एवैरश्वैः” भा० । करणे भावे वा वन् । १४ गमनसाधने १५ गमने च । “एवेन सद्यः पर्य्येति पार्थिवम्” ऋ० …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9600",
+  "headword": "एषण",
+  "forms": [
+   "एषण"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; (ഏഷണഃ) പുല്ലിംഗം; (ഏഷണം) നപുംസകലിംഗം; (ഏഷണാ, ഏഷണീ) സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഇഷ്’ (അന്വേഷിക്കുക, ഇച്ഛിക്കുക) ധാതുവിനോട് ‘ല്യു/ല്യുട്’ പ്രത്യയം; ശത്രുവിന്റെ ഹൃദയത്തിലേക്കു ചെല്ലുന്നത് എന്നതിനാൽ അമ്പ് (വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "അന്വേഷിക്കുന്ന, തേടുന്ന.",
+    "equivalents_ml": [
+     "അന്വേഷിക്കുന്ന",
+     "തേടുന്ന",
+     "ആഗ്രഹിക്കുന്ന"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏഷണഃ) ഇരുമ്പുകൊണ്ടുള്ള അമ്പ്.",
+    "equivalents_ml": [
+     "ഇരുമ്പമ്പ്",
+     "നാരാചം"
+    ],
+    "domain": "war-polity",
+    "citations": [],
+    "unattested_ml": [
+     "ഇരുമ്പമ്പ്"
+    ]
+   },
+   {
+    "meaning_ml": "(ഏഷണം) അന്വേഷിക്കൽ, തേടൽ.",
+    "equivalents_ml": [
+     "അന്വേഷണം",
+     "തേടൽ"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ആഗ്രഹം, ഇച്ഛ.",
+    "equivalents_ml": [
+     "ആഗ്രഹം",
+     "ഇച്ഛ"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   },
+   {
+    "meaning_ml": "തള്ളിവിടൽ, പ്രേരിപ്പിക്കൽ, അമർത്തൽ.",
+    "equivalents_ml": [
+     "പ്രേരണ",
+     "തള്ളൽ"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(വൈദ്യത്തിൽ) ശലാകകൊണ്ട് വ്രണം പരിശോധിക്കൽ.",
+    "equivalents_ml": [
+     "ശലാകാപരിശോധന",
+     "വ്രണപരിശോധന"
+    ],
+    "domain": "knowledge-language",
+    "citations": [],
+    "unattested_ml": [
+     "ശലാകാപരിശോധന",
+     "വ്രണപരിശോധന"
+    ]
+   },
+   {
+    "meaning_ml": "(ഏഷണാ) അന്വേഷണം; ആഗ്രഹം, ഇച്ഛ.",
+    "equivalents_ml": [
+     "അന്വേഷണം",
+     "ആഗ്രഹം",
+     "ഏഷണ"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   },
+   {
+    "meaning_ml": "യാചന, അപേക്ഷ.",
+    "equivalents_ml": [
+     "യാചന",
+     "അപേക്ഷ",
+     "ഇരക്കൽ"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഏഷണീ) തട്ടാന്റെ ത്രാസ്.",
+    "equivalents_ml": [
+     "തട്ടാന്റെ ത്രാസ്",
+     "പൊൻതുലാസ്"
+    ],
+    "domain": "craft-trade",
+    "citations": [],
+    "unattested_ml": [
+     "പൊൻതുലാസ്"
+    ]
+   },
+   {
+    "meaning_ml": "(ഇരുമ്പോ ഉരുക്കോ കൊണ്ടുള്ള) ശസ്ത്രക്രിയാശലാക.",
+    "equivalents_ml": [
+     "ശലാക",
+     "ശസ്ത്രക്രിയാശലാക"
+    ],
+    "domain": "craft-trade",
+    "citations": [],
+    "unattested_ml": [
+     "ശസ്ത്രക്രിയാശലാക"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം ‘ഏഷണാ’ എന്നതിന് പുത്രൻ, ലോകം, വിത്തം എന്നിവയിലുള്ള ആഗ്രഹം (ഏഷണാത്രയം) എന്ന വേദാന്തപരമായ അർത്ഥവും നൽകുന്നു; മലയാളനിഘണ്ടുവിലെ ‘സംസാരബന്ധകാരകമായ ആഗ്രഹം’ ഇതാണ്. മലയാളത്തിലെ ‘ഏഷണി’ (നുണപറച്ചിൽ) എന്ന പ്രയോഗാർത്ഥം സംസ്കൃതകോശങ്ങളിലില്ല.",
+  "nighantu": [
+   {
+    "kosha": "halayudha",
+    "ref": "2.467",
+    "artha": "सर्वायसबाण",
+    "linga": "P",
+    "synonyms": [
+     "प्रक्ष्वेडन",
+     "एषण",
+     "नाराच"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.7.180",
+    "artha": "बाण",
+    "linga": "P",
+    "synonyms": [
+     "चित्रपुङ्ख",
+     "वीरशङ्कु",
+     "शर",
+     "रोध",
+     "इषु",
+     "प्रह्वेलन",
+     "नाराच",
+     "एषण"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏഷണ",
+   "stv": [],
+   "datuk": [
+    "ആഗ്രഹിക്കുന്ന",
+    "അന്വേഷിക്കുന്ന",
+    "അന്വേഷണം",
+    "യാചന",
+    "സംസാരബന്ധകാരകമായ ആഗ്രഹം"
+   ],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एषण a. Seeking. --णः An ironarrow. --णं 1 Seeking. --2 Wish, desire. --3 Driving, pressing. --4 Probing. --णा 1 Seeking; wish, desire. --2 Begging, request. --णी 1 A goldsmith's balance. --2 A probe (of iron or steel). ",
+   "mw": "1. एषण f(आ)n. impulse, ardent desire, BhP. ‖ 2. ए॑षण mfn. seeking for, wishing, Nir. ‖ ए॑षण m. an iron arrow, L. ‖ ए॑षण n. the act of seeking, begging, solicitation, MBh. ‖ medical examination, probing, Suśr.",
+   "skd": "एषणः, पुं, (इष् + ल्यु ।) लौहमयबाणः । इति हलायुधः ॥ (यथा, भागवते ७ । ९ । ३९ । “कामातुरं हर्षशोकभयैषणार्त्तं तस्मै कथं तव पतिं विमृ शमि दीनः” ॥)",
+   "vcp": "एषण पु० एषते शत्रुहृदयम् ल्यु । १ लौहमयवाणे हलायुधः । इष इच्छायां णिच् भावे--युच् । एषणा २ प्रेरणायां ३ पुत्रलोकवित्तकामनायाञ्च स्त्री “न कश्चिदन्यः पंसार उक्तादस्त्येषणात्रयात्” वेदा० । “तमात्मानं विदित्वा व्राह्मणाः पुत्रेषणायाश्च वित्तैषणायाश्च लोकैषणायाश्च व्युत्थायाथ भिक्षाचर्य्यं चरन्ति । या ह्येव पुत्रैषणा सा वित्तैषणा या वित्तैषणा सा लौकैषणोभे ह्येते एषणे भवतः” शत० ब्रा० १४, ६, ४, १, “पुत्रैषणा पुत्रोत्पत्ति-मुद्दिश्य दारसंग्रहेच्छालक्षणा । वित्तं द्विविधं मानुषं गवादि, दैवं विद्यादि, तस्य कर्म्मणा साधनस्य गवादेरु-पादानरूपा इच्छा वित्तैषणाऽनेन कर्म्म कृत्वा पितृलोकं ज्येष्यामीति विद्यासंयुक्तेन वा देवलोकम् । केवलया वा हिरण्यगर्भविद्यया देवेन वित्तेन देवलोकं जेष्यामीतीच्छा लोकैषणा । एवमेकत्वेऽपि लोकैषणायाः साधनमन्त-रेणासिद्धेः साध्यसाधनाभेदेन द्वैविध्यमाह उभे हीति” भा० । “अपहतसकलैषणामलात्मन्यविरतमेधितभाव नोपहूतः” भाग० ४, ३१, १८, एष्यते ज्ञायते मानमनया करणे ल्युट् ङीप् एषणी । ४ तुलासाधने (निक्ति) मानयन्त्रभेदे मेदिनिः । स्वार्थे कन् । एषणिकाऽप्यत्र । अमरः । एषते व्रणपारमनया करणे ल्युष्ट् ङीप् । (वेल-कार) ५ व्रणस्फोटनास्त्रभेदे मेदि० । भावे ल्युट् । सु-श्रुतोक्ते ६ व्रणविदारणव्यापारभेदे । तत्र हि “यन्त्रकर्म्मा-णि तु निर्य्यातनपूरणेत्याद्युपक्रमे “चूषणैषणदारणेत्यादि पठित्वा चत …[truncated]"
+  }
+ },
+ {
+  "id": "apte:9601",
+  "headword": "एषणिका",
+  "forms": [
+   "एषणिका"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "‘ഇഷ്’ (ഗമിക്കുക) ധാതുവിനോട് കരണാർത്ഥത്തിൽ ‘ല്യുട്’, സ്വാർത്ഥത്തിൽ ‘കൻ’, പിന്നെ ‘ടാപ്’ ഉം ഇത്വവും (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "തട്ടാന്റെ (പൊന്നു തൂക്കുന്ന) ത്രാസ്.",
+    "equivalents_ml": [
+     "തട്ടാന്റെ ത്രാസ്",
+     "ചെറുനാരായക്കോൽ",
+     "നാരാചി"
+    ],
+    "domain": "craft-trade",
+    "citations": [],
+    "unattested_ml": [
+     "ചെറുനാരായക്കോൽ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [
+   {
+    "kosha": "amara",
+    "ref": "2.10.32",
+    "artha": "सुवर्णतुला",
+    "linga": "S",
+    "synonyms": [
+     "नाराची",
+     "एषणिका"
+    ]
+   },
+   {
+    "kosha": "vaijayanti",
+    "ref": "3.9.19",
+    "artha": "नाराची",
+    "linga": "S",
+    "synonyms": [
+     "नाराची",
+     "एषणिका"
+    ]
+   }
+  ],
+  "malayalam": {
+   "form": "ഏഷണികാ",
+   "stv": [
+    "തട്ടാന്റെ (പൊന്നുതൂക്കുന്ന) ത്രാസ്",
+    "ചെറുനാരായക്കോൽ"
+   ],
+   "datuk": [],
+   "gundert": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "एषणिका A goldsmith's balance. ",
+   "mw": "एषणिका f. a goldsmith's scale, L.",
+   "skd": "एषणिका, स्त्री, (इष्यतेऽनया । इष् गतौ + ल्युट् + स्वार्थे कन् ततो टाप् इत्वञ्च ।) स्वर्णकारादीनां तुला । निक्ति इति भाषा । तत्पर्य्यायः । नाराची २ । इत्यमरः ॥",
+   "vcp": ""
+  }
+ }
+]
