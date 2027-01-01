@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Validate a phase-2 chunk of dictionary entries.  Usage: validate_entries.py <source.json> <output.json>"""
+"""Validate a phase-2 chunk of dictionary entries.
+
+Usage: validate_entries.py <source.json> <output.json> [<ml_cache_dir>]
+With a cache dir, every equivalents_ml item must be attested in the Malayalam dictionaries;
+unattested but useful phrases belong in the sense's descriptions_ml list.
+"""
 import json, re, sys
 ML = re.compile(r"[\u0D00-\u0D7F]"); DEVA = re.compile(r"[\u0900-\u097F]")
 POS = {"noun", "adjective", "verb", "indeclinable", "pronoun", "numeral", "proper-noun", "prefix", "suffix", "particle"}
 
-def check(sp, op):
+def check(sp, op, C=None):
     src = json.load(open(sp, encoding="utf-8"))
     try: out = json.load(open(op, encoding="utf-8"))
     except Exception as e: return [f"output does not parse: {e}"]  # noqa: BLE001
@@ -23,8 +28,12 @@ def check(sp, op):
             if not ML.search(str(s.get("meaning_ml", ""))): P.append(f"{tag} sense {n}: meaning_ml missing")
             if DEVA.search(str(s.get("meaning_ml", ""))): P.append(f"{tag} sense {n}: meaning_ml contains Devanagari")
             eq = s.get("equivalents_ml")
-            if not isinstance(eq, list) or not eq or not all(isinstance(x, str) and ML.search(x) and len(x) <= 60 for x in eq):
+            desc = s.get("descriptions_ml") or []
+            if not isinstance(eq, list) or not all(isinstance(x, str) and ML.search(x) and len(x) <= 60 for x in eq) or (not eq and not desc):
                 P.append(f"{tag} sense {n}: equivalents_ml must be a non-empty list of Malayalam words/short phrases")
+            elif C:
+                for x in eq:
+                    if not attested(C, x): P.append(f"{tag} sense {n}: '{x}' is not attested; replace it with an attested word or move it to descriptions_ml")
             for c in s.get("citations") or []:
                 if not isinstance(c, dict) or not c.get("sa") or c["sa"] not in u["apte"]: P.append(f"{tag} sense {n}: citation is not an exact substring of the Apte entry: {str(c)[:60]}")
                 elif not ML.search(str(c.get("ml", ""))): P.append(f"{tag} sense {n}: citation lacks Malayalam translation")
@@ -36,6 +45,12 @@ def check(sp, op):
     return P
 
 if __name__ == "__main__":
-    P = check(sys.argv[1], sys.argv[2])
+    C = None
+    if len(sys.argv) > 3:
+        import os
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from mlcheck import load, attested
+        C = load(sys.argv[3])
+    P = check(sys.argv[1], sys.argv[2], C)
     if P: print(f"FAIL: {len(P)} problem(s)"); [print(" -", p) for p in P[:60]]; sys.exit(1)
     print("PASS")

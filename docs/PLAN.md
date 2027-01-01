@@ -106,8 +106,8 @@ Quality gates per phase: 100% of chunks pass the validator; 100% reviewed; a ran
 | Phase | Scope | Output | Status |
 |---|---|---|---|
 | **1. Nighaṇṭus** | Amarakośa, Halāyudha, Vaijayantī: every verse and synonym group | verse translations; 15,868 synonym groups; ~42,000 word entries; thesaurus graph | **done** (121/121 chunks reviewed) |
-| **2a. Core dictionary** | the 8,681 Apte entries whose headword occurs in the three kośas; grounded in Apte, Monier-Williams, Śabdakalpadruma, Vācaspatyam, Apte-Hindi | sense-by-sense Malayalam entries, etymology, Apte's citations translated, phrases and compounds | **in progress** |
-| **2b. Rest of Apte** | the remaining ~23,000 Apte entries | same | planned |
+| **2a. Core dictionary** | the 8,681 Apte entries whose headword occurs in the three kośas; grounded in Apte, Monier-Williams, Śabdakalpadruma, Vācaspatyam, Apte-Hindi | sense-by-sense Malayalam entries, etymology, Apte's citations translated, phrases and compounds | **done** (214/214 chunks reviewed; attested-word pass pending) |
+| **2b. Rest of Apte** | the remaining ~23,000 Apte entries | same | **in progress** (181 of 512 chunks reviewed: 8,144 entries) |
 | **3. Full lexicon** | Monier-Williams (~195,000 headwords), enriched from Śabdakalpadruma and Vācaspatyam; other lexica as cross-checks | complete headword coverage; related words, antonyms | planned |
 | **4. Grammar layer** | Dhātupāṭha, prefixed-root meanings, declension and conjugation tables, derivations | root pages; forms; links to the Aṣṭādhyāyī edition | planned |
 | **5. Specialised** | Names, Purāṇic and Vedic indexes, Buddhist Sanskrit, Āyurveda, epigraphy; English → Sanskrit reverse index | domain supplements | planned |

@@ -18,7 +18,13 @@ def clip(texts, n):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("dataset"); ap.add_argument("work")
-    ap.add_argument("--scope", default="kosha"); ap.add_argument("--weight", type=int, default=28000); a = ap.parse_args()
+    ap.add_argument("--scope", default="kosha"); ap.add_argument("--weight", type=int, default=28000)
+    ap.add_argument("--ml-cache", help="work/mlcache: attach the Malayalam dictionaries' own definitions"); a = ap.parse_args()
+    C = None
+    if a.ml_cache:
+        from mlcheck import load
+        from malayalam import tatsama_forms
+        C = load(a.ml_cache)
     apte = Lexicon(a.dataset, "ap90"); others = {c: Lexicon(a.dataset, c) for c in ("mw", "skd", "vcp", "aptehindi")}
     # nighantu senses per stem
     kos = {}
@@ -47,6 +53,11 @@ def main():
              "mw": clip(others["mw"].lookup(head), 1500), "skd": clip(others["skd"].lookup(head), 1500),
              "vcp": clip(others["vcp"].lookup(head), 1200), "apte_hindi": clip(others["aptehindi"].lookup(head), 500),
              "nighantu": [s for f in stems for s in kos[f]][:8]}
+        if C:
+            u["malayalam"] = {}
+            for f in tatsama_forms(head):
+                d = {"form": f, "stv": C["stv"].get(f, [])[:12], "datuk": C["datuk"].get(f, [])[:12]}
+                if d["stv"] or d["datuk"]: u["malayalam"] = d; break
         units.append(u)
     os.makedirs(os.path.join(a.work, "p2", "chunks"), exist_ok=True)
     start = len([f for f in os.listdir(os.path.join(a.work, "p2", "chunks")) if f.startswith("e-")])

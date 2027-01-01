@@ -2728,5 +2728,2751 @@
    "skd": "",
    "vcp": "ईहित त्रि० ईह क्त । १ चेष्टिते २ अपेलिते भावे क्त । ३ उद्योगे ४ चरिते न । “समीहितार्थसिद्धिःस्यात्” तन्त्रम् । इति वाचस्पत्ये ईकारादिशब्द--निरूपणम् ।"
   }
+ },
+ {
+  "id": "apte:7477",
+  "headword": "ईः",
+  "forms": [
+   "ईः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം, സ്ത്രീലിംഗം",
+  "etymology_ml": "സ്ത്രീലിംഗത്തിൽ: അ (വിഷ്ണു) എന്നതിന്റെ പത്നി — ങീപ് (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "(പുല്ലിംഗം) കാമദേവന്റെ പേര്.",
+    "equivalents_ml": [
+     "കാമദേവൻ",
+     "കാമൻ",
+     "മദനൻ"
+    ],
+    "domain": "deity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(സ്ത്രീലിംഗം) ലക്ഷ്മീദേവിയുടെ പേര്.",
+    "equivalents_ml": [
+     "ലക്ഷ്മി",
+     "ശ്രീ"
+    ],
+    "domain": "deity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(അവ്യയം) വിഷാദം, വേദന, ദുഃഖം, കോപം, അനുകമ്പ, ബോധം അഥവാ പ്രത്യക്ഷജ്ഞാനം, വിളി എന്നിവ സൂചിപ്പിക്കുന്ന വ്യാക്ഷേപകം.",
+    "equivalents_ml": [],
+    "domain": "grammar",
+    "citations": [],
+    "descriptions_ml": [
+     "വിഷാദാദിസൂചകമായ വ്യാക്ഷേപകം"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമം: കന്ദർപ്പൻ എന്ന അർഥത്തിന് ത്രികാണ്ഡശേഷവും ലക്ഷ്മി എന്ന അർഥത്തിന് വിശ്വ-മേദിനീകോശങ്ങളും പ്രമാണം.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईः (m.) N. of Kāmadeva, Cupid. --f. N. of Lakṣmī. --ind. An interjection of (1) dejection; (2) pain; (3) sorrow; (4) anger; (5) compassion; (6) perception or consciousness; (7) calling. ",
+   "mw": "",
+   "skd": "ईः, पुं, कन्दर्पः । इति त्रिकाण्डशेषः ॥ ‖ ईः, स्त्री, (अस्य विष्णोः पत्नी । ङीप् ।) लक्ष्मीः । इति विश्वमेदिन्यौ ॥",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7479",
+  "headword": "ईक्ष्",
+  "forms": [
+   "ईक्ष्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഒന്നാം ഗണം, ആത്മനേപദം (ഈക്ഷതേ).",
+  "senses": [
+   {
+    "meaning_ml": "കാണുക, നോക്കുക, ദർശിക്കുക, നിരീക്ഷിക്കുക, ഉറ്റുനോക്കുക.",
+    "equivalents_ml": [
+     "കാണുക",
+     "നോക്കുക",
+     "ദർശിക്കുക",
+     "നിരീക്ഷിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ആയി കരുതുക, ഗണിക്കുക, കാണുക.",
+    "equivalents_ml": [
+     "കരുതുക",
+     "ഗണിക്കുക",
+     "കാണുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "सर्वभूतस्थमात्मानं… ईक्षते योगयुक्तात्मा",
+      "ref": "Bg. 6. 29",
+      "ml": "യോഗയുക്തമായ മനസ്സുള്ളവൻ ആത്മാവിനെ സർവഭൂതങ്ങളിലും സ്ഥിതിചെയ്യുന്നതായി കാണുന്നു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "കണക്കിലെടുക്കുക, വകവയ്ക്കുക, ഗൗനിക്കുക.",
+    "equivalents_ml": [
+     "വകവയ്ക്കുക",
+     "ഗൗനിക്കുക",
+     "കൂട്ടാക്കുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "नाभिजनमीक्षते",
+      "ref": "K. 104",
+      "ml": "കുലമഹിമയെ വകവയ്ക്കുന്നില്ല."
+     },
+     {
+      "sa": "न कामवृत्तिर्वचनीयमीक्षते",
+      "ref": "Ku. 5. 82",
+      "ml": "തന്നിഷ്ടംപോലെ നടക്കുന്നവൻ അപവാദത്തെ ഗൗനിക്കുന്നില്ല."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "ചിന്തിക്കുക, ആലോചിക്കുക.",
+    "equivalents_ml": [
+     "നിനയ്ക്കുക",
+     "ചിന്തിക്കുക",
+     "ആലോചിക്കുക",
+     "വിചാരിക്കുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "तत्तेज ऐक्षत बहु स्यां प्रजायेय",
+      "ref": "Ch. Up.",
+      "ml": "ആ തേജസ്സ് ചിന്തിച്ചു: ഞാൻ പലതാകട്ടെ, ഞാൻ ജനിക്കട്ടെ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "ആവശ്യമായിരിക്കുക, വേണ്ടിവരുക.",
+    "equivalents_ml": [
+     "വേണ്ടിവരുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഒരാളുടെ ശുഭാശുഭങ്ങൾ (ഭാഗ്യദൗർഭാഗ്യങ്ങൾ) നോക്കുക, പര്യാലോചിക്കുക (ആ വ്യക്തി ചതുർഥീവിഭക്തിയിൽ).",
+    "equivalents_ml": [],
+    "domain": "knowledge-language",
+    "citations": [
+     {
+      "sa": "कृष्णाय ईक्षते गर्गः",
+      "ref": "Sk.",
+      "ml": "ഗർഗൻ കൃഷ്ണന്റെ ശുഭാശുഭം പര്യാലോചിക്കുന്നു."
+     }
+    ],
+    "descriptions_ml": [
+     "ശുഭാശുഭം നോക്കുക",
+     "ഫലം നോക്കുക"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "अधीक्ष्",
+    "meaning_ml": "സംശയിക്കുക, ശങ്കിക്കുക (ഉദാ: 'सत्येप्यपायमधीक्षते' — സത്യത്തിലും അപായം ശങ്കിക്കുന്നു, ഹിതോപദേശം 4.102 പാഠഭേദം)"
+   },
+   {
+    "sa": "अन्ववेक्ष्",
+    "meaning_ml": "(1) കാണുക, നോക്കുക; (2) പരിഗണിക്കുക; (3) ഗൗനിക്കുക, കണക്കിലെടുക്കുക"
+   }
+  ],
+  "note_ml": "മോണിയർ-വില്യംസ് 'കാത്തുസൂക്ഷിക്കുക, മേൽനോട്ടം വഹിക്കുക' എന്ന അർഥംകൂടി നൽകുന്നു. അഞ്ചാമത്തെ അർഥത്തിന് ആപ്തേ പഞ്ചതന്ത്രം 1.151 ഉം ആറാമത്തേതിന് ഭട്ടികാവ്യം 8.76 ഉം പരാമർശിക്കുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷ",
+   "stv": [
+    "കാഴ്ച",
+    "വിചാരം"
+   ],
+   "datuk": [
+    "വിചാരം",
+    "കാഴ്ച, ദർശനം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्ष् {c1c} A. (ईक्षते, ईक्षांचक्रे, ऐक्षिष्ट, ईक्षितुं, ईक्षित्वा, ईक्षित) 1 To see, behold, view, perceive, observe, look or gaze at. --2 To regard, consider, look upon; सर्वभूतस्थमात्मानं… ईक्षते योगयुक्तात्मा Bg. 6. 29. --3 To take into account, care for; नाभिजनमीक्षते K. 104, न कामवृत्तिर्वचनीयमीक्षते Ku. 5. 82. --4 To think, reflect; तत्तेज ऐक्षत बहु स्यां प्रजायेय Ch. Up. --5 To require; Pt. 1. 151. --6 To look to, or to investigate, the good or bad luck of any one (with dat. of the person); कृष्णाय ईक्षते गर्गः Sk. (शुभाशुभं पर्यालोचयति); Bk. 8. 76 --With अधि to suspect; सत्येप्यपायमधीक्षते H. 4. 102 v. l. --अन्वव {1} to see, behold. {2} to consider. {3} to care for, take into account. ",
+   "mw": "ईक्ष् cl. 1. Ā. ई॑क्षते, ईक्षां-चक्रे (Pāṇ. i, 3, 63), ईक्षिष्यते, ऐक्षिष्ट, ईक्षितुम्, to see, look, view, behold, look at, gaze at; to watch over (with acc. or rarely loc.), AV.; AitBr.; ŚBr.; Mn.; Kathās. &c.; to see in one's mind, think, have a thought, ŚBr.; ChUp.; MBh.; Bhag. &c.; to regard, consider, Kum.; to observe (the stars &c.), VarBṛS.; to foretell for (dat.; lit. to observe the stars for any one), Pāṇ. i, 4, 39 : Caus. ईक्षयति, to make one look at (with acc.), ĀśvGṛ. (This root is perhaps connected with अक्षि q.v.) ‖ (also) to be seen, Jātakam.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7480",
+  "headword": "ईक्षक",
+  "forms": [
+   "ईक्षक",
+   "ईक्षकः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + ണ്വുൽ.",
+  "senses": [
+   {
+    "meaning_ml": "കാണുന്നവൻ, കാഴ്ചക്കാരൻ, പ്രേക്ഷകൻ.",
+    "equivalents_ml": [
+     "കാഴ്ചക്കാരൻ",
+     "കാണുന്നവൻ",
+     "നോക്കുന്നവൻ",
+     "ഈക്ഷകൻ"
+    ],
+    "domain": "kinship-society",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷകൻ",
+   "stv": [
+    "കാഴ്ചക്കാരൻ",
+    "കാണുന്നവൻ"
+   ],
+   "datuk": [
+    "കാണുന്നവൻ, നോക്കുന്നവൻ"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षकः [ईक्ष्-ण्वुल्] A spectator, beholder. ",
+   "mw": "ई॑क्षक m. a spectator, beholder, ŚBr.; ĀśvGṛ.; Gobh.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7482",
+  "headword": "ईक्षणिक",
+  "forms": [
+   "ईक्षणिक",
+   "ईक्षणिकः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈക്ഷണ + ഠൻ; ഈക്ഷണം — കൈരേഖ മുതലായവ നോക്കി ശുഭാശുഭം കാണൽ — തൊഴിലായവൻ (വാചസ്പത്യം).",
+  "senses": [
+   {
+    "meaning_ml": "ഭാവിഫലം പറയുന്നവൻ; ലക്ഷണം നോക്കി ശുഭാശുഭം പറഞ്ഞ് ഉപജീവിക്കുന്ന സാമുദ്രികൻ.",
+    "equivalents_ml": [
+     "കണിയാൻ",
+     "സാമുദ്രികൻ",
+     "ദൈവജ്ഞൻ"
+    ],
+    "domain": "craft-trade",
+    "citations": [],
+    "descriptions_ml": [
+     "ലക്ഷണം പറയുന്നവൻ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ആപ്തേ മനുസ്മൃതി 9.258 പരാമർശിക്കുന്നു. മോണിയർ-വില്യംസ് സ്ത്രീലിംഗരൂപവും (ഈക്ഷണികാ) 'ഈക്ഷണീക' എന്ന രൂപവും നൽകുന്നു; മലയാളനിഘണ്ടുക്കളിൽ 'ഈക്ഷണിക' = ശുഭാശുഭലക്ഷണം പറയുന്നവൾ.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷണിക",
+   "stv": [
+    "ശുഭാശുഭലക്ഷണം പറയുന്നവൾ"
+   ],
+   "datuk": [
+    "ശുഭാശുഭലക്ഷണം പറയുന്നവൾ"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षणिकः [ईक्षण-ठन्] A fortun-eteller; Ms. 9. 258. ",
+   "mw": "ईक्षणिक, अस्, आ, m. f. and ईक्षणीक, m. a looker into the future, a fortune-teller, VarBṛS.",
+   "skd": "",
+   "vcp": "ईक्षणिक त्रि० ईक्षणं हस्तरेखादीक्षणेन शुभाशुभदर्शनं शिल्प-मस्य ठन् । शुभाशुभफलकथनोपजीविनि सामुद्रिके । स्त्रियां टाप् । “मङ्गलादेशवृत्ताश्च भद्राश्चेक्षणिकैः सह” मनुः”"
+  }
+ },
+ {
+  "id": "apte:7483",
+  "headword": "ईक्षति",
+  "forms": [
+   "ईक्षति",
+   "ईक्षतिः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + ശ്തിപ്; ധാത്വർഥത്തെ നിർദേശിക്കുന്ന രൂപം.",
+  "senses": [
+   {
+    "meaning_ml": "നോക്കൽ, കാഴ്ച, ഈക്ഷണം.",
+    "equivalents_ml": [
+     "നോട്ടം",
+     "കാഴ്ച",
+     "ഈക്ഷണം",
+     "ദർശനം"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "ईक्षतेर्नाशब्दं",
+      "ref": "Br. Sūt.",
+      "ml": "'ഈക്ഷിച്ചു' എന്നു (ശ്രുതിയിൽ) പറഞ്ഞിരിക്കയാൽ, ശബ്ദപ്രമാണമില്ലാത്തത് (സാംഖ്യരുടെ പ്രധാനം ജഗത്കാരണം) അല്ല."
+     }
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षतिः [ईक्ष्-शतिप्] Looking, sight; ईक्षतेर्नाशब्दं Br. Sūt. ",
+   "mw": "",
+   "skd": "",
+   "vcp": "ईक्षति पु० ईक्ष--धात्वर्थनिर्देशे श्तिप् । ईक्षणे । “ईक्षतेर्नाश-ब्दम्” शा० सू० ।"
+  }
+ },
+ {
+  "id": "apte:7484",
+  "headword": "ईक्षा",
+  "forms": [
+   "ईक्षा"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + അ (ഭാവത്തിൽ) + ടാപ്.",
+  "senses": [
+   {
+    "meaning_ml": "കാഴ്ച, ദർശനം.",
+    "equivalents_ml": [
+     "കാഴ്ച",
+     "നോട്ടം",
+     "ദർശനം"
+    ],
+    "domain": "body",
+    "citations": []
+   },
+   {
+    "meaning_ml": "നോക്കിക്കാണൽ, വിചാരം, പര്യാലോചന.",
+    "equivalents_ml": [
+     "വിചാരം",
+     "ആലോചന",
+     "പര്യാലോചന"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷ",
+   "stv": [
+    "കാഴ്ച",
+    "വിചാരം"
+   ],
+   "datuk": [
+    "വിചാരം",
+    "കാഴ്ച, ദർശനം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षा [ईक्स्-अ टाप्] 1 Sight. --2 Viewing, considering. ",
+   "mw": "ई॑क्षा f. sight, viewing ‖ considering, BhP.; Nyāyad.",
+   "skd": "",
+   "vcp": "ईक्षा स्त्री ईक्ष--भावे अ टाप् । ईक्षणे १ दर्शने २ पर्य्यालोचने च “स ईक्षां चक्रे” श्रुतिः “श्रवणादनु ईक्षा अन्वीक्षा” । न्यायसू० वृत्तिः । आन्वीक्षिकीशब्दे विवृतिः ।"
+  }
+ },
+ {
+  "id": "apte:7485",
+  "headword": "ईक्षिका",
+  "forms": [
+   "ईक्षिका"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + ണ്വുൽ; അല്ലെങ്കിൽ ഈക്ഷാ + കൻ + ടാപ്, ഇകാരാദേശം.",
+  "senses": [
+   {
+    "meaning_ml": "കണ്ണ്.",
+    "equivalents_ml": [
+     "കണ്ണ്",
+     "മിഴി",
+     "നേത്രം"
+    ],
+    "domain": "body",
+    "citations": []
+   },
+   {
+    "meaning_ml": "നോട്ടം, കടാക്ഷം.",
+    "equivalents_ml": [
+     "നോട്ടം",
+     "കാഴ്ച",
+     "ദൃഷ്ടി"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "രണ്ടാമത്തെ അർഥത്തിന് ആപ്തേ പഞ്ചതന്ത്രം 5 പരാമർശിക്കുന്നു. ശബ്ദതാരാവലിയിൽ 'ഈക്ഷികാ' = കൺപുരികങ്ങളുടെ താഴേടം.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷികാ",
+   "stv": [
+    "കൺപുരികങ്ങളുടെ താഴേടം"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षिका 1 An eye. --2 A glance, look; Pt. 5. ",
+   "mw": "",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7486",
+  "headword": "ईक्षित",
+  "forms": [
+   "ईक्षित"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; നാമമായി നപുംസകലിംഗം",
+  "etymology_ml": "ഈക്ഷ് ധാതുവിന്റെ ഭൂതകർമണികൃദന്തം.",
+  "senses": [
+   {
+    "meaning_ml": "കാണപ്പെട്ട, നോക്കപ്പെട്ട, പരിഗണിക്കപ്പെട്ട.",
+    "equivalents_ml": [
+     "കാണപ്പെട്ട",
+     "കണ്ട"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(നപുംസകം) നോട്ടം, കാഴ്ച.",
+    "equivalents_ml": [
+     "നോട്ടം",
+     "കാഴ്ച",
+     "ദൃഷ്ടി"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(നപുംസകം) കണ്ണ്.",
+    "equivalents_ml": [
+     "കണ്ണ്",
+     "മിഴി",
+     "നേത്രം"
+    ],
+    "domain": "body",
+    "citations": [
+     {
+      "sa": "अभिमुखे मयि संहृतमीक्षितं",
+      "ref": "Ś. 2. 11",
+      "ml": "ഞാൻ അഭിമുഖമായിരിക്കുമ്പോൾ അവൾ കണ്ണു പിൻവലിച്ചു."
+     }
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് 'അംഗീകരിക്കപ്പെട്ട' എന്ന അർഥംകൂടി നൽകുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈക്ഷിത",
+   "stv": [
+    "കാണപ്പെട്ട."
+   ],
+   "datuk": [
+    "ഈക്ഷിക്കപ്പെട്ട, കാണപ്പെട്ട"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षित p. p. Seen, beheld, regarded &c. --तं 1 A look, sight. --2 An eye; अभिमुखे मयि संहृतमीक्षितं Ś. 2. 11. ",
+   "mw": "ईक्षित mfn. seen, beheld, regarded ‖ (also) approved, ib. ‖ ईक्षित n. a look, Śak. 45 a; Prab.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7487",
+  "headword": "ईक्षितृ",
+  "forms": [
+   "ईक्षितृ"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + തൃച്.",
+  "senses": [
+   {
+    "meaning_ml": "കാണുന്ന, നോക്കുന്ന; കാണുന്നവൻ.",
+    "equivalents_ml": [
+     "കാണുന്ന",
+     "കാണുന്നവൻ",
+     "നോക്കുന്നവൻ"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षितृ a. [ईक्ष्-तृच्] Seeing, beholding, a beholder. ",
+   "mw": "ईक्षितृ mfn. seeing, beholding, a beholder, Mn.; Prab. &c.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7488",
+  "headword": "ईक्षेण्य",
+  "forms": [
+   "ईक्षेण्य"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈക്ഷ് + ഏന്യ (ബാഹുലകത്താൽ) — വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "(വൈദികം) കാണാൻ യോഗ്യമായ, കാണേണ്ടതായ; കൗതുകകരമായ.",
+    "equivalents_ml": [
+     "ദർശനീയ",
+     "കാണത്തക്ക",
+     "ദൃശ്യം"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ഋഗ്വേദം 9.77.3 (മോണിയർ-വില്യംസ്, വാചസ്പത്യം).",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईक्षेण्य a. Ved. Deserving to be seen; curious. ",
+   "mw": "ईक्षे॑ण्य mfn. deserving to be seen, curious, RV. ix, 77, 3.",
+   "skd": "",
+   "vcp": "ईक्षेण्य त्रि० ईक्ष--बा० एन्य । ईक्षणीये दृश्ये “ईक्षेण्यासोऽ-ह्योऽनः” ऋ० ९, ७७, ३ । “ईक्षेण्यासः ईक्षणीयाः” भा० ।"
+  }
+ },
+ {
+  "id": "apte:7489",
+  "headword": "ईख्",
+  "forms": [
+   "ईख्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഈഖ്, ഈംഖ്; ഒന്നാം ഗണം, പരസ്മൈപദം (ഈംഖതി).",
+  "senses": [
+   {
+    "meaning_ml": "പോകുക, ചലിക്കുക, ആടുക.",
+    "equivalents_ml": [
+     "പോകുക",
+     "ചലിക്കുക",
+     "ആടുക",
+     "ചാഞ്ചാടുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകരൂപം) മുന്നോട്ടും പിന്നോട്ടും ചലിപ്പിക്കുക, ആട്ടുക, ഊഞ്ഞാലാട്ടുക.",
+    "equivalents_ml": [
+     "ആട്ടുക",
+     "ചലിപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകരൂപം) ഇളക്കുക, കുലുക്കുക, വിറപ്പിക്കുക.",
+    "equivalents_ml": [
+     "ഇളക്കുക",
+     "കുലുക്കുക",
+     "വിറപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് 'ഇഖ്' എന്ന രൂപവും നൽകുന്നു (ധാതുപാഠം 5.28).",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईख्, ईंख् {c1c} P. (ईंखति, ईंखांचक्रे, ईंखितुं, ईंखित) To go, move, vacillate. --Caus. 1 To move backwards and forwards, swing, oscillate. --2 To shake, cause to tremble. ",
+   "mw": "ईख् or इख् cl. 1. P. एखति, इयेख, or ईखति, ईखां-चकार, एखितुम् or ईखितुम्, to go, move, Dhātup. v, 28.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7490",
+  "headword": "ईज्",
+  "forms": [
+   "ईज्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഈജ്, ഈംജ്; ഒന്നാം ഗണം, ആത്മനേപദം.",
+  "senses": [
+   {
+    "meaning_ml": "പോകുക, ഗമിക്കുക.",
+    "equivalents_ml": [
+     "പോകുക",
+     "ഗമിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "നിന്ദിക്കുക, കുറ്റപ്പെടുത്തുക.",
+    "equivalents_ml": [
+     "പഴിക്കുക",
+     "നിന്ദിക്കുക",
+     "കുറ്റപ്പെടുത്തുക"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് ഈ ധാതുവിനെ പരസ്മൈപദിയായി (ഈജതി) നൽകുന്നു; ആപ്തേ ആത്മനേപദിയായി.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईज् --ईंज् {c1c} A. 1 To go. --2 To censure, blame. ",
+   "mw": "ईज् or ईञ्ज् cl. 1. P. ईजति, ईजां-चकार, ईजितुम् or ईञ्जति, &c., to go; to blame or censure, Dhātup. vi, 24 (cf. अपेज् and सम्-ईज्.)",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7492",
+  "headword": "ईड्",
+  "forms": [
+   "ईड्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "രണ്ടാം ഗണം, ആത്മനേപദം (ഈട്ടേ).",
+  "senses": [
+   {
+    "meaning_ml": "സ്തുതിക്കുക, പുകഴ്ത്തുക.",
+    "equivalents_ml": [
+     "വാഴ്ത്തുക",
+     "പുകഴ്ത്തുക",
+     "സ്തുതിക്കുക"
+    ],
+    "domain": "religion-ritual",
+    "citations": [
+     {
+      "sa": "अग्निमीडे पुरोहितं",
+      "ref": "Rv. 1. 1. 1",
+      "ml": "പുരോഹിതനായ അഗ്നിയെ ഞാൻ സ്തുതിക്കുന്നു."
+     },
+     {
+      "sa": "शालीनतामव्रजदीड्यमानः",
+      "ref": "R. 18. 17",
+      "ml": "സ്തുതിക്കപ്പെടുമ്പോൾ അദ്ദേഹം ലജ്ജിതനായി."
+     },
+     {
+      "sa": "नेडिषे यदि काकुत्स्थं",
+      "ref": "Bk. 9. 57",
+      "ml": "നീ കാകുത്സ്ഥനെ (രാമനെ) സ്തുതിക്കുന്നില്ലെങ്കിൽ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "യാചിക്കുക, അപേക്ഷിക്കുക, ചോദിക്കുക (രണ്ടു ദ്വിതീയകളോടെ).",
+    "equivalents_ml": [
+     "ഇരക്കുക",
+     "യാചിക്കുക",
+     "അപേക്ഷിക്കുക",
+     "ചോദിക്കുക"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "उपस्थाय मातरमन्नमैट्ट",
+      "ref": "Rv. 3. 48. 3",
+      "ml": "അമ്മയെ സമീപിച്ച് അന്നം യാചിച്ചു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(പ്രേരകരൂപം) ചോദിക്കുക, യാചിക്കുക.",
+    "equivalents_ml": [
+     "ചോദിക്കുക",
+     "യാചിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകരൂപം) സ്തുതിക്കുക.",
+    "equivalents_ml": [
+     "സ്തുതിക്കുക",
+     "പുകഴ്ത്തുക"
+    ],
+    "domain": "religion-ritual",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ആദ്യ അർഥത്തിന് ആപ്തേ ഭട്ടികാവ്യം 18.15 കൂടി പരാമർശിക്കുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഡ",
+   "stv": [
+    "സ്തുതി",
+    "സ്തുതി",
+    "(മലയാളത്തിൽ) കഫം, വാനീർ"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईड् {c2c} A. (ईट्टे, ईडांचक्रे, ऐडिष्ट, ईडितुं, ईडित) 1 To praise; अग्निमीडे पुरोहितं Rv. 1. 1. 1; शालीनतामव्रजदीड्यमानः R. 18. 17; नेडिषे यदि काकुत्स्थं Bk. 9. 57, 18. 15. --2 To implore, request, ask for (with two acc.); उपस्थाय मातरमन्नमैट्ट Rv. 3. 48. 3. --Caus. 1 To ask. --2 To praise. ",
+   "mw": "1. ईड् cl. 2. Ā. ई॑ट्टे (2. sg. pres. ईडिषे, Ved. ईळिषे pf. ईडे॑ fut. ईडिष्यते aor. ऐडिष्ट. inf. ईडितुम्, Ved. ईळे, &c.) to implore, request, ask for (with two acc.); to praise, RV.; AV.; VS.; R.; BhP. &c.: Caus. P. ईडयति, to ask; to praise, BhP. ‖ 2. ईड् f. praise, extolling, RV. viii, 39, 1.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7493",
+  "headword": "ईड्",
+  "forms": [
+   "ईड्"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "ആപ്യായനം നൽകുന്ന പാനീയം; ഹവിസ്സായി അർപ്പിക്കുന്ന തർപ്പണദ്രവ്യം.",
+    "equivalents_ml": [
+     "തർപ്പണം",
+     "ഹവിസ്സ്"
+    ],
+    "domain": "religion-ritual",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് ഈഡ് (സ്ത്രീ.) എന്നതിന് 'സ്തുതി, പ്രശംസ' എന്ന അർഥമാണ് നൽകുന്നത് (ഋഗ്വേദം 8.39.1).",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഡ",
+   "stv": [
+    "സ്തുതി",
+    "സ്തുതി",
+    "(മലയാളത്തിൽ) കഫം, വാനീർ"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईड् f. Refreshment, libation. ",
+   "mw": "1. ईड् cl. 2. Ā. ई॑ट्टे (2. sg. pres. ईडिषे, Ved. ईळिषे pf. ईडे॑ fut. ईडिष्यते aor. ऐडिष्ट. inf. ईडितुम्, Ved. ईळे, &c.) to implore, request, ask for (with two acc.); to praise, RV.; AV.; VS.; R.; BhP. &c.: Caus. P. ईडयति, to ask; to praise, BhP. ‖ 2. ईड् f. praise, extolling, RV. viii, 39, 1.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7494",
+  "headword": "ईडन",
+  "forms": [
+   "ईडन",
+   "ईडनं"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "ഈഡ് + ല്യുട്.",
+  "senses": [
+   {
+    "meaning_ml": "സ്തുതിക്കൽ, പുകഴ്ത്തൽ.",
+    "equivalents_ml": [
+     "സ്തുതി",
+     "പുകഴ്ത്തൽ",
+     "സ്തവം"
+    ],
+    "domain": "religion-ritual",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഡനം",
+   "stv": [
+    "സ്തുതി"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईडनं [ईड्-ल्युट्] Praising. ",
+   "mw": "ईडन n. the act of praising, L.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7496",
+  "headword": "ईडेन्य",
+  "forms": [
+   "ईडेन्य",
+   "ईलेन्य"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈഡ് + ഏന്യ (ബാഹുലകത്താൽ) — വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "(വൈദികം) ഈഡ്യം എന്നതുപോലെ; സ്തുതിക്കപ്പെടേണ്ട, സ്തുത്യർഹമായ.",
+    "equivalents_ml": [
+     "സ്തുത്യം",
+     "പൂജ്യം",
+     "വന്ദനീയം"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം സ്തവനീയം, പൂജനീയം എന്നു രണ്ടർഥങ്ങൾ നൽകുന്നു (ഋഗ്വേദം 1.146.7); മോണിയർ-വില്യംസ് 'ആവാഹിക്കപ്പെടേണ്ട, യാചിക്കപ്പെടേണ്ട' എന്നും. 'ഈലേന്യ' എന്നും രൂപമുണ്ട്.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईडे(ले)न्य Ved. = ईड्य. ",
+   "mw": "ईडे॑न्य or ईळेन्य or ईड्य, mfn. to be invoked or implored ‖ to be praised or glorified, praiseworthy, laudable, RV.; AV.; VS.; ŚBr.; Ragh. &c.",
+   "skd": "",
+   "vcp": "ईडेन्य त्रि० ईड--बा० एन्य । १ स्तवनीये २ पूजनीये च । “ईडेन्यो नमस्यस्तिरस्तमांसि दर्शतः” ऋ० १, १४६, ७ ।"
+  }
+ },
+ {
+  "id": "apte:7497",
+  "headword": "ईड्य",
+  "forms": [
+   "ईड्य"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈഡ് + ണ്യത്; വിധികൃദന്തം.",
+  "senses": [
+   {
+    "meaning_ml": "സ്തുതിക്കപ്പെടേണ്ട, പുകഴ്ത്തപ്പെടേണ്ട, സ്തുത്യർഹമായ.",
+    "equivalents_ml": [
+     "സ്തുത്യം",
+     "സ്തുത്യർഹം",
+     "ശ്ലാഘ്യം",
+     "പ്രശംസനീയം"
+    ],
+    "domain": "quality",
+    "citations": [
+     {
+      "sa": "भवंतमीड्यं भवतः पितेव",
+      "ref": "R. 5. 34",
+      "ml": "സ്തുത്യനായ അങ്ങയെ അങ്ങയുടെ പിതാവ് (നേടിയത്) എന്നപോലെ."
+     }
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ആപ്തേ ഭഗവദ്ഗീത 11.44 ഉം പരാമർശിക്കുന്നു. മലയാളനിഘണ്ടുവിൽ 'ഈഡ്യൻ' = ബൃഹസ്പതി, വ്യാഴം.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഡ്യൻ",
+   "stv": [],
+   "datuk": [
+    "ബൃഹസ്പതി, വ്യാഴം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईड्य pot. p. To be praised or glorified, praiseworthy, laudable; भवंतमीड्यं भवतः पितेव R. 5. 34; Bg. 11. 44. ",
+   "mw": "ईडे॑न्य or ईळेन्य or ईड्य, mfn. to be invoked or implored ‖ to be praised or glorified, praiseworthy, laudable, RV.; AV.; VS.; ŚBr.; Ragh. &c.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7498",
+  "headword": "ईण्मत्",
+  "forms": [
+   "ईण्मत्"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈട് (ഈശ് = നാഥൻ) ഇതിന് ഉണ്ട് — മതുപ്.",
+  "senses": [
+   {
+    "meaning_ml": "നാഥനുള്ള, യജമാനനുള്ള; സനാഥമായ.",
+    "equivalents_ml": [
+     "സനാഥ",
+     "നാഥവാൻ"
+    ],
+    "domain": "kinship-society",
+    "citations": [],
+    "descriptions_ml": [
+     "നാഥനുള്ള"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം: സനാഥൻ, ഈശ്വരനുള്ളവൻ; സ്ത്രീലിംഗത്തിൽ ങീപ്.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईण्मत् a. [ईट्-अस्त्यस्य मतुप्] Having a lord or master. ",
+   "mw": "",
+   "skd": "",
+   "vcp": "ईण्मत् त्रि० ईट् अस्त्यस्य मतुप् स्त्रियां ङीप् । सनाथे ईश्व-रवति । ईण्मन्तमाचष्टे णिच् मतोर्लुक् । ईशयति ।"
+  }
+ },
+ {
+  "id": "apte:7500",
+  "headword": "ईदृक्ष",
+  "forms": [
+   "ईदृक्ष"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഇദം + ദൃശ് + ക്സ; ഇദം ശബ്ദത്തിന് 'ഈ' ആദേശം. 'ഇതുപോലെ കാണപ്പെടുന്നത്' എന്നർഥം. ഈദൃശ, ഈദൃശ് എന്നും രൂപങ്ങൾ; സ്ത്രീലിംഗം ഈദൃക്ഷീ, ഈദൃശീ.",
+  "senses": [
+   {
+    "meaning_ml": "ഇപ്രകാരമുള്ള, ഇത്തരത്തിലുള്ള, ഈ രൂപമുള്ള, ഇങ്ങനെയുള്ള ഗുണങ്ങളോടുകൂടിയ.",
+    "equivalents_ml": [
+     "ഇങ്ങനെയുള്ള",
+     "ഇത്തരം",
+     "ഈദൃശം",
+     "ഇപ്രകാരമുള്ള"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഈദൃക്, നപുംസകം) ഇങ്ങനെയുള്ള അവസ്ഥ; ഇങ്ങനെയുള്ള സന്ദർഭം.",
+    "equivalents_ml": [],
+    "domain": "misc",
+    "citations": [],
+    "descriptions_ml": [
+     "ഇപ്രകാരമുള്ള അവസ്ഥ",
+     "ഇങ്ങനെയുള്ള സന്ദർഭം"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईदृक्ष --श a. (क्षी --शी f.), also ईदृश् Such, of this kind, of this aspect, endowed with such qualities. --क् n. Such a condition; such occasion. ",
+   "mw": "ईदृ॑क्ष mf(ई)n. (fr. इद्, neut. of pronom. base 3. इ, and दृक्ष, √ दृश्, dropping one द् and lengthening the preceding इ; cf. तदृक्ष from तद्, &c.), of this aspect, of such a kind, endowed with such qualities, such-like, VS.; Kathās. &c.",
+   "skd": "ईदृक्षः, त्रि, (अयमिव दृश्यतेऽसावित्याद्यर्थे । इदम् + दृश् + क्स दृक्षे चेति ईश् ।) ईदृशः । इति ब्याकरणभ् ॥ (“ईदृक्षराजकर्म्माणि भवेयुस्तदिदं वयम्” । इति कथासरित्सागरे ।)",
+   "vcp": "ईदृक्ष त्रि० अयमिवपश्यति इदम् + दृश--कर्मकर्त्तरि क्स इशादेशः दीर्घः । ईदृशे एतद्रूपदर्शने एवंविधे । “ईदृक्षास एता-दृक्षास उ षु णः सदृक्षासः” वाजसने० १७, ८ ।"
+  }
+ },
+ {
+  "id": "apte:7501",
+  "headword": "ईदृक्ता",
+  "forms": [
+   "ईदृक्ता"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈദൃശ് + തൽ + ടാപ് (ഭാവപ്രത്യയം).",
+  "senses": [
+   {
+    "meaning_ml": "ഗുണം, സ്വഭാവവിശേഷം; ഇപ്രകാരമായിരിക്കുന്ന അവസ്ഥ (ഇയത്ത = പരിമാണം എന്നതിന്റെ വിപരീതം).",
+    "equivalents_ml": [
+     "ഗുണം",
+     "സ്വഭാവം"
+    ],
+    "domain": "quality",
+    "citations": [
+     {
+      "sa": "विष्णोरिवास्यानवधारणीयं ईदृक्तया रूपमियत्तया वा",
+      "ref": "R. 13. 5",
+      "ml": "വിഷ്ണുവിന്റേതെന്നപോലെ ഇതിന്റെ (സമുദ്രത്തിന്റെ) രൂപം ഇന്നപ്രകാരമെന്നോ ഇത്രയെന്നോ നിർണയിക്കാൻ കഴിയാത്തതാണ്."
+     },
+     {
+      "sa": "मामीदृक्तया जानाति",
+      "ref": "",
+      "ml": "എന്നെ ഇപ്രകാരമുള്ളവനായി അറിയുന്നു."
+     }
+    ],
+    "descriptions_ml": [
+     "ഇപ്രകാരമുള്ള അവസ്ഥ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈദൃക്ത",
+   "stv": [],
+   "datuk": [
+    "ഇപ്രകാരമുള്ള അവസ്ഥ"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईदृक्ता Quality (opp. इयत्ता); विष्णोरिवास्यानवधारणीयं ईदृक्तया रूपमियत्तया वा R. 13. 5; मामीदृक्तया जानाति knows me to be so. ",
+   "mw": "",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7502",
+  "headword": "ईंत्",
+  "forms": [
+   "ईन्त्",
+   "ईंत्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഒന്നാം ഗണം, പരസ്മൈപദം; 'അത്' ധാതുവിനോടു താരതമ്യം.",
+  "senses": [
+   {
+    "meaning_ml": "കെട്ടുക, ബന്ധിക്കുക.",
+    "equivalents_ml": [
+     "കെട്ടുക",
+     "ബന്ധിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईंत् {c1c} P. To bind; cf. अत्. ",
+   "mw": "",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7504",
+  "headword": "ईप्सित",
+  "forms": [
+   "ईप्सित"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; നാമമായി നപുംസകലിംഗം",
+  "etymology_ml": "ആപ് + സൻ + ക്ത; പ്രാപിക്കാൻ ആഗ്രഹിക്കപ്പെട്ടത്.",
+  "senses": [
+   {
+    "meaning_ml": "ആഗ്രഹിക്കപ്പെട്ട, ഇച്ഛിക്കപ്പെട്ട, പ്രിയപ്പെട്ട.",
+    "equivalents_ml": [
+     "ഇഷ്ടപ്പെട്ട",
+     "ഇച്ഛിച്ച",
+     "ഈപ്സിതം",
+     "അഭീഷ്ടം"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "अपीप्सितं क्षत्रकुलांगनानां",
+      "ref": "R. 14. 4",
+      "ml": "ക്ഷത്രിയകുലസ്ത്രീകൾക്ക് അഭീഷ്ടമായതുപോലും."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(നപുംസകം) ആഗ്രഹം, ഇച്ഛ.",
+    "equivalents_ml": [
+     "ആഗ്രഹം",
+     "ഇച്ഛ",
+     "അഭിലാഷം"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ആപ്തേ ശാകുന്തളം 3.14 ഉം പരാമർശിക്കുന്നു. വാചസ്പത്യം വ്യാകരണത്തിലെ 'കർത്തുരീപ്സിതതമം കർമ' (പാണിനി) എന്ന പ്രയോഗം ഉദ്ധരിക്കുന്നു — ക്രിയാഫലത്താൽ വ്യാപിക്കപ്പെടാൻ ഇച്ഛിക്കപ്പെട്ടത്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈപ്സിത",
+   "stv": [
+    "പ്രാപിക്കാൻ ആഗ്രഹിക്കപ്പെട്ട"
+   ],
+   "datuk": [
+    "ലഭിക്കാൻ ആഗ്രഹിച്ച, ഇച്ഛിച്ച, ഇഷ്ടപ്പെട്ട"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईप्सित a. Desired, wished for, dear to; अपीप्सितं क्षत्रकुलांगनानां R. 14. 4; Ś. 3. 14. --तं Desire, wish. ",
+   "mw": "ईप्सित mfn. wished, desired ‖ ईप्सित n. desire, wish, MBh.; R.; Ragh.; Kathās.",
+   "skd": "",
+   "vcp": "ईप्सित त्रि० आप--सन् क्त । १ आप्तुमिष्टे क्रियाफलेन व्याप्त-मिष्टे “कर्त्तुरीप्सिततमं कर्म्म” पा० । “निर्वर्त्त्यञ्च विकार्य्यं च प्राप्यञ्चेति त्रिधा मतम् । तच्चेप्सिततमं कर्म्म चतुर्द्धान्यत्तु कल्पितम्” भर्त्तृ० “तमब्ग्रहणं किभीप्सितमात्रे मा भूत्” सि० कौ० । २ इच्छाविषये च ।"
+  }
+ },
+ {
+  "id": "apte:7505",
+  "headword": "ईप्सु",
+  "forms": [
+   "ईप्सु"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ആപ് + സൻ + ഉ; പ്രാപിക്കാൻ ഇച്ഛിക്കുന്നവൻ.",
+  "senses": [
+   {
+    "meaning_ml": "നേടാൻ ശ്രമിക്കുന്ന, ലഭിക്കാൻ ആഗ്രഹിക്കുന്ന (ദ്വിതീയയോടോ തുമുന്നന്തത്തോടോ; സാധാരണയായി സമാസത്തിൽ — കാമേപ്സു, ധനേപ്സു മുതലായവ).",
+    "equivalents_ml": [
+     "ഈപ്സു",
+     "കാംക്ഷി",
+     "ഇച്ഛു",
+     "ആഗ്രഹി"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "सौरभ्यमीप्सुरिव ते मुखमारुतस्य",
+      "ref": "R. 5. 69",
+      "ml": "അങ്ങയുടെ മുഖവായുവിന്റെ സൗരഭ്യം നേടാൻ ആഗ്രഹിക്കുന്നവനെന്നപോലെ."
+     }
+    ],
+    "descriptions_ml": [
+     "ആഗ്രഹമുള്ളവൻ"
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "ईप्सुयज्ञः",
+    "meaning_ml": "ഒരു പ്രത്യേക സോമയാഗം"
+   }
+  ],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈപ്സു",
+   "stv": [],
+   "datuk": [
+    "ഈപ്സയുള്ളവൻ, ആഗ്രഹമുള്ളവൻ"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईप्सु a. Striving to obtain, wishing or desiring to get (with acc. or inf., but usually in comp.); सौरभ्यमीप्सुरिव ते मुखमारुतस्य R. 5. 69; काम°, घन° &c. --Comp. --यज्ञः a particular Soma sacrifice. ",
+   "mw": "ईप्सु mfn. striving to obtain ‖ wishing to get or obtain, desirous of (with acc.), Mn.; MBh.; Ragh.; R. &c.",
+   "skd": "",
+   "vcp": "ईप्सु त्रि० आप्तुमिच्छुः । आप + सन्--उ । आप्तुमिच्छौ । “मन्दःकवियशःप्रेप्सुरिति” रघुः पाठान्तरं “शौचेप्सुः सर्व्वदाचामेत्” मनुः । “धर्मेप्सवस्तु धर्म्मज्ञाः” मनुः । “सौरभ्यमीप्सुरिव तेमुखमारुतस्य” रघुः ।"
+  }
+ },
+ {
+  "id": "apte:7506",
+  "headword": "ईम्",
+  "forms": [
+   "ईम्"
+  ],
+  "pos": "indeclinable",
+  "linga": "",
+  "etymology_ml": "ഈ + മുച് (ബാഹുലകത്താൽ); വൈദികം.",
+  "senses": [
+   {
+    "meaning_ml": "ഉറപ്പിനെയോ നിയന്ത്രണത്തെയോ (അവധാരണത്തെയോ) കുറിക്കുന്ന നിപാതം; സാധാരണയായി വാക്യാരംഭത്തിലെ ചെറിയ പദങ്ങൾക്കു ശേഷം, 'യത്', സംബന്ധസർവനാമങ്ങൾ, ഉപസർഗങ്ങൾ, ഉത, അഥ മുതലായ നിപാതങ്ങൾ എന്നിവയ്ക്കു ശേഷം പ്രയോഗിക്കുന്നു.",
+    "equivalents_ml": [],
+    "domain": "grammar",
+    "citations": [],
+    "descriptions_ml": [
+     "അവധാരണാർഥകനിപാതം"
+    ]
+   },
+   {
+    "meaning_ml": "ഇപ്പോൾ.",
+    "equivalents_ml": [
+     "ഇപ്പോൾ",
+     "ഇന്നേരം"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഇവനെ, ഇതിനെ; ഇവിടെ ('ഏനം' എന്ന അർഥത്തിൽ).",
+    "equivalents_ml": [
+     "ഇത്",
+     "ഇവനെ"
+    ],
+    "domain": "grammar",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വാചസ്പത്യം 'അഥ' ശബ്ദത്തിന്റെ അർഥത്തിലും 'ഇദം' എന്ന അർഥത്തിലും പ്രയോഗം കാണിക്കുന്നു (യജുർവേദം 33.60; ഋഗ്വേദം 1.164.7).",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईम् ind. [ई-बा° मुच्] Ved. 1 A particle of affirmation or restriction; usually after short words at the beginning of a sentence, after यत्, relative pronouns, prepositions and particles like उत, अथ &c. --2 Now. --3 This, here (एनं). ",
+   "mw": "ईम् ind. (fr. pronominal base 3. इ), Ved. a particle of affirmation and restriction (generally after short words at the beginning of a period, or after the relative pronouns, the conjunction यद्, prepositions and particles such as आत्, उत, अथ, &c.) ईम् has also the sense ‘now’ (= इदानीम्), and is by, Sāy. sometimes considered as an acc. case for एनम्, RV.; VS.",
+   "skd": "",
+   "vcp": "ईम् अव्य० ई--वा मुच् । १ अथशब्दार्थे । “एमेनमवृधन्नमृता” यजु० ३३, ६० । “आ ईम् एतौ निपातौ अथार्थौ” वेददी० २ इदमर्थे च । “चयत ईमर्य्यमो अप्रशस्तान्” ऋ० १, १६, ७, ८ । “इह ब्रवीतु य ईसमङ्ग वेदस्य” ऋ० १, १६४, ७ । “सोमेभिरी पृणता भोजमिन्द्रम्” ऋ० २, १४, १० । “ईमिमम्” इति भा० ।"
+  }
+ },
+ {
+  "id": "apte:7507",
+  "headword": "ईय",
+  "forms": [
+   "ईय"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈ + ക്യപ് (ബാഹുലകത്താൽ).",
+  "senses": [
+   {
+    "meaning_ml": "വ്യാപിക്കുന്ന, വ്യാപകമായ.",
+    "equivalents_ml": [
+     "വ്യാപകം",
+     "വ്യാപിക്കുന്ന"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "ईयचक्षस्",
+    "meaning_ml": "വ്യാപകമായ ദൃഷ്ടിയുള്ളവൻ"
+   }
+  ],
+  "note_ml": "വാചസ്പത്യം 'വ്യാപ്യം' എന്ന് അർഥം നൽകി ഋഗ്വേദം 5.67.6 ഉദ്ധരിക്കുന്നു. മലയാളത്തിലെ 'ഈയം' (ഒരു ലോഹം) വേറെ പദമാണ്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈയ",
+   "stv": [
+    "ഒരു ലോഹം"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईय [ई-बा° क्यप्] Pervading; °चक्षस् of pervading sight. ",
+   "mw": "",
+   "skd": "",
+   "vcp": "ईय त्रि० ई--बा० क्यप् । व्याप्ये । “आयद्वा ईयचक्षसा” ऋ० ५, ६७, ६ “ईयचक्षसा व्याप्तदर्शनौ” भा० ।"
+  }
+ },
+ {
+  "id": "apte:7508",
+  "headword": "ईर्",
+  "forms": [
+   "ईर्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "രണ്ടാം ഗണം, ആത്മനേപദം (ഈർത്തേ; ഭൂതകൃദന്തം ഈർണ); ഒന്നാം ഗണം പരസ്മൈപദിയായും (ഭൂതകൃദന്തം ഈരിത); പത്താം ഗണം ഉഭയപദി അഥവാ പ്രേരകരൂപം (ഈരയതി).",
+  "senses": [
+   {
+    "meaning_ml": "പോകുക, ചലിക്കുക, ഇളകുക (സകർമകമായും).",
+    "equivalents_ml": [
+     "പോകുക",
+     "ചലിക്കുക",
+     "ഇളകുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഉയരുക, ഉദിക്കുക, ഒന്നിൽനിന്ന് ഉണ്ടാകുക.",
+    "equivalents_ml": [
+     "ഉയരുക",
+     "ഉണ്ടാകുക",
+     "ഉദിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "അകന്നുപോകുക, പിൻവാങ്ങുക.",
+    "equivalents_ml": [
+     "പിൻവാങ്ങുക",
+     "മാറുക",
+     "ഒഴിയുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഇളക്കുക, ഉയർത്തുക; ശബ്ദം ഉയർത്തുക.",
+    "equivalents_ml": [
+     "ഇളക്കുക",
+     "ഉയർത്തുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പത്താം ഗണം/പ്രേരകം) ഇളക്കുക, എറിയുക; പ്രയോഗിക്കുക, എയ്യുക, ചുഴറ്റിയെറിയുക.",
+    "equivalents_ml": [
+     "എറിയുക",
+     "എയ്യുക",
+     "ഇളക്കുക",
+     "പ്രയോഗിക്കുക"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "ऐरिरच्च महाद्रुमं",
+      "ref": "Bk. 15. 52",
+      "ml": "വലിയ മരത്തെ എറിയുകയും ചെയ്തു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ഉത്തേജിപ്പിക്കുക, പ്രേരിപ്പിക്കുക, നിർബന്ധിക്കുക.",
+    "equivalents_ml": [
+     "പ്രേരിപ്പിക്കുക",
+     "ഉത്സാഹിപ്പിക്കുക",
+     "ഉത്തേജിപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ഉയരാൻ ഇടയാക്കുക, ഉണ്ടാക്കുക, ഉത്പാദിപ്പിക്കുക.",
+    "equivalents_ml": [
+     "ഉണ്ടാക്കുക",
+     "ഉളവാക്കുക",
+     "ജനിപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ഉച്ചരിക്കുക, പറയുക, പ്രഖ്യാപിക്കുക, ആവർത്തിച്ചു പറയുക.",
+    "equivalents_ml": [
+     "പറയുക",
+     "ചൊല്ലുക",
+     "ഉച്ചരിക്കുക",
+     "ഉരയ്ക്കുക"
+    ],
+    "domain": "knowledge-language",
+    "citations": [
+     {
+      "sa": "इतीरयंतीव तया निरैक्षि",
+      "ref": "N. 14. 21",
+      "ml": "ഇങ്ങനെ പറയുന്നവളെന്നപോലെ (ആ സ്ത്രീ) അവളാൽ നോക്കപ്പെട്ടു."
+     },
+     {
+      "sa": "निबोध चेमां गिरमीरितां मया",
+      "ref": "Sāv. 5. 23",
+      "ml": "ഞാൻ പറഞ്ഞ ഈ വാക്കും മനസ്സിലാക്കുക."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) പോകാൻ ഇടയാക്കുക, ചലിപ്പിക്കുക, ഇളക്കുക.",
+    "equivalents_ml": [
+     "ചലിപ്പിക്കുക",
+     "ഇളക്കുക",
+     "ആട്ടുക"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "वातेरितपल्लवांगुलिभिः",
+      "ref": "Ś. 1",
+      "ml": "കാറ്റിനാൽ ഇളക്കപ്പെട്ട തളിരുകളാകുന്ന വിരലുകൾകൊണ്ട്."
+     },
+     {
+      "sa": "अपरागसमीरणेरितः",
+      "ref": "Ki. 2. 50",
+      "ml": "(പ്രജകളുടെ) വിരക്തിയാകുന്ന കാറ്റിനാൽ ഇളക്കപ്പെട്ടവൻ."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) തന്നിലേക്കു വലിക്കുക, ആകർഷിക്കുക.",
+    "equivalents_ml": [
+     "വലിക്കുക",
+     "ആകർഷിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ഉപയോഗിക്കുക, പ്രയോഗിക്കുക.",
+    "equivalents_ml": [
+     "ഉപയോഗിക്കുക",
+     "പ്രയോഗിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ജീവിപ്പിക്കുക, പുനർജീവിപ്പിക്കുക.",
+    "equivalents_ml": [
+     "ജീവിപ്പിക്കുക",
+     "ഉയിർപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം) ഉയർത്തുക.",
+    "equivalents_ml": [
+     "ഉയർത്തുക",
+     "പൊക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രേരകം, ആത്മനേപദം) സ്വയം ഉയരുക, എഴുന്നേൽക്കുക.",
+    "equivalents_ml": [
+     "ഉയരുക",
+     "എഴുന്നേൽക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "പ്രേരകാർഥങ്ങൾക്ക് ആപ്തേ ശിശുപാലവധം 8.39, 8.20, 9.69, 10.32; രഘുവംശം 15.20, 9.8; ഭട്ടികാവ്യം 12.6; മാലതീമാധവം 1.25; കിരാതാർജുനീയം 1.26 എന്നിവയും പരാമർശിക്കുന്നു. മലയാളത്തിലെ 'ഈര്' (പേൻമുട്ട; രണ്ട്) വേറെ പദമാണ്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈര്",
+   "stv": [
+    "ഇരു",
+    "ഈരണ്ടു"
+   ],
+   "datuk": [
+    "പേൻമുട്ട",
+    "രണ്ട്"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर् {c2c} A. (इर्ते, ईरांचक्रे, ऐरिष्ट, ईरितुं, ईर्ण); also {c1c} P. (p. p. ईरित) 1 To go, move, shake (trans. also). --2 To rise, arise or spring from. --3 To go away, retire. --4 To agitate, elevate; raise one's voice. --{c10c} U. or Caus. (ईरयति, ईरित) 1 To agitate, throw, cast; Śi. 8. 39; discharge, dart, hurl; ऐरिरच्च महाद्रुमं Bk. 15. 52; R. 15. 20. --2 To excite, prompt, urge; Bk. 12. 6. --3 To cause to rise, produce. --4 To utter, pronounce, proclaim, say, repeat; Māl. 1. 25; इतीरयंतीव तया निरैक्षि N. 14. 21; Śi. 9. 69; Ki. 1. 26; R. 9. 8; निबोध चेमां गिरमीरितां मया Sāv. 5. 23. --5 To cause to go, set in motion, move, shake; वातेरितपल्लवांगुलिभिः Ś. 1; अपरागसमीरणेरितः Ki. 2. 50; Śi. 8. 20. --6 To draw towards, attract; Śi. 10. 32. --7 To employ, use. --8 To bring to life, revive. --9 To elevate. --10 To raise oneself (A.). ",
+   "mw": "ईर् cl. 2. Ā. ई॑र्ते (3. pl. ई॑रते, AV.; RV.), इरं-चक्रे, इरिष्यति, ऐरिष्ट, ईरितुम्; Ved. inf. इर॑ध्यै, RV. i, 134, 2, to go, move, rise, arise from, RV.; to go away, retire, AV. xix, 38, 2; to agitate, elevate, raise (one's voice), RV. : Caus. P. ईर॑यति (cf. √ ईल्), to agitate, throw, cast; to excite, RV.; AV.; MBh.; R. &c.; to cause to rise; to bring to life; to raise one's voice, utter, pronounce, proclaim, cite, RV.; ChUp.; Ragh.; Suśr. &c. ; to elevate, RV.; VS.; TS.; ŚBr. : Ā. to raise one's self, AV.; VS.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7509",
+  "headword": "ईरण",
+  "forms": [
+   "ईरण"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; നാമമായി പുല്ലിംഗം, നപുംസകലിംഗം",
+  "etymology_ml": "ഈർ + ല്യുട് (ല്യു).",
+  "senses": [
+   {
+    "meaning_ml": "ഇളക്കുന്ന, ഓടിക്കുന്ന, പ്രേരിപ്പിക്കുന്ന.",
+    "equivalents_ml": [
+     "ഇളക്കുന്ന",
+     "പ്രേരകം"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) കാറ്റ്, വായു.",
+    "equivalents_ml": [
+     "കാറ്റ്",
+     "വായു",
+     "സമീരണൻ"
+    ],
+    "domain": "nature",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(നപുംസകം) ഇളക്കൽ, ചലിപ്പിക്കൽ, ഓടിക്കൽ, പ്രേരണം.",
+    "equivalents_ml": [
+     "ഇളക്കൽ",
+     "പ്രേരണം",
+     "പ്രേരണ"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(നപുംസകം) പോകൽ, ഗമനം.",
+    "equivalents_ml": [
+     "പോക്ക്",
+     "ഗമനം",
+     "ഗതി"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(നപുംസകം) 'ഇരണം' എന്നതുപോലെ — ഊഷരഭൂമി, ഉവർനിലം (ആ ശബ്ദം നോക്കുക).",
+    "equivalents_ml": [
+     "ഊഷരം",
+     "ഉവർനിലം"
+    ],
+    "domain": "nature",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് 'ഉച്ചാരണം' (ഭാഗവതം), 'വേദനയോടെയും പ്രയാസത്തോടെയുമുള്ള മലവിസർജനം' (ഭാവപ്രകാശം) എന്നീ അർഥങ്ങൾകൂടി നൽകുന്നു. അഞ്ചാമത്തെ അർഥം ആപ്തേ 'ഇരണ' ശബ്ദത്തിലേക്കു ചൂണ്ടുക മാത്രമാണ് ചെയ്യുന്നത്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈരണ",
+   "stv": [],
+   "datuk": [
+    "രണ്ടുജോടി (കാള). ഈരണമുണ്ട് = രണ്ട് ഇണവസ്ത്രം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईरण a. [ईर्-ल्युट्] Agitating, driving. --णः The wind. --णं 1 Agitating, moving, driving. --2 Going. --3 = इरण q. v. ",
+   "mw": "ईरण mfn. agitating, driving, L. ‖ ईरण m. the wind, Suśr. ‖ ईरण n. uttering, pronouncing, BhP. ‖ painful and laborious evacuation of the bowels, Bhpr.",
+   "skd": "",
+   "vcp": "ईरण न० ईर--भावे ल्युट् । १ प्रेरणे २ सतौ च । युच् । ईरणा तत्रैव स्त्री । नन्द्या० ल्यु । ३ प्रेरके त्रि० “समी-रणः प्रेरयिता भवेति” कुमा० ।"
+  }
+ },
+ {
+  "id": "apte:7511",
+  "headword": "ईरिन्",
+  "forms": [
+   "ईरिन्"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈർ + ണിനി.",
+  "senses": [
+   {
+    "meaning_ml": "ചലിപ്പിക്കുന്ന, ഇളക്കുന്ന, പ്രേരിപ്പിക്കുന്ന.",
+    "equivalents_ml": [
+     "ഇളക്കുന്ന",
+     "പ്രേരകം"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "പോകുന്ന, ഗമിക്കുന്ന.",
+    "equivalents_ml": [
+     "പോകുന്ന",
+     "ഗമിക്കുന്ന"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസും വാചസ്പത്യവും: മഹാഭാരതത്തിൽ (സഭാപർവം) ഒരു രാജാവിന്റെയും അവന്റെ വംശക്കാരുടെയും പേര്. 'സ്വൈരിൻ' എന്നതിൽ ഈ പദം കാണാം.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईरिन् a. [ईर्-णिनि] 1 Moving, agitating. --2 Going. ",
+   "mw": "ईरिन् m. N. of a man ‖ m. pl. (इणस्) the descendants of this man, MBh.",
+   "skd": "",
+   "vcp": "ईरिन् त्रि० ईर--णिनि । १ प्रेरके २ गन्तरि च स्त्रियां ङीप् । स्वशब्दादस्य वृद्धिरेका० स्वेरी स्वेरिणी । “रे रे स्वैरिणि! र्निवाचारकविते मास्मत् प्रकाशीभव” चन्द्रा० ३ राजमेदे पु० । “धृतराष्ट्राश्चैकशतमशीतिर्जनमेजयाः । शतञ्च ब्रह्मदत्ता-नामीरिणाञ्च शतं तथा” भा० स० ८ ३० श्लो० यमसभासद्वर्णने"
+  }
+ },
+ {
+  "id": "apte:7512",
+  "headword": "ईर्य",
+  "forms": [
+   "ईर्य"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം; 'ഈര്യാ' സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈർ ധാതുവിന്റെ വിധികൃദന്തം.",
+  "senses": [
+   {
+    "meaning_ml": "ഉത്തേജിപ്പിക്കപ്പെടേണ്ട, പ്രേരിപ്പിക്കപ്പെടേണ്ട.",
+    "equivalents_ml": [],
+    "domain": "quality",
+    "citations": [],
+    "descriptions_ml": [
+     "പ്രേരിപ്പിക്കപ്പെടേണ്ട"
+    ]
+   },
+   {
+    "meaning_ml": "(ഈര്യാ, സ്ത്രീലിംഗം) സന്ന്യാസിയായി ഭിക്ഷയെടുത്തു ചുറ്റിസ്സഞ്ചരിക്കൽ.",
+    "equivalents_ml": [
+     "ഈര്യ",
+     "ഭിക്ഷാടനം",
+     "ദേശസഞ്ചാരം",
+     "പരിവ്രജ്യ"
+    ],
+    "domain": "religion-ritual",
+    "citations": []
+   }
+  ],
+  "phrases": [
+   {
+    "sa": "ईर्यापथः",
+    "meaning_ml": "(1) ജ്ഞാനം നേടാനായി ഭിക്ഷുവായ സന്ന്യാസി അനുഷ്ഠിക്കുന്ന ചര്യകൾ; (2) ശരീരത്തിന്റെ നാലു നിലകൾ — നടക്കൽ, നിവർന്നു നിൽക്കൽ, ഇരിക്കൽ, കിടക്കൽ"
+   }
+  ],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈര്യ",
+   "stv": [],
+   "datuk": [
+    "സന്ന്യാസിയുടെ നിലയിൽ ദേശസഞ്ചാരം, ഭിക്ഷാടനം, പരിവ്രാജകത്വം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्य a. To be excited. --र्या Wandering about as a religious mendicant. --Comp. --पथः {1} the observances of a religious mendicant to obtain knowledge. {2} the four positions of the body, i. e. going, standing upright, sitting, and lying down. ",
+   "mw": "ईर्य mfn. to be excited.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7514",
+  "headword": "ईर्क्ष्य्",
+  "forms": [
+   "ईर्क्ष्य्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "ഈർഷ്യ് എന്ന ധാതു നോക്കുക; അസൂയപ്പെടുക, അന്യന്റെ ഉന്നതി സഹിക്കാതിരിക്കുക.",
+    "equivalents_ml": [
+     "അസൂയപ്പെടുക",
+     "ഈർഷ്യപ്പെടുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "അർഥം മോണിയർ-വില്യംസിൽനിന്ന്: ഒന്നാം ഗണം പരസ്മൈപദം (ഈർക്ഷ്യതി); ചതുർഥിയോടുകൂടി പ്രയോഗം.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्क्ष्य् See ईर्ष्य्. ",
+   "mw": "ईर्क्ष्य् a See ईर्ष्य्. ‖ ईर्ष्य् or ईर्क्ष्य् cl. 1. P. ई॑र्ष्यति (p. ई॑र्ष्यत्, TS.), ईर्ष्यां-चकार, ईष्यितुम् or ईर्क्ष्यति, Pāṇ.; Vop.; Dhātup.; to envy, feel impatient at another's prosperity (with dat.) : Desid. ईर्ष्यिषिषति or ईर्ष्यियिषति Comm. on Pāṇ.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7516",
+  "headword": "ईर्मांत",
+  "forms": [
+   "ईर्मान्त",
+   "ईर्मांत"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "(വൈദികം) നിറഞ്ഞ (തടിച്ച) പിൻഭാഗമുള്ള, അല്ലെങ്കിൽ മെലിഞ്ഞ പിൻഭാഗമുള്ള.",
+    "equivalents_ml": [],
+    "domain": "body",
+    "citations": [],
+    "descriptions_ml": [
+     "തടിച്ച പിൻഭാഗമുള്ള",
+     "മെലിഞ്ഞ പിൻഭാഗമുള്ള"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "അർഥം അനിശ്ചിതം; ആപ്തേ തന്നെ രണ്ടു വിരുദ്ധവ്യാഖ്യാനങ്ങൾ നൽകുന്നു.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्मांत a. Ved. Full-haunched, or thin-haunched. ",
+   "mw": "",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7518",
+  "headword": "ईर्षा",
+  "forms": [
+   "ईर्षा"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈർഷ്യ് + ഘഞ്; യകാരലോപം (ശബ്ദകല്പദ്രുമം).",
+  "senses": [
+   {
+    "meaning_ml": "ഈർഷ്യാ എന്നതുപോലെ; അസൂയ, അന്യന്റെ ഉന്നതിയിലുള്ള അസഹിഷ്ണുത.",
+    "equivalents_ml": [
+     "അസൂയ",
+     "ഈർഷ്യ",
+     "കുശുമ്പ്",
+     "അക്ഷമ"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമം 'അക്ഷമ' എന്നർഥം പറഞ്ഞ് രാമായണം 4.24.37 ഉദ്ധരിക്കുന്നു; ശരിയായ പാഠം 'ഈർഷ്യാ' എന്ന് മോണിയർ-വില്യംസ്.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्षा = ईर्ष्या q. v. ",
+   "mw": "ईर्षा f. impatience, envy of another's success (more properly read ईर्ष्या), MBh.; R. &c.",
+   "skd": "ईर्षा, स्त्री, (ईर्ष्यणं । ईर्ष्य + घञ् । हसाल्लोप इति यकारलोपः ।) अक्षमा । इति शब्दमाला ॥ (“कथमीर्षां न कुरुषे सुग्रीवस्य समीपतः” ।) इति रामायणे ॥ ४ । २४ । ३७ ।)",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7519",
+  "headword": "ईर्ष्य्",
+  "forms": [
+   "ईर्ष्य्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഭ്വാദിഗണം, പരസ്മൈപദി ധാതു (ഈർഷ്യതി); ഈർക്ഷ്യ് എന്നും രൂപമുണ്ട്.",
+  "senses": [
+   {
+    "meaning_ml": "അസൂയപ്പെടുക; അന്യന്റെ ഉയർച്ചയിൽ അസഹിഷ്ണുത കാട്ടുക (ആരോടാണോ അസൂയ, ആ വ്യക്തി ചതുർത്ഥീവിഭക്തിയിൽ).",
+    "equivalents_ml": [
+     "അസൂയപ്പെടുക",
+     "ഈർഷ്യപ്പെടുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "हरये ईर्ष्यति",
+      "ref": "Sk.",
+      "ml": "ഹരിയോട് അസൂയപ്പെടുന്നു."
+     }
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्ष्य्, ईर्क्ष्य् {c1c} P. (ईर्ष्यति, ईर्ष्यांचकार, ईर्ष्यितुं, ईष्यिंत) To envy, be jealous of, be impatient of the success of (with dat. of person); हरये ईर्ष्यति Sk.; Śi. 8. 36. ",
+   "mw": "ईर्ष्य् or ईर्क्ष्य् cl. 1. P. ई॑र्ष्यति (p. ई॑र्ष्यत्, TS.), ईर्ष्यां-चकार, ईष्यितुम् or ईर्क्ष्यति, Pāṇ.; Vop.; Dhātup.; to envy, feel impatient at another's prosperity (with dat.) : Desid. ईर्ष्यिषिषति or ईर्ष्यियिषति Comm. on Pāṇ.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7520",
+  "headword": "ईर्ष्य",
+  "forms": [
+   "ईर्ष्य"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈർഷ്യ് (പരന്റെ ഗുണം സഹിക്കായ്ക) എന്ന ധാതുവിൽനിന്ന്; ഈർഷ്യു, ഈർഷ്യക എന്നും രൂപങ്ങൾ.",
+  "senses": [
+   {
+    "meaning_ml": "അസൂയയുള്ള, അന്യന്റെ ഉയർച്ച സഹിക്കാത്ത.",
+    "equivalents_ml": [
+     "അസൂയയുള്ള",
+     "ഈർഷ്യയുള്ള",
+     "ഈർഷ്യാലു",
+     "അസൂയാലു"
+    ],
+    "domain": "mind-emotion",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും ഈർഷ്യ എന്നതിനെ ധാതുവായി (പരഗുണാസഹനം) വിവരിക്കുന്നു.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईर्ष्य, ईर्ष्यु, ईर्ष्यक a. Envious, jealous. ",
+   "mw": "ईर्ष्य mfn. envious, envying, L.",
+   "skd": "ईर्ष्य, ईर्षे । इति कविकल्पद्रुमः ॥ (भ्वादिं-परं-अकं-सेट् ।) दीर्घादिः । रेफयुक्तः । ईर्ष इति ईर्ष्यस्य घञि हसाल्लोप इति यलोपे सिद्धम् । ईर्षा परा-भ्युदयासहिष्णुत्वम् । परदोषासहिष्णुत्वमिति के-चित् । ईर्ष्यति खलः साधवे । यद्वयान्तः इत्येके । इति दुर्गादासः ॥",
+   "vcp": "ईर्ष्य परगुणासहने भ्वा० पर० अक० सेट् । ईर्ष्यति ऐर्ष्यीत् । ईर्ष्याम्--वभूव आस चकार । ईर्ष्यिता ईर्ष्यिष्यति ऐर्ष्यि-ष्यत् । णिचि ईर्ष्ययति ते त ऐर्ष्यत् ऐर्षिष्यत् त । सनि ईर्ष्यिपिषति । ईर्ष्या ईर्ष्यितः । “पत्युर्वार्द्धकमीर्ष्यितं प्रसवनं नाशस्य हेतुः स्त्रियाः” हितो । ईर्ष्यितव्यम् । “तस्माद्भि-क्षुषु दाराणां क्रमणेषु नेर्ष्यितव्यमिति” प्रबो० ।"
+  }
+ },
+ {
+  "id": "apte:7523",
+  "headword": "ईलि",
+  "forms": [
+   "ईलि",
+   "ईलिः"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈർ (ചലിപ്പിക്കുക) + ഇൻ; രേഫത്തിനു ലകാരം — 'ഈര്യതേ' (ചലിപ്പിക്കപ്പെടുന്നത്) എന്ന് ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും. ഈലീ എന്നും രൂപം.",
+  "senses": [
+   {
+    "meaning_ml": "ഒരു ആയുധം — ചെറിയ ഗദയുടെ ആകൃതിയിലുള്ള കൈവടി അല്ലെങ്കിൽ ചെറുവാൾ.",
+    "equivalents_ml": [
+     "കുറുവടി",
+     "ചെറുവാൾ",
+     "ആയുധം"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "വാളിന്റെ ആകൃതിയിലുള്ള വടി (കരവാളിക).",
+    "equivalents_ml": [
+     "കരവാളിക",
+     "വടി"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईलिः (ली f.) 1 A weapon, a cudgel or a short sword. --2 A stick shaped like a sword ( करवालिका). ",
+   "mw": "ईली or ईलि f. a kind of weapon (sometimes considered as a cudgel and sometimes as a short sword or stick shaped like a sword), L.",
+   "skd": "ईलिः, स्त्री, (ईर्य्यते इति । ईर + इन् रस्य लः ।) ह्रस्वगदाकारहस्तदण्डः । इति भरतः ॥ सोँटा इति ख्याता । करच्छुरीति ख्याते एकधारा इति ख्याते यवनास्त्रे वा । इति सारसुन्दरी ॥",
+   "vcp": "ईलि(ली) स्त्री ईर्य्यते ईर--इन् रस्य लः वा ङीप् । १ करपालि-कायाम् (काटारी) २ ह्रस्वगदाकारे हस्तदण्डे च । भरतः ।"
+  }
+ },
+ {
+  "id": "apte:7524",
+  "headword": "ईवत्",
+  "forms": [
+   "ईवत्"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈ (ഗമിക്കുക) + ക്വിപ്, അതിനോട് മതുപ് — വേദത്തിൽ മകാരത്തിനു വകാരം എന്ന് വാചസ്പത്യം; 'ഇ' എന്ന സർവ്വനാമപ്രകൃതിയിൽനിന്ന് എന്ന് മോണിയർ-വില്യംസ്.",
+  "senses": [
+   {
+    "meaning_ml": "പോകുന്ന, ഗതിയുള്ള.",
+    "equivalents_ml": [
+     "പോകുന്ന",
+     "ഗമിക്കുന്ന",
+     "ചലിക്കുന്ന"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഇത്ര വലിയ, ഇത്ര ഗംഭീരമായ, പ്രൗഢിയുള്ള.",
+    "equivalents_ml": [],
+    "domain": "quality",
+    "citations": [],
+    "descriptions_ml": [
+     "ഇത്ര വലിയ",
+     "ഇത്ര ഗംഭീരമായ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വൈദികപദം (ഋഗ്വേദം).",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईवत् a. 1 Going. --2 So large, so stately or magnificent. ",
+   "mw": "ई॑-वत् mfn. (fr. pronominal base 3. इ), so large, so stately, so magnificent, so much, RV. ‖ going, moving ([Sāy.])",
+   "skd": "",
+   "vcp": "ईवत् त्रि० ई--गतौ भावे क्विप् अस्त्यर्थे मतुप् वेदे नि० मस्य वः गतिमति “य ईवते ब्रह्मणे गातुमेगत” ऋ० ४, ४, ६ । “अस्य घावीर ईवतोऽग्ने रीलीत मर्त्यः” ऋ० ४, १५, ५ “मक्षू द्विष्मा गच्छथ ईवतो द्यून्” ऋ० ४, ४३, ३ “प्राय वसुभ्य ईवदानमोवः” ऋ० ५, ४९, ५ “जनाय चिद्य ईवत उ लोकं चकार” ऋ० ६, ६३, २ । “उपश्रोतास ईवतोवचांसि” ऋ० ७, २३, १ । लोके तु ईमानित्येव स्त्रियां ङीप् ।"
+  }
+ },
+ {
+  "id": "apte:7525",
+  "headword": "ईश्",
+  "forms": [
+   "ईश्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "അദാദിഗണം, ആത്മനേപദി ധാതു (ഈഷ്ടേ); ഐശ്വര്യം എന്ന അർത്ഥത്തിൽ എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "ഭരിക്കുക, അധിപനായിരിക്കുക, നിയന്ത്രിക്കുക, ആജ്ഞാപിക്കുക (ഷഷ്ഠീവിഭക്തിയോടുകൂടി; ചിലപ്പോൾ ദ്വിതീയയോടും).",
+    "equivalents_ml": [
+     "ഭരിക്കുക",
+     "വാഴുക",
+     "ആജ്ഞാപിക്കുക"
+    ],
+    "domain": "war-polity",
+    "citations": [
+     {
+      "sa": "नायं गात्राणामीष्टे",
+      "ref": "K. 312 v. l.",
+      "ml": "ഇവന് സ്വന്തം അവയവങ്ങളുടെ മേൽ അധികാരമില്ല."
+     },
+     {
+      "sa": "अर्थानामीशिषे त्वं वयमपि च गिरामीश्महे यावदर्थं",
+      "ref": "Bh. 3. 30",
+      "ml": "നീ ധനത്തിന് അധിപനാണ്; ഞങ്ങളാകട്ടെ, അർത്ഥമുള്ളിടത്തോളം വാക്കുകൾക്ക് അധിപരാണ്."
+     },
+     {
+      "sa": "इमाँल्लोकानीशत ईशनीभिः",
+      "ref": "Śvet. Up.",
+      "ml": "ഈ ലോകങ്ങളെ (അവൻ) തന്റെ ഭരണശക്തികളാൽ ഭരിക്കുന്നു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "കഴിവുണ്ടായിരിക്കുക, ശക്തനായിരിക്കുക ('കഴിയുക' എന്ന അർത്ഥത്തിൽ).",
+    "equivalents_ml": [
+     "കഴിയുക"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "माधुर्यमीष्टे हरिणान् ग्रहीतुं",
+      "ref": "R. 18. 13",
+      "ml": "മാധുര്യത്തിന് മാനുകളെ പിടിക്കാൻ കഴിയും."
+     },
+     {
+      "sa": "कमिवेशते रमयितुं न गुणाः",
+      "ref": "Ki. 6. 24",
+      "ml": "ഗുണങ്ങൾക്ക് ആരെയാണ് രസിപ്പിക്കാൻ കഴിയാത്തത്?"
+     }
+    ]
+   },
+   {
+    "meaning_ml": "യജമാനനെപ്പോലെ പെരുമാറുക; അനുവദിക്കുക.",
+    "equivalents_ml": [
+     "അനുവദിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഉടമസ്ഥനായിരിക്കുക, കൈവശം വയ്ക്കുക.",
+    "equivalents_ml": [
+     "ഉടമയാകുക",
+     "കൈവശം വയ്ക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(ഒരാൾക്ക്) ഉള്ളതായിരിക്കുക, ഒരാളുടേതായിരിക്കുക.",
+    "equivalents_ml": [],
+    "domain": "action",
+    "citations": [],
+    "descriptions_ml": [
+     "ഒരാളുടേതായിരിക്കുക",
+     "ഒരാൾക്ക് ഉള്ളതായിരിക്കുക"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "വേദത്തിൽ തുമർത്ഥകൃദന്തത്തിന്റെ ഷഷ്ഠിയോടോ ഭാവനാമത്തിന്റെ സപ്തമിയോടോ ചേർന്നും പ്രയോഗമുണ്ട്. മലയാളനിഘണ്ടുക്കളിലെ 'ഈശ' (ദുർഗ) വേറെ പദമാണ്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈശ",
+   "stv": [],
+   "datuk": [
+    "ദുർഗ",
+    "ധനവതി"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईश् {c2c} A. (ईष्टे, ईशांचक्रे, ऐशिष्ट, ईशिता, ईशितुं, ईशित) 1 To rule, be master of, govern, command (with gen.) नायं गात्राणामीष्टे K. 312 v. l.; अर्थानामीशिषे त्वं वयमपि च गिरामीश्महे यावदर्थं Bh. 3. 30; sometimes with acc.; इमाँल्लोकानीशत ईशनीभिः Śvet. Up. (also used in the Veda with gen. of an infinitive or loc. of an abstract noun). --2 To be able, have power; expressed by ‘can’; माधुर्यमीष्टे हरिणान् ग्रहीतुं R. 18. 13, 14. 38; कमिवेशते रमयितुं न गुणाः Ki. 6. 24; U. 7. 4; Śi. 1. 38; Māl. 10. 13. --3 To act like a master, allow. --4 To own, possess. --5 To belong to. ",
+   "mw": "1. ईश् cl. 2. Ā. ई॑ष्टे, or Ved. ई॑शे (2. sg. ई॑शिषे and ई॑क्षे, RV. iv, 20, 8; vi, 19, 10; Pot. 1. sg. ई॑शीय pf. 3. pl. ईशिरे, ईशिष्यति, ईशितुम्) to own, possess, RV.; MBh.; Bhaṭṭ.; to belong to, RV.; to dispose of, be valid or powerful; to be master of (with gen., or Ved. with gen. of an inf., or with a common inf., or the loc. of an abstract noun), RV.; AV.; TS.; ŚBr.; MBh.; Ragh. &c.; to command; to rule, reign, RV.; AV.; ŚBr. &c.; to behave like a master, allow, KaṭhUp.; ‖ ईश् [cf. Goth. aigan, ‘to have’; Old Germ. eigan, ‘own’; Mod. Germ. eigen.] ‖ 2. ईश् m. master, lord, the supreme spirit, VS. &c. ‖ N. of Śiva.",
+   "skd": "",
+   "vcp": "ईश् ऐश्वर्य्ये अदा० आत्म० सक० सेट् । १ ईष्टे, ईशिषे ईशिध्वे ऐशिष्ट । ईशाम्--बभूव आस चक्रे । ईशिता ईशिषोष्ट ईशिष्यते ऐशिष्यत । ईशनम् ईशिता । ईशितः । ईशा । ईशित्वा । “धनानामीशते यज्ञाः” । “यदीशिषे त्वं न मयि-स्थिते च” भट्टिः । “पुरुषोवै पशूनामैन्द्रस्तस्मात् पशूना-मीष्टे” शत० ब्रा० ४, ५, ५, ७ । एतद्योगे कर्म्मणः सम्ब-न्धत्वविवक्षायां षष्ठी । वेदे तु क्वचित् णिचि न आमु । “सहस्र एषां पितरश्च नेशिरे” ऋ० १०, ५६, ७ । ता-च्छील्ये चानश् ईशानः । ‖ ईश् त्रि० ईश--क्विप् । ईश्वरे “ईशावास्यमिदं सर्वम्” यजु० ४०, १, “नमो देवेभ्यो नम ईश एषां कृतं चिदेनोमनमा विवासे” ऋ० ६, ४१, ८ । “स देवानामीशां पर्य्येतु स ईशा-नोऽभवत्” अथ० १५, १, ५ । “सह एवेशामारण्यानां पशूनामवरुन्धे” शत० ब्रा० १२, ७, २, ८ ।"
+  }
+ },
+ {
+  "id": "apte:7526",
+  "headword": "ईश्",
+  "forms": [
+   "ईश्"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈശ് + ക്വിപ് എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "യജമാനൻ, നാഥൻ; പരമാത്മാവ്.",
+    "equivalents_ml": [
+     "നാഥൻ",
+     "യജമാനൻ",
+     "ഈശൻ",
+     "പരമാത്മാവ്"
+    ],
+    "domain": "deity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് ശിവന്റെ പേരായും നൽകുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈശ",
+   "stv": [],
+   "datuk": [
+    "ദുർഗ",
+    "ധനവതി"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईश् m. A master, lord, the Supreme spirit. ",
+   "mw": "1. ईश् cl. 2. Ā. ई॑ष्टे, or Ved. ई॑शे (2. sg. ई॑शिषे and ई॑क्षे, RV. iv, 20, 8; vi, 19, 10; Pot. 1. sg. ई॑शीय pf. 3. pl. ईशिरे, ईशिष्यति, ईशितुम्) to own, possess, RV.; MBh.; Bhaṭṭ.; to belong to, RV.; to dispose of, be valid or powerful; to be master of (with gen., or Ved. with gen. of an inf., or with a common inf., or the loc. of an abstract noun), RV.; AV.; TS.; ŚBr.; MBh.; Ragh. &c.; to command; to rule, reign, RV.; AV.; ŚBr. &c.; to behave like a master, allow, KaṭhUp.; ‖ ईश् [cf. Goth. aigan, ‘to have’; Old Germ. eigan, ‘own’; Mod. Germ. eigen.] ‖ 2. ईश् m. master, lord, the supreme spirit, VS. &c. ‖ N. of Śiva.",
+   "skd": "",
+   "vcp": "ईश् ऐश्वर्य्ये अदा० आत्म० सक० सेट् । १ ईष्टे, ईशिषे ईशिध्वे ऐशिष्ट । ईशाम्--बभूव आस चक्रे । ईशिता ईशिषोष्ट ईशिष्यते ऐशिष्यत । ईशनम् ईशिता । ईशितः । ईशा । ईशित्वा । “धनानामीशते यज्ञाः” । “यदीशिषे त्वं न मयि-स्थिते च” भट्टिः । “पुरुषोवै पशूनामैन्द्रस्तस्मात् पशूना-मीष्टे” शत० ब्रा० ४, ५, ५, ७ । एतद्योगे कर्म्मणः सम्ब-न्धत्वविवक्षायां षष्ठी । वेदे तु क्वचित् णिचि न आमु । “सहस्र एषां पितरश्च नेशिरे” ऋ० १०, ५६, ७ । ता-च्छील्ये चानश् ईशानः । ‖ ईश् त्रि० ईश--क्विप् । ईश्वरे “ईशावास्यमिदं सर्वम्” यजु० ४०, १, “नमो देवेभ्यो नम ईश एषां कृतं चिदेनोमनमा विवासे” ऋ० ६, ४१, ८ । “स देवानामीशां पर्य्येतु स ईशा-नोऽभवत्” अथ० १५, १, ५ । “सह एवेशामारण्यानां पशूनामवरुन्धे” शत० ब्रा० १२, ७, २, ८ ।"
+  }
+ },
+ {
+  "id": "apte:7528",
+  "headword": "ईशन",
+  "forms": [
+   "ईशन",
+   "ईशनं"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "ഈശ് + ല്യുട് (ഭാവത്തിൽ).",
+  "senses": [
+   {
+    "meaning_ml": "ആജ്ഞാപിക്കൽ, ഭരിക്കൽ, ആധിപത്യം.",
+    "equivalents_ml": [
+     "ഭരണം",
+     "ആധിപത്യം",
+     "വാഴ്ച"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മലയാളനിഘണ്ടുക്കൾ 'ഈശനം' എന്നതിന് ആർദ്രാനക്ഷത്രം, പ്രകാശം, ഇലവുമരം എന്നീ അർത്ഥങ്ങളും നൽകുന്നു; ആപ്തേയിൽ അവയില്ല.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈശനം",
+   "stv": [
+    "ഭരണം",
+    "ആർദ്രാനക്ഷത്രം",
+    "പ്രകാശം",
+    "ശാല്മലിവൃക്ഷം"
+   ],
+   "datuk": [
+    "ശാല്മലീവൃക്ഷം, ഇലവുമരം",
+    "ഭരണം, ആധിപത്യം",
+    "തിരുവാതിര നക്ഷത്രം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईशनं [ईश्-ल्युट्] Commanding, reigning &c. ",
+   "mw": "ईशन n. commanding, reigning, ŚvetUp.",
+   "skd": "",
+   "vcp": "ईशन न० ईश--भावे ल्युट् । ऐश्वर्य्ये “य ईशेऽस्य जगतोनित्य-मेव नान्योहेतुर्विद्यत ईशनाय” श्वेताश्व० उ० । ईशे ईष्टे इत्यर्थः । “सर्पिष ईशनमत्र न समासः” सि० कौ० ।"
+  }
+ },
+ {
+  "id": "apte:7531",
+  "headword": "ईशितव्य",
+  "forms": [
+   "ईशितव्य",
+   "ईशितव्यं"
+  ],
+  "pos": "noun",
+  "linga": "നപുംസകലിംഗം",
+  "etymology_ml": "ഈശ് + തവ്യ (ഭാവത്തിൽ) എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "അധികാരം, ശക്തി; മേന്മ, ശ്രേഷ്ഠത.",
+    "equivalents_ml": [
+     "അധീശത്വം",
+     "പ്രഭുത്വം",
+     "ആധിപത്യം"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസും വാചസ്പത്യവും 'ഭരിക്കപ്പെടേണ്ട, അധീനമായ' എന്ന വിശേഷണാർത്ഥവും നൽകുന്നു (ഭാഗവതം).",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈശിതവ്യം",
+   "stv": [
+    "അതീശത്വം"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईशितव्यं Power, superiority. ",
+   "mw": "ईशितव्य mfn. to be reigned or ruled over, BhP.",
+   "skd": "",
+   "vcp": "ईशितव्य त्रि० ईश--तव्य । १ अधीने यं प्रति ऐश्वर्य्यं क्रियते तस्मिन् । भावे तव्य । २ ऐश्वर्य्येन० ।"
+  }
+ },
+ {
+  "id": "apte:7532",
+  "headword": "ईशिता",
+  "forms": [
+   "ईशिता"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈശിൻ + തൽ — 'ഈശിനോ ഭാവഃ' (ഈശന്റെ ഭാവം); ഈശിത്വം എന്ന നപുംസകരൂപവുമുണ്ട്.",
+  "senses": [
+   {
+    "meaning_ml": "ശ്രേഷ്ഠത, മഹത്ത്വം, സർവ്വാധിപത്യം; അണിമാദി അഷ്ടസിദ്ധികളിൽ (ശിവന്റെ എട്ട് ഐശ്വര്യങ്ങളിൽ) ഒന്ന്.",
+    "equivalents_ml": [
+     "ഈശിത്വം",
+     "ഈശത്വം",
+     "അധീശത്വം",
+     "മഹത്ത്വം"
+    ],
+    "domain": "religion-ritual",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമം 'ഈശിതൃ' (ഈശ് + തൃച്) എന്നതിന്റെ പ്രഥമൈകവചനരൂപമായി 'ഈശ്വരൻ, പ്രഭു, അധിപതി' എന്ന അർത്ഥവും നൽകുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈശിത",
+   "stv": [
+    "അഷ്ടൈശ്വര്യങ്ങളിൽ ഒന്ന്"
+   ],
+   "datuk": [
+    "അഷ്ടസിദ്ധികളിൽ ഒന്ന്, ഈശത്വം",
+    "മഹത്ത്വം, അധീശത്വം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईशिता, --त्वं Superiority, greatness, one of the eight Siddhis or attributes of Śiva. See अणिमन्. ",
+   "mw": "ईशि-ता, f. or ईशि-त्व, n. superiority, supremacy, one of the eight attributes of Śiva, MBh.; BhP.",
+   "skd": "ईशिता, स्त्री, (ईशिनो भावः । ईशिन् + तल् ।) ईशित्वं । अणिमाद्यष्टैश्वर्य्यान्तर्गतैश्वर्य्यविशेषः । इति शब्द-रत्नावली ॥ ‖ ईशिता, [ऋ] त्रि, (ईष्टे इति । ईश् + तृच् ।) ईश्वरः । प्रभुः । अधिपतिः । इत्यमरः ॥ (यथा माघे । २ । ९५ । “तदीशितारं चेदीनां भवांस्तमवमंस्त मा” ।)",
+   "vcp": "ईशिता स्त्री ईशिनो भावः तल् । अणिमाद्यष्टैश्वर्य्यमध्ये सर्वेषां स्वामित्वरूपे १ ऐश्वर्य्ये । त्व ईशित्वमप्यत्र न० । “ईशित्वञ्च वशित्वञ्च तथा कामावसायिता” सां० कौ० । “ईशित्वञ्च वशित्वञ्च त्वघुत्वं मनसश्च ते” भा० आ० ३८ अ० “येन स्थावरादिसर्वभूतानि वशीभूतानि भवन्ति तादृशे योगजन्ये २ धर्मभेदे च । ऐश्वर्य्यशब्दे विवृतिः ।"
+  }
+ },
+ {
+  "id": "apte:7533",
+  "headword": "ईशिन्",
+  "forms": [
+   "ईशिन्"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "ഈശ് + ണിനി — 'ഈഷ്ടേ' (ഭരിക്കുന്നു) എന്നതിനാൽ, എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "ആജ്ഞാപിക്കുന്ന, ഭരിക്കുന്ന.",
+    "equivalents_ml": [
+     "ഭരിക്കുന്ന",
+     "വാഴുന്ന"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) ദേവൻ, ഈശ്വരൻ.",
+    "equivalents_ml": [
+     "ദേവൻ",
+     "ഈശ്വരൻ",
+     "ദൈവം"
+    ],
+    "domain": "deity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) ഭർത്താവ്.",
+    "equivalents_ml": [
+     "ഭർത്താവ്",
+     "കണവൻ"
+    ],
+    "domain": "kinship-society",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പുല്ലിംഗം) പ്രഭു, യജമാനൻ.",
+    "equivalents_ml": [
+     "പ്രഭു",
+     "യജമാനൻ",
+     "നാഥൻ"
+    ],
+    "domain": "kinship-society",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(സ്ത്രീലിംഗം — ഈശിനീ) പരമാധികാരം, ആധിപത്യം.",
+    "equivalents_ml": [
+     "ആധിപത്യം",
+     "പരമാധികാരം",
+     "മേൽക്കോയ്മ"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईशिन् a. [ईअ-निनि] Commanding, reigning &c. --m. 1 A god. --2 A husband. --3 A lord, master. --नी Supremacy. ",
+   "mw": "ईशिन् mfn. commanding, reigning",
+   "skd": "",
+   "vcp": "ईशिन् त्रि० ईष्टे ईश--णिनि । १ ईश्वरे २ प्रभौ ३ पत्यौ । “शं-सेद्ग्रामदशेशाय दशेशोविंशतीशिनम्” मनुः स्त्रियां ङीप् । “सर्वाल्लोँकानीशिनीभिः” श्वेता० उ० ।"
+  }
+ },
+ {
+  "id": "apte:7535",
+  "headword": "ईश्वरता",
+  "forms": [
+   "ईश्वरता"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈശ്വര + താ; ഈശ്വരത്വം എന്ന നപുംസകരൂപവുമുണ്ട്.",
+  "senses": [
+   {
+    "meaning_ml": "ശ്രേഷ്ഠത, പരമാധികാരം, ഈശ്വരന്റെ ഭാവം.",
+    "equivalents_ml": [
+     "ഈശ്വരത്വം",
+     "പരമാധികാരം",
+     "മേൽക്കോയ്മ",
+     "പ്രഭുത്വം"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईश्वरता, --त्वं Superiority, supremacy. ",
+   "mw": "ईश्वर॑—ता, f. or ईश्वर॑—त्व, n. superiority, supremacy, Prab.; MBh.; Hariv.; Mṛcch.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7536",
+  "headword": "ईष्",
+  "forms": [
+   "ईष्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഭ്വാദിഗണം, ഉഭയപദി ധാതു (ഈഷതി, ഈഷതേ).",
+  "senses": [
+   {
+    "meaning_ml": "പറന്നകലുക, ഓടിപ്പോകുക, രക്ഷപ്പെടുക.",
+    "equivalents_ml": [
+     "ഓടിപ്പോകുക",
+     "പറന്നുപോകുക",
+     "രക്ഷപ്പെടുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഇഴഞ്ഞുനീങ്ങുക.",
+    "equivalents_ml": [
+     "ഇഴയുക",
+     "നിരങ്ങുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "കൊയ്ത്തുകഴിഞ്ഞ വയലിൽനിന്ന് ശേഷിച്ച ധാന്യമണികൾ പെറുക്കുക.",
+    "equivalents_ml": [
+     "കാലാപെറുക്കുക",
+     "പെറുക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "നോക്കുക, കാണുക.",
+    "equivalents_ml": [
+     "നോക്കുക",
+     "കാണുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "കൊടുക്കുക.",
+    "equivalents_ml": [
+     "കൊടുക്കുക",
+     "നല്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ആക്രമിക്കുക, ഉപദ്രവിക്കുക, കൊല്ലുക.",
+    "equivalents_ml": [
+     "ആക്രമിക്കുക",
+     "ഉപദ്രവിക്കുക",
+     "കൊല്ലുക",
+     "ഹിംസിക്കുക"
+    ],
+    "domain": "war-polity",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ് 'ഈഷ്' എന്ന അവ്യയത്തെയും (സാമത്തിന്റെ അവസാനത്തിലെ നിധനം) രേഖപ്പെടുത്തുന്നു. മലയാളനിഘണ്ടുക്കളിലെ 'ഈഷ' (കലപ്പത്തണ്ട്) വേറെ പദമാണ്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഷ",
+   "stv": [
+    "കലപ്പത്തണ്ട്",
+    "കരിക്കോൽ"
+   ],
+   "datuk": [
+    "കലപ്പത്തണ്ട്, കരിക്കോൽ",
+    "മേനാവിൻറെ തണ്ട്"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईष् {c1c} U. (ईषति-ते, ऐषीत्, ईषितुं, ईषित) 1 To fly away, escape. --2 To creep along. --3 To glean, collect a few grains. --4 To look, see. --5 To give. --6 To attack, hurt, kill. ",
+   "mw": "1. ईष् cl. 1. Ā. (with prep. also P.) ई॑षते, -ति (p. ई॑षमाण, RV.; AV.; ईषे॑, ईषितुम्) to go; to fly away, escape, RV.; AitBr.; to attack, hurt, TS.; to glean, collect a few grains; to look, Dhātup. ‖ 2. ईष् ind. a Nidhana or concluding chorus at the end of a Sāman, ĀrṣBr.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7537",
+  "headword": "ईष",
+  "forms": [
+   "ईष",
+   "ईषः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈഷ് + ക.",
+  "senses": [
+   {
+    "meaning_ml": "ആശ്വിനമാസം (കന്നി–തുലാം); 'ഇഷ' എന്നതു നോക്കുക.",
+    "equivalents_ml": [
+     "ആശ്വിനം"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ശിവന്റെ ഒരു ഭൃത്യൻ.",
+    "equivalents_ml": [
+     "കിങ്കരൻ",
+     "പ്രമഥൻ"
+    ],
+    "domain": "deity",
+    "citations": [],
+    "descriptions_ml": [
+     "ശിവന്റെ ഭൃത്യൻ"
+    ]
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസ്, ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം എന്നിവ മൂന്നാമത്തെ മനുവായ ഉത്തമന്റെ ഒരു പുത്രൻ എന്ന അർത്ഥവും നൽകുന്നു (ഹരിവംശം). ശബ്ദകല്പദ്രുമത്തിലും വാചസ്പത്യത്തിലും ഈഷ എന്ന ധാതുവും (ഉഞ്ഛം; ദാനം, ദർശനം, സർപ്പണം, ഹിംസ) വേറെയുണ്ട്.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഷ",
+   "stv": [
+    "കലപ്പത്തണ്ട്",
+    "കരിക്കോൽ"
+   ],
+   "datuk": [
+    "കലപ്പത്തണ്ട്, കരിക്കോൽ",
+    "മേനാവിൻറെ തണ്ട്"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईषः [ईष्-क] 1 The month Āśvina; cf. इष. --2 A servant of Śiva. ",
+   "mw": "ईष m. the month Āśvina See इष ‖ a son of the third Manu ‖ a servant of Śiva.",
+   "skd": "ईष उ उञ्छे । इति कविकल्पद्रुमः ॥ (तुदां -परं -सकं-सेट् ।) उञ्छ उद्धृतशस्यशेषापहरणं । ईषति धान्यं दीनः । इति दुर्गादासः ॥ ‖ ईष ङ दाने । (भ्वादिं -आत्मं -सकं -सेट् ।) ईक्ष । हिंसने । सर्पणे । इति कविकल्पद्रुमः ॥ दीर्घादिः । ङ ईषते । ईक्षो दर्शनं । इति दुर्गादासः ॥ ‖ ईषः, पुं, (ईष् + क ।) इषः । आश्विनमासः । इत्य-मरटीकायां मथुरानाथः ॥ (स्वनामख्यातः उत्तम-मनोर्दशपुत्रमध्ये एकः पुत्त्रः । यथा, --‘औत्तमेयान् महाराज ! दशपुत्त्रान् मनोरमान्’ । १८ “ईष ऊर्द्ध्वस्तनूर्ज्जश्च मधुमाधव एवच । शुचिः शुक्रः सहश्चैव नभस्यो नभ एव च” ॥ १९ इति हरिवंशे ७ अध्यायः ॥)",
+   "vcp": "ईष उञ्छे (उद्धृतशस्यक्षेत्रात्, कणश आदाने) तु० प० सक० सेट् । ईषति ऐषीत् । ईषाम् बभूव आस चकार । ईषिता ईष्यात् ईषिष्यति ऐषिप्यत् “विश्वस्मादीषतो यज-मानस्य परिधिः” तैत्ति० । ‖ ईष दाने ईक्षणे, सर्पणे हिंसने च भ्वादि० आत्म० सक० सेट् । ईषते । ऐषिष्ट ईषास्व बभूव आस चक्रे । ईषिता ईषिषीष्ट ईष्यते ऐषिष्यत । ईषत् ईषा “शूरस्येव त्वेष-थादीषतेवयः” ऋ० १, १४१, ८ । “अस्मादहं तन्विषा-दीषमाणः” ऋ० १, १७१ ४७ । ‖ ईष पु० ईष--क । उत्तममनोः पुत्रभेदे । “औत्तमेयान् महाराज! दश पुत्रान् मनोरिमान् । ईष ऊर्जस्तनूर्ज्जश्च मधुर्माधव एव च । शुचिः शुक्रं सहश्चैव नभस्यो नभएव च” हरिवं० ७ अ० ।"
+  }
+ },
+ {
+  "id": "apte:7538",
+  "headword": "ईषण",
+  "forms": [
+   "ईषण"
+  ],
+  "pos": "adjective",
+  "linga": "ത്രിലിംഗം",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "തിടുക്കം കൂട്ടുന്ന, ബദ്ധപ്പെടുന്ന (ഇഷാണൻ എന്നും രൂപം).",
+    "equivalents_ml": [
+     "തിടുക്കമുള്ള",
+     "വേഗമുള്ള"
+    ],
+    "domain": "quality",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(സ്ത്രീലിംഗം — ഈഷണാ) തിടുക്കം, വേഗം.",
+    "equivalents_ml": [
+     "തിടുക്കം",
+     "ബദ്ധപ്പാട്",
+     "വേഗം"
+    ],
+    "domain": "quality",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഷണ",
+   "stv": [],
+   "datuk": [
+    "തിടുക്കം, ബദ്ധപ്പാട്"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईषण, इषाणन् a. Hastening. --णा Haste, speed. ",
+   "mw": "ईषण mfn. hastening",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7542",
+  "headword": "ईषिर",
+  "forms": [
+   "ईषिर",
+   "ईषिरः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈഷ് (ഹിംസിക്കുക) + കിരച് എന്ന് വാചസ്പത്യം.",
+  "senses": [
+   {
+    "meaning_ml": "അഗ്നി.",
+    "equivalents_ml": [
+     "തീ",
+     "അഗ്നി"
+    ],
+    "domain": "nature",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഷിരം",
+   "stv": [],
+   "datuk": [
+    "അഗ്നി"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईषिरः [ईष्-किरच्] Fire. ",
+   "mw": "ईषिर m. fire, L. See इषिर.",
+   "skd": "ईषिरः, पुं, (ईष + किरच् ।) अग्निः । इति त्रिकाण्ड-शेषः ॥",
+   "vcp": "ईषिर पु० ईष हिंसने किरच् । अग्नौ उज्ज्वलदत्तः ।"
+  }
+ },
+ {
+  "id": "apte:7543",
+  "headword": "ईषीका",
+  "forms": [
+   "ईषीका"
+  ],
+  "pos": "noun",
+  "linga": "സ്ത്രീലിംഗം",
+  "etymology_ml": "ഈഷ് + ഈകൻ (ഔണാദികപ്രത്യയം) എന്ന് ശബ്ദകല്പദ്രുമം.",
+  "senses": [
+   {
+    "meaning_ml": "ചിത്രകാരന്റെ തൂലിക (പുല്ലുകൊണ്ടുള്ള എഴുത്തുകോൽ).",
+    "equivalents_ml": [
+     "തൂലിക",
+     "എഴുത്തുകോൽ"
+    ],
+    "domain": "craft-trade",
+    "citations": []
+   },
+   {
+    "meaning_ml": "ഉരുക്കിയ ലോഹം ഒഴിച്ചു കട്ടയാക്കുന്ന അച്ച്.",
+    "equivalents_ml": [
+     "മൂശ",
+     "അച്ച്",
+     "കരു"
+    ],
+    "domain": "craft-trade",
+    "citations": []
+   },
+   {
+    "meaning_ml": "'ഇഷീകാ' എന്നതുതന്നെ — ഒരുതരം പുല്ല്, ഞാങ്ങണ; അമ്പ്.",
+    "equivalents_ml": [
+     "ഇഷീക",
+     "തൂലികപ്പുല്ല്",
+     "ഞാങ്ങണ"
+    ],
+    "domain": "plant",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "മോണിയർ-വില്യംസും ശബ്ദകല്പദ്രുമവും 'ഉരുക്കിയ ലോഹം പാകമായോ എന്നറിയാൻ മൂശയിൽ ഇടുന്ന ശലാക' എന്ന അർത്ഥവും നൽകുന്നു. ശബ്ദതാരാവലി 'ആനയുടെ നേത്രഗോളം' എന്നും അർത്ഥം പറയുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഷീക",
+   "stv": [
+    "ആനയുടെ നേത്രഗോളം",
+    "തൂലികപ്പുല്ല്",
+    "പുല്ലുകൊണ്ടുള്ള ചിത്രമെഴുതുന്ന തൂലിക",
+    "ഒരായുധം"
+   ],
+   "datuk": []
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईषीका 1 A painter's brush. --2 An ingot-mould. --3 = इषीका q. v. ",
+   "mw": "ईषी॑का f. a reed, cane, MaitrS. ‖ an arrow, R. ‖ a painter's brush or a fibrous stick used as one ‖ an ingot-mould ‖ a dipping rod or something cast into a crucible to examine if the metal it contains is in fusion, L. See ईक्षिका.",
+   "skd": "ईषीका, स्त्री, (ईष + ईकन् । औणादिकप्रत्ययो-ऽयम् । पर्फरीकादित्वात् साधुः ।) तूलिका । वीरणादिशलाका इत्यन्ये । आवर्त्तितमनावर्त्तितं वा सुवर्णं ज्ञातुं यन्निःक्षिप्यते तत्रेत्यन्ये । आवर्त्तित-सुवर्णं द्रवाकारं यत्र निःक्षिप्यते तत्रेति केचित् । इत्यमरटीकायां भरतः ॥",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7544",
+  "headword": "ईष्म",
+  "forms": [
+   "ईष्म"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "ഈഷ് + മക് എന്ന് ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും (ഉണാദി). ഈഷ്വ എന്നും രൂപം.",
+  "senses": [
+   {
+    "meaning_ml": "'ഇഷ്മ', 'ഇഷ്വ' എന്നിവ നോക്കുക — കാമദേവൻ.",
+    "equivalents_ml": [
+     "കാമദേവൻ",
+     "കാമൻ"
+    ],
+    "domain": "deity",
+    "citations": []
+   },
+   {
+    "meaning_ml": "വസന്തകാലം.",
+    "equivalents_ml": [
+     "വസന്തം",
+     "വസന്തകാലം"
+    ],
+    "domain": "cosmos-time",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ആപ്തേ 'ഇഷ്മഃ, ഇഷ്വഃ' എന്നിവയിലേക്കു സൂചിപ്പിക്കുക മാത്രമേ ചെയ്യുന്നുള്ളൂ; കാമദേവൻ, വസന്തം എന്നീ അർത്ഥങ്ങൾ മോണിയർ-വില്യംസ്, ശബ്ദകല്പദ്രുമം, വാചസ്പത്യം എന്നിവയിൽനിന്ന്.",
+  "nighantu": [],
+  "malayalam": {},
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईष्म, --ष्वः See इष्मः, इष्वः ",
+   "mw": "ईष्म and 1. ईष्व, m. N. of Kāmadeva ‖ spring, L. See इष्म and इष्व.",
+   "skd": "ईष्मः, पुं, (ईष + मक् ।) कामदेवः । वसन्तकालः । इति सिद्धान्तकौमुद्यामुणादिवृत्तिः ॥",
+   "vcp": "ईष्म पु० ईष--सर्पणे करणे मक् । १ कामदेवे ईष ईक्षणे कर्म्मणि मक् । २ वसन्तर्त्तौ च उज्ज्वल० ।"
+  }
+ },
+ {
+  "id": "apte:7545",
+  "headword": "ईह्",
+  "forms": [
+   "ईह्"
+  ],
+  "pos": "verb",
+  "linga": "",
+  "etymology_ml": "ഭ്വാദിഗണം, ആത്മനേപദി ധാതു (ഈഹതേ); ചേഷ്ട എന്ന അർത്ഥത്തിൽ.",
+  "senses": [
+   {
+    "meaning_ml": "ആഗ്രഹിക്കുക, കൊതിക്കുക; മനസ്സിൽ കരുതുക, വിചാരിക്കുക (ദ്വിതീയയോടോ തുമുന്നന്തത്തോടോ കൂടി).",
+    "equivalents_ml": [
+     "ആഗ്രഹിക്കുക",
+     "ഇച്ഛിക്കുക",
+     "കൊതിക്കുക",
+     "വിചാരിക്കുക"
+    ],
+    "domain": "mind-emotion",
+    "citations": [
+     {
+      "sa": "ईहंते… अर्थसंचयान्",
+      "ref": "Bg. 16. 12",
+      "ml": "(അവർ) ധനസഞ്ചയങ്ങൾ ആഗ്രഹിക്കുന്നു."
+     },
+     {
+      "sa": "ऐहिष्ट तं कारयितुं कृतात्मा",
+      "ref": "Bk. 1. 11",
+      "ml": "സംസ്കൃതചിത്തനായ (രാജാവ്) ആ (മുനീന്ദ്രനെക്കൊണ്ട് യാഗം) ചെയ്യിക്കാൻ ആഗ്രഹിച്ചു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "നേടാൻ ശ്രമിക്കുക.",
+    "equivalents_ml": [
+     "യത്നിക്കുക"
+    ],
+    "domain": "action",
+    "citations": [],
+    "descriptions_ml": [
+     "നേടാൻ ശ്രമിക്കുക"
+    ]
+   },
+   {
+    "meaning_ml": "ലക്ഷ്യമാക്കുക, മുതിരുക, പരിശ്രമിക്കുക.",
+    "equivalents_ml": [
+     "ശ്രമിക്കുക",
+     "പ്രയത്നിക്കുക",
+     "മുതിരുക",
+     "ഉത്സാഹിക്കുക"
+    ],
+    "domain": "action",
+    "citations": [
+     {
+      "sa": "माधुर्यं मधुबिंदुना रचयितुं क्षारांबुधेरीहते",
+      "ref": "Bh. 2. 6",
+      "ml": "ഉപ്പുകടലിന് ഒരു തേൻതുള്ളികൊണ്ട് മാധുര്യം വരുത്താൻ ശ്രമിക്കുന്നു."
+     }
+    ]
+   },
+   {
+    "meaning_ml": "സൂക്ഷിക്കുക, പരിപാലിക്കുക.",
+    "equivalents_ml": [
+     "സൂക്ഷിക്കുക",
+     "പരിപാലിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   },
+   {
+    "meaning_ml": "(പ്രയോജകരൂപം) പ്രേരിപ്പിക്കുക.",
+    "equivalents_ml": [
+     "പ്രേരിപ്പിക്കുക"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഹ",
+   "stv": [
+    "ഇച്ഛ",
+    "ആഗ്രഹം",
+    "പ്രയത്നം"
+   ],
+   "datuk": [
+    "ഇച്ഛ, ആഗ്രഹം",
+    "പ്രയത്നം, ഉത്സാഹം, അധ്വാനം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईह् {c1c} A. (ईहते, ईहांचक्रे, ऐहिष्ट, ईहिष्यते, ईहितुं, ईहित) 1 To wish, desire, long for; have in mind, think of (with acc. or inf.); ईहंते… अर्थसंचयान् Bg. 16. 12, 7. 22; Ms. 4. 15, 3. 126; ऐहिष्ट तं कारयितुं कृतात्मा Bk. 1. 11. --2 To endeavour to obtain. --3 To aim at or attempt, endeavour, strive; माधुर्यं मधुबिंदुना रचयितुं क्षारांबुधेरीहते Bh. 2. 6; Y. 2. 116. --4 To take care of. --Caus. To impel, urge. ",
+   "mw": "ईह् cl. 1. Ā. ईहते, ईहां-चक्रे, ईहिष्यते, ईहितुम्, rarely P. ईहति, &c., to endeavour to obtain; to aim at, attempt; to long for, desire; to take care of; to have in mind, think of (with acc.), MBh.; R.; BhP.; Bhag.; Pañcat. &c. : Caus. ईहयति, to impel.",
+   "skd": "",
+   "vcp": ""
+  }
+ },
+ {
+  "id": "apte:7546",
+  "headword": "ईह",
+  "forms": [
+   "ईह",
+   "ईहः"
+  ],
+  "pos": "noun",
+  "linga": "പുല്ലിംഗം",
+  "etymology_ml": "",
+  "senses": [
+   {
+    "meaning_ml": "ശ്രമം, പ്രയത്നം ('ഊർധ്വേഹഃ' എന്നതിലെപ്പോലെ).",
+    "equivalents_ml": [
+     "ശ്രമം",
+     "പ്രയത്നം",
+     "യത്നം"
+    ],
+    "domain": "action",
+    "citations": []
+   }
+  ],
+  "phrases": [],
+  "note_ml": "ശബ്ദകല്പദ്രുമവും വാചസ്പത്യവും ഈഹ എന്നതിനെ ധാതുവായി (ചേഷ്ട) വിവരിക്കുന്നു.",
+  "nighantu": [],
+  "malayalam": {
+   "form": "ഈഹ",
+   "stv": [
+    "ഇച്ഛ",
+    "ആഗ്രഹം",
+    "പ്രയത്നം"
+   ],
+   "datuk": [
+    "ഇച്ഛ, ആഗ്രഹം",
+    "പ്രയത്നം, ഉത്സാഹം, അധ്വാനം"
+   ]
+  },
+  "review": "reviewed",
+  "sources": {
+   "apte": "ईहः Attempt; as in ऊर्ध्वेहः ",
+   "mw": "ईह m. attempt (See ऊर्ध्वेह)",
+   "skd": "ईह ङ चेष्टे । इति कविकल्पद्रुमः ॥ (भ्वादिं-आत्मं-अकं-सेट् ।) दीर्घादिरकर्म्मकः । ङ । “ऐहिष्ट तं कारयितुं कृतात्मा क्रतुं नृपः पुत्त्रफलं मुनीन्द्रम्” । इति भट्टिः । १ । ११ ॥ सकर्म्मकोऽपि । “भ्रामं भ्रमादपि नेहते” । इति जयदेवः ॥ “सर्व्वः स्वार्थं समीहते” इति माघः । २ । ६५ ॥ इति दुर्गादासः ॥",
+   "vcp": "ईह चेष्टने भ्वादि० आत्म० अक० सेट् । ईहते ऐहिष्ट ऐहिढ्वम् ऐहिध्वम् । ईहाम्--बभूव आस चक्रे ईहिता ईहिषीष्ट ईहिष्यते ऐहिष्यत । ईहनम् ईहा ईहमानः ईहितः “शक्तस्यानीहमानस्य किञ्चिद्दत्त्वा पृथक् क्रिया” स्मृतिः । “ऐहिष्ट तं कारयितुं कृतात्मा” भट्टिः । प्रियाणि वाञ्चन्त्यसुभिः समीहितुम् । “हन्तुं क्रोधवशादीहाञ्च-क्राते तौ परस्परम्” इति च किरा० । अस्य इच्छापूर्व्व-कचेष्टापरत्वे सक० “नेहेतार्थान् प्रसङ्गेन” मनुः । “तस्या राधनमीहते” गोता ।"
+  }
  }
 ]
