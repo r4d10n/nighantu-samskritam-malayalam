@@ -1,0 +1,12 @@
+{
+  "name": "nighantu-samskritam-malayalam-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs",
+    "serve": "node server.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
