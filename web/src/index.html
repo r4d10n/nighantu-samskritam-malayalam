@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>സംസ്കൃത–മലയാള നിഘണ്ടു</title>
+<meta name="description" content="സംസ്കൃത–മലയാള നിഘണ്ടുവും പര്യായകോശവും — അമരകോശം, ഹലായുധകോശം, വൈജയന്തി എന്നിവയും ആപ്തേ മുതലായ നിഘണ്ടുക്കളും അടിസ്ഥാനമാക്കി. Sanskrit–Malayalam dictionary and thesaurus.">
+<meta name="theme-color" content="#f7f3ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&family=Noto+Serif+Malayalam:wght@400;600;700&family=Noto+Sans+Malayalam:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css?v=__BUILD__">
+<script>
+// Apply saved theme before first paint to avoid a flash.
+try { var s = JSON.parse(localStorage.getItem('nsm.settings') || '{}');
+  if (s.theme && s.theme !== 'auto') document.documentElement.dataset.theme = s.theme;
+  if (s.size) document.documentElement.style.setProperty('--reader-size', s.size + 'px'); } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">ഉള്ളടക്കത്തിലേക്ക് പോകുക</a>
+<header class="topbar">
+  <button class="icon-btn" id="menuBtn" aria-label="സൂചിക തുറക്കുക" aria-controls="sidebar" aria-expanded="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <a class="brand" href="#/" aria-label="മുഖപേജ്"><span class="brand-mark" aria-hidden="true">नि</span><span class="brand-text">നിഘണ്ടു<small>സംസ്കൃതം – മലയാളം</small></span></a>
+  <button class="search-trigger" id="searchBtn" aria-haspopup="dialog">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>വാക്ക് തിരയുക — समुद्र, സമുദ്രം, samudra, കടൽ…</span><kbd id="kbdHint">/</kbd></button>
+  <a class="icon-btn" href="#/bookmarks" aria-label="അടയാളങ്ങൾ" title="അടയാളങ്ങൾ">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4z"/></svg></a>
+  <button class="icon-btn" id="settingsBtn" aria-label="വായനാക്രമീകരണങ്ങൾ" aria-haspopup="dialog" title="ക്രമീകരണങ്ങൾ">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button>
+</header>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="layout">
+  <nav class="sidebar" id="sidebar" aria-label="സൂചിക"></nav>
+  <div class="scrim" id="scrim" hidden></div>
+  <main id="main" tabindex="-1"><div class="loading" role="status">ലോഡ് ചെയ്യുന്നു…</div></main>
+</div>
+
+<dialog id="searchDlg" class="palette" aria-label="തിരയൽ">
+  <div class="palette-head">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"
+      placeholder="समुद्र, സമുദ്രം, samudra, കടൽ…" aria-label="തിരയുക" aria-controls="results" aria-autocomplete="list">
+    <button class="icon-btn" id="searchClose" aria-label="അടയ്ക്കുക"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div id="results" class="results" role="listbox" aria-label="ഫലങ്ങൾ"></div>
+  <div class="palette-foot"><span><kbd>↑</kbd><kbd>↓</kbd> നീങ്ങുക</span><span><kbd>Enter</kbd> തുറക്കുക</span><span><kbd>Esc</kbd> അടയ്ക്കുക</span></div>
+</dialog>
+
+<dialog id="settingsDlg" class="sheet" aria-label="വായനാക്രമീകരണങ്ങൾ">
+  <form method="dialog">
+    <h2>വായനാക്രമീകരണങ്ങൾ</h2>
+    <fieldset><legend>നിറം</legend><div class="seg" id="themeSeg">
+      <label><input type="radio" name="theme" value="auto"><span>സ്വയം</span></label>
+      <label><input type="radio" name="theme" value="light"><span>വെളിച്ചം</span></label>
+      <label><input type="radio" name="theme" value="sepia"><span>സെപിയ</span></label>
+      <label><input type="radio" name="theme" value="dark"><span>ഇരുട്ട്</span></label></div></fieldset>
+    <fieldset><legend>അക്ഷരവലിപ്പം <output id="sizeOut"></output></legend>
+      <input type="range" id="size" min="15" max="26" step="1" aria-label="അക്ഷരവലിപ്പം"></fieldset>
+    <fieldset><legend>സംസ്കൃതപദങ്ങളുടെ ലിപി</legend><div class="seg" id="scriptSeg">
+      <label><input type="radio" name="script" value="deva"><span>देवनागरी</span></label>
+      <label><input type="radio" name="script" value="ml"><span>മലയാളം</span></label></div>
+      <p class="hint">സംസ്കൃതപദങ്ങളും ശ്ലോകങ്ങളും ഉദ്ധരണികളും ഈ ലിപിയിൽ കാണിക്കും.</p></fieldset>
+    <fieldset><label class="check"><input type="checkbox" id="openSrc"> മൂലനിഘണ്ടുപാഠങ്ങൾ എപ്പോഴും തുറന്നു കാണിക്കുക</label></fieldset>
+    <button class="btn primary" value="close">ശരി</button>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js?v=__BUILD__"></script>
+</body>
+</html>
