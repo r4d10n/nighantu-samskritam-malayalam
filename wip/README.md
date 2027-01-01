@@ -2,7 +2,7 @@
 
 Snapshot taken 2027-01-01, after processing was stopped at 15:00 UTC.
 
-- `work.tar.zst`: the whole `work/` folder (source chunks, drafts, review logs, fixes). Restore from the repository root with `tar -I zstd -xf wip/work.tar.zst`. Rebuild `work/mlcache` with `tools/mlcheck.py build` after extracting `sources/malayalam/`.
+- `work.tar.xz`: the whole `work/` folder (source chunks, drafts, review logs, fixes). Restore from the repository root with `tar -xJf wip/work.tar.xz`. Rebuild `work/mlcache` with `tools/mlcheck.py build` after extracting `sources/malayalam/`.
 - `p2status.json`: state of each phase 2 chunk before the last run. `lane-c-done.json`: results of that run.
 - `*-lane.js`, `entries-lane-c.js`: the agent workflow scripts. They contain absolute paths from the original session.
 
